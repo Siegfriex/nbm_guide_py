@@ -1,0 +1,12 @@
+{
+  "releaseId": "mbn-guide-c73f7e3a1e78b898",
+  "sourceArticles": 461,
+  "projectedPlaces": 25,
+  "projectedRecommendations": 182,
+  "warnings": [
+    "EVENT_FRONTEND_SCHEMA_GAP",
+    "NO_CANONICAL_STORY_BUNDLE",
+    "C1_C2_C3_EXCLUDED_BY_FRONTEND_ENUM_GAP",
+    "KO_ONLY_LOCALE"
+  ]
+}

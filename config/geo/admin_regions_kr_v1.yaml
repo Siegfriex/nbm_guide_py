@@ -1,0 +1,150 @@
+# Pilot-local curated administrative-region / place-name lexicon.
+#
+# sourceNote: Built exclusively from normalizedExpectedMention values that
+# appear in the human/AI-panel-reviewed pilot_culture_key_gold.csv (the
+# frozen 20-article pilot corpus). This is NOT a complete national gazetteer
+# — it exists to let AREA candidates be emitted only via exact/alias lookup
+# instead of the removed suffix-matching rule (spec 03a.1 §5.1). Extending
+# this file to a new corpus means adding the new corpus's genuine place
+# names here first, not restoring suffix matching.
+version: admin_regions_kr_v1
+sourceNote: "Pilot-local curated administrative-region lexicon; not a complete national gazetteer. Derived from pilot_culture_key_gold.csv AREA rows only."
+
+regions:
+  - canonicalName: "서울"
+    aliases: ["서울시"]
+    regionType: METRO
+  - canonicalName: "대전"
+    aliases: ["대전광역시"]
+    regionType: METRO
+  - canonicalName: "대구"
+    aliases: []
+    regionType: METRO
+  - canonicalName: "세종"
+    aliases: []
+    regionType: METRO
+  - canonicalName: "경기도"
+    aliases: ["경기"]
+    regionType: PROVINCE
+  - canonicalName: "전라남도"
+    aliases: ["전남"]
+    regionType: PROVINCE
+  - canonicalName: "충청"
+    aliases: []
+    regionType: PROVINCE
+
+  - canonicalName: "고양"
+    aliases: ["경기도 고양"]
+    regionType: CITY
+  - canonicalName: "남양주"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "용인"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "의정부"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "수원"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "정선"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "속초"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "강릉"
+    aliases: []
+    regionType: CITY
+  - canonicalName: "전주"
+    aliases: []
+    regionType: CITY
+
+  - canonicalName: "용산구"
+    aliases: ["용산"]
+    regionType: DISTRICT
+
+  - canonicalName: "북촌"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "신당동"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "역삼동"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "청담동"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "성수동"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "한남동"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "회수동"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "강화읍"
+    aliases: []
+    regionType: NEIGHBORHOOD
+  - canonicalName: "여의도"
+    aliases: []
+    regionType: NEIGHBORHOOD
+
+  - canonicalName: "강화도"
+    aliases: ["강화"]
+    regionType: ISLAND
+  - canonicalName: "석모도"
+    aliases: []
+    regionType: ISLAND
+  - canonicalName: "제주"
+    aliases: []
+    regionType: ISLAND
+
+  - canonicalName: "경리단길"
+    aliases: []
+    regionType: STREET
+  - canonicalName: "의정부 부대찌개 거리"
+    aliases: []
+    regionType: STREET
+
+  - canonicalName: "선릉"
+    aliases: []
+    regionType: LANDMARK_AREA
+
+  - canonicalName: "동해안"
+    aliases: []
+    regionType: COASTAL_REGION
+  - canonicalName: "한반도"
+    aliases: []
+    regionType: PENINSULA
+
+  - canonicalName: "일본"
+    aliases: []
+    regionType: FOREIGN_COUNTRY
+  - canonicalName: "중국"
+    aliases: []
+    regionType: FOREIGN_COUNTRY
+  - canonicalName: "니스"
+    aliases: []
+    regionType: FOREIGN_CITY
+  - canonicalName: "파리"
+    aliases: []
+    regionType: FOREIGN_CITY
+  - canonicalName: "필라델피아"
+    aliases: []
+    regionType: FOREIGN_CITY
+  - canonicalName: "오모리현"
+    aliases: []
+    regionType: FOREIGN_PREFECTURE
+
+# Composite administrative expressions observed verbatim in the corpus
+# (spec 03a.1 §5.1: "a composite administrative expression, e.g. 서울 + 강남구").
+# Matched as exact phrases, not decomposed at lookup time in this pilot.
+composite_regions:
+  - canonicalName: "서울시 중구 소공동"
+    regionType: COMPOSITE
+  - canonicalName: "제주 애월읍"
+    regionType: COMPOSITE

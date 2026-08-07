@@ -1,0 +1,60 @@
+{
+  "releaseId": "mbn-guide-c73f7e3a1e78b898",
+  "status": "FAIL",
+  "files": [
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/m14_completion_report.md",
+      "bytes": 108,
+      "sha256": "64fb1e73343fb13f6e75b96fc2e68d77a565dabc2a748512f751f93b455f43f4",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/m14_final_gate.json",
+      "bytes": 263,
+      "sha256": "6e6f5d5fc7134b94dfbebf80c91077e0a38fa6f64b7afbf7ec532898cddcdf01",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_fk_audit.parquet",
+      "bytes": 636,
+      "sha256": "4f2104c0ab435e42cc5194c124be60dc6b9ab89095f4647767d644264f776b7b",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_manifest_audit.parquet",
+      "bytes": 2480,
+      "sha256": "f90d2c91ed1809f3ae1a1a4fd79f1b4f3d46405fc1561e93ebf3589075cbc968",
+      "rows": 1
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_projection_coverage.json",
+      "bytes": 286,
+      "sha256": "78258d161541828c312897d10dd9ecb95e90918bbbfa7c44b7cb1e292f233608",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_schema_audit.parquet",
+      "bytes": 3254,
+      "sha256": "9f0230a3e046125e81c91f0c091f5c8acf0fb6c24003d98be1f0279f80d5ad23",
+      "rows": 1
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_security_audit.json",
+      "bytes": 68,
+      "sha256": "444f716c501e48132d4a8ab00aead6277b7fb3d0e9ce788bb6643b269f3df907",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_validation_checks.parquet",
+      "bytes": 1943,
+      "sha256": "e5998c35324ba33c7145e93916df35b86f0ed1688e025e73fc0c623205cfb076",
+      "rows": 12
+    },
+    {
+      "path": "data/80_quality/mbn/m14/run_20260808_m14_validation/release_validation_report.json",
+      "bytes": 1144,
+      "sha256": "220279dfdf0e3286dddcfe73cb7a893d16e18cd935f9b5511253ae7604670c3f",
+      "rows": null
+    }
+  ]
+}

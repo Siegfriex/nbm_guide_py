@@ -1,0 +1,7 @@
+﻿sourceSelector,blockType,domPathStatus,blockCount,articleCount,proxyHashMatchRate
+b_tag_or_tail_regex (see author metadata),byline,"PROXY: sha256(sourceSelector|blockIndex), not XPath",19,19,1.0
+img,image,"PROXY: sha256(sourceSelector|blockIndex), not XPath",19,8,1.0
+img[alt],caption,"PROXY: sha256(sourceSelector|blockIndex), not XPath",1,1,1.0
+style*=border-top (heuristic),heading,"PROXY: sha256(sourceSelector|blockIndex), not XPath",35,13,1.0
+table,table,"PROXY: sha256(sourceSelector|blockIndex), not XPath",48,12,1.0
+text_run(br_separated),paragraph,"PROXY: sha256(sourceSelector|blockIndex), not XPath",250,20,1.0

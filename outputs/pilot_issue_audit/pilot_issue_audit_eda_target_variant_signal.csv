@@ -1,0 +1,2 @@
+﻿metric,status,reason
+numeric/model signal,NOT_APPLICABLE,No reviewed Gold target exists; classifier metrics would imply unsupported ground truth.

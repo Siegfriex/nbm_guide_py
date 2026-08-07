@@ -1,0 +1,10 @@
+{
+  "runId": "run_20260808_pre_api",
+  "stage": "05_entity_graph_and_pre_api_inputs",
+  "completedAt": "2026-08-07T15:59:32.161286+00:00",
+  "entityCandidates": 795,
+  "relations": 1023,
+  "queryRows": 795,
+  "titleInputs": 461,
+  "bodyChunks": 1062
+}

@@ -1,0 +1,10 @@
+﻿component,status,reason,evidence,status_order
+Source-survey validation,PASS,225 rows / label totals / date and duplicate checks pass,data/80_quality/label_survey_quality_report.json,4
+Label normalization,PASS,102 rows; alias and excluded-label checks pass,data/80_quality/label_normalization_report.json,4
+Article-body collection,PASS,101/101 article bodies parsed,data/80_quality/article_body_collection_report.json,4
+Article-body validation,WARN,12 bylines absent; no blocking body failure,data/80_quality/article_body_validation_report.json,3
+Pilot parse / local safety,PASS,20/20 parsed; local safety gates pass,data/80_quality/mbn/pilot/pilot_e2e_verdict.json,4
+Candidate evaluation,BLOCKED,20 Gold rows are NOT_REVIEWED; precision/recall withheld,data/80_quality/mbn/pilot/refinement/gold_review_gate_report.json,1
+Detector refinement,BLOCKED,0 iterations run until reviewed Gold unlocks gate,data/80_quality/mbn/pilot/refinement/gold_review_gate_report.json,1
+Provider resolution,LOCAL_ONLY,provider calls=0; coordinates=0,data/80_quality/mbn/pilot/pilot_local_provider_readiness_report.json,2
+Canonical promotion,NO,pilot e2e report sets canonicalPromotion=false,data/80_quality/mbn/pilot/pilot_e2e_verdict.json,0

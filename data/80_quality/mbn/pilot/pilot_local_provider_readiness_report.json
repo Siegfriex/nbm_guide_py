@@ -1,0 +1,10 @@
+{
+  "runId": "pilot_20260807T121211917544+0000",
+  "highMappableCandidates": 1,
+  "pendingProviderQueryCount": 1,
+  "queriesByKeyType": {
+    "VENUE": 1
+  },
+  "providerCallsMade": 0,
+  "coordinatesGenerated": 0
+}

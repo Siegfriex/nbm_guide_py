@@ -1,0 +1,18 @@
+{
+  "runId": "pilot_20260807T121211917544+0000",
+  "executionTimestamp": "2026-08-07T12:12:11.917544+00:00",
+  "gateA": {
+    "bodySuccessCount": 20,
+    "bodySuccessRatioOk": true,
+    "indexBodyMissing": 0,
+    "blockOrderingViolations": 0,
+    "missingRawHashOnSuccess": 0,
+    "pass": true
+  },
+  "authorStatusCounts": {
+    "found": 17,
+    "partial": 2,
+    "not_found": 1
+  },
+  "hardGatePassed": true
+}

@@ -1,0 +1,11 @@
+﻿stage,rows,definition,boundary
+Life survey,225,frozen 12-page index,all sampled index rows
+Bracket labels,102,title-label extraction,includes 1 excluded editorial label
+Body cohort,101,eligible labels after exclusion,collection cohort
+Parsed bodies,101,article-body rows,coverage must match body cohort
+Body blocks,1619,parsed content blocks,many blocks per body
+Pilot articles,20,LOCAL_ONLY vertical slice,"subset, not a corpus total"
+Pilot candidates,462,local lexicon/regex candidates,not Gold-evaluated
+HIGH mappable,1,VENUE/PLACE_POI at HIGH,provider-eligible only
+Provider queue,1,PENDING_PROVIDER rows,no calls made
+Map drafts,1,not map-renderable drafts,canonical promotion disabled

@@ -1,0 +1,22 @@
+{
+  "ruleVersion": "culture_key_rules_v3_area_lexicon_span_boundary",
+  "artifacts": [
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/30_geo/mbn/pilot/refinement/culture_key_rules_v3_area_lexicon_span_boundary/culture_key_candidates.parquet",
+      "rows": 266,
+      "sha256": "8289279890b57b336741e72c0d1630a99baf35bcb27092b750af3cabbe9c38c6"
+    },
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/80_quality/mbn/pilot/refinement/culture_key_rules_v3_area_lexicon_span_boundary/metrics.json",
+      "sha256": "e8e1d88e2310dc485caf903edf20abb545944491fd40a1eaab3582cf43c8e8ce"
+    },
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/80_quality/mbn/pilot/refinement/culture_key_rules_v3_area_lexicon_span_boundary/error_taxonomy.csv",
+      "sha256": "36b16c2b54f1ff8f396b5c62c44e15f7bbede9dca17f3d0e944fde208464efeb"
+    },
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/80_quality/mbn/pilot/refinement/culture_key_rules_v3_area_lexicon_span_boundary/rule_snapshot.yaml",
+      "sha256": "41da0657fd542dd86e2bd89385337c7d2a236156fc01380b544ffda86f77779c"
+    }
+  ]
+}

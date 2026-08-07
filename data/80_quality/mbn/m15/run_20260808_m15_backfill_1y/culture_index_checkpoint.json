@@ -1,0 +1,6 @@
+{
+  "section": "culture",
+  "sourceSurvey": "data/10_raw/mbn/backfill_20250808_20251231/index/mbn_culture_backfill.source.json",
+  "sourceSha256": "d7f52f1599d36dad38f18c34305d6eced6d9ba7ab5b9617c244b36e735690895",
+  "rows": 721
+}

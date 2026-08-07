@@ -1,6 +1,6 @@
 {
   "notebook": "03aValidateArticleBodies.ipynb",
-  "executionTimestamp": "2026-08-07T11:36:17.714558+00:00",
+  "executionTimestamp": "2026-08-07T12:12:14.989879+00:00",
   "coverage": {
     "cohort_size": 101,
     "article_body_rows": 101,

@@ -1,0 +1,44 @@
+ruleVersion: culture_key_rules_v4_context_gate_score_rebalance
+description: Builds on v3. A lexical suffix match alone can no longer produce a HIGH
+  mappable (PLACE_POI/VENUE) candidate — requires a location/venue/event context-group
+  keyword or an AREA-lexicon hit in the same block. Score weights rebalanced from
+  0.35/0.25/0.20/0.10/0.10 to 0.25/0.30/0.25/0.10/0.10.
+extractionVersion: culture_key_rules_v4_context_gate_score_rebalance@1
+contextGroups:
+  location_visit:
+  - 위치
+  - 위치한
+  - 소재
+  - 인근
+  - 찾아가다
+  - 방문
+  - 자리하다
+  - 자리한
+  venue_business:
+  - 매장
+  - 지점
+  - 본점
+  - 식당
+  - 카페
+  - 호텔
+  - 극장
+  - 미술관
+  - 박물관
+  - 아트센터
+  - 문화회관
+  - 백화점
+  - 시장
+  event_hosting:
+  - 공연
+  - 전시
+  - 개최
+  - 상영
+  - 축제
+  - 행사
+  - 팝업
+scoreWeights:
+  heading: 0.25
+  context: 0.3
+  pattern: 0.25
+  hashtag: 0.1
+  label: 0.1

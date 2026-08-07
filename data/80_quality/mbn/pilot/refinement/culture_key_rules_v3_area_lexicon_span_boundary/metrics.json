@@ -1,0 +1,85 @@
+{
+  "ruleVersion": "culture_key_rules_v3_area_lexicon_span_boundary",
+  "executionTimestamp": "2026-08-07T12:55:32.719518+00:00",
+  "ruleSnapshotSha256": "41da0657fd542dd86e2bd89385337c7d2a236156fc01380b544ffda86f77779c",
+  "candidateCount": 266,
+  "candidatePrecision": 0.38823529411764707,
+  "candidateRecall": 0.22996515679442509,
+  "mappableCandidatePrecision": 0.28,
+  "mappableCandidateRecall": 0.208955223880597,
+  "areaPrecision": 0.7258064516129032,
+  "venuePrecision": 0.28,
+  "eventPrecision": 0.0,
+  "placePoiPrecision": null,
+  "negativeControlPassRate": 1.0,
+  "negativeControlViolatorArticleIds": [],
+  "falseMappableCandidateCount": 36,
+  "highConfidenceFalsePositiveCount": 2,
+  "evidenceCoverage": 1.0,
+  "spanBoundaryFailureCount": 32,
+  "countsDetail": {
+    "overall": {
+      "tp": 66,
+      "fp": 104,
+      "fn": 221,
+      "precision": 0.38823529411764707,
+      "recall": 0.22996515679442509
+    },
+    "mappable": {
+      "tp": 14,
+      "fp": 36,
+      "fn": 53,
+      "precision": 0.28,
+      "recall": 0.208955223880597
+    },
+    "perType": {
+      "AREA": {
+        "tp": 45,
+        "fp": 17,
+        "fn": 4,
+        "precision": 0.7258064516129032,
+        "recall": 0.9183673469387755
+      },
+      "VENUE": {
+        "tp": 14,
+        "fp": 36,
+        "fn": 42,
+        "precision": 0.28,
+        "recall": 0.25
+      },
+      "EVENT": {
+        "tp": 0,
+        "fp": 2,
+        "fn": 20,
+        "precision": 0.0,
+        "recall": 0.0
+      },
+      "PLACE_POI": {
+        "tp": 0,
+        "fp": 0,
+        "fn": 11,
+        "precision": null,
+        "recall": 0.0
+      }
+    }
+  },
+  "errorTaxonomyCodes": [
+    "E01_SAME_NAME_ENTITY",
+    "E02_AREA_PLACE_CONFUSION",
+    "E03_PRODUCT_PLACE_CONFUSION",
+    "E04_WORK_EVENT_CONFUSION",
+    "E05_BRAND_PLACE_CONFUSION",
+    "E06_QUOTED_EXTERNAL_LOCATION",
+    "E07_ADDRESS_CONTEXT_MISS",
+    "E08_STRUCTURE_PARSE_ERROR",
+    "E09_NORMALIZATION_ERROR"
+  ],
+  "errorTaxonomyDistribution": {
+    "E09_NORMALIZATION_ERROR": 395,
+    "E01_SAME_NAME_ENTITY": 20,
+    "E08_STRUCTURE_PARSE_ERROR": 10,
+    "E07_ADDRESS_CONTEXT_MISS": 9,
+    "E05_BRAND_PLACE_CONFUSION": 4,
+    "E03_PRODUCT_PLACE_CONFUSION": 1
+  }
+}

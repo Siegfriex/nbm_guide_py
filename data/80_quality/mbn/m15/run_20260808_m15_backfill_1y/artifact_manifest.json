@@ -1,0 +1,2133 @@
+{
+  "runId": "run_20260808_m15_backfill_1y",
+  "generatedAt": "2026-08-07T21:50:22.730191+00:00",
+  "files": [
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5132321.html",
+      "bytes": 192627,
+      "sha256": "b60113f9db500ae7646f0e3f99f32111a7e3236c91141a6fd754132c74e56c64"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5132496.html",
+      "bytes": 190117,
+      "sha256": "0379bb7071b239318fe919a60cbaa803663e299eaa9ca40000a67a89d3292f3e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5132504.html",
+      "bytes": 190709,
+      "sha256": "f138e3d475d8f0511327c7e2a169a9215f688956c4d6e558976b01c3755715d5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5132509.html",
+      "bytes": 190823,
+      "sha256": "ecad161d79b508e85b7cb9a6939dd5c39a9a0905699a7c7b665a01f54a603683"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5132947.html",
+      "bytes": 188687,
+      "sha256": "a5690a7fc881260546c5c9a8f7b7cc33e7033d749651b5c972b6c7632c0ff8c6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133323.html",
+      "bytes": 194195,
+      "sha256": "a332115369c95ff8be0261ebcf77182a6d74e60939913ba2d425c6d296deb2af"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133610.html",
+      "bytes": 188311,
+      "sha256": "4d69a57891192e6f53fb7ecb074fd96894d221abab40715e9d0d3bd497511c4c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133612.html",
+      "bytes": 189983,
+      "sha256": "47b0906e184acf71e74a861e1275a836273a2ecd21daf2521ba951990b4e97b7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133811.html",
+      "bytes": 188687,
+      "sha256": "c021205340c2c44d7604cd6b74b029fdc17f43565e327b5ab555714eaa9809e3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133836.html",
+      "bytes": 190978,
+      "sha256": "485f70a1063cbb4ba7683a7ad36a199fda88897ccf8ffef2df8d5c0108444c08"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133839.html",
+      "bytes": 205970,
+      "sha256": "4286184c3c13473cc5453afab608cbe82770944545d0cf17fc4dac310dd2d6d1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133884.html",
+      "bytes": 189513,
+      "sha256": "a4ac0dc934017da4e41a53546b999ed546a66fe4d0d0c54c654100b0cde81344"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5133886.html",
+      "bytes": 190945,
+      "sha256": "1deac212fde8e4700ba335d25122748ab7c8cbdad2f48951feb8123d7b9ac61e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134262.html",
+      "bytes": 197604,
+      "sha256": "839b783555ab42b1e02c5e74578005d6e6ead94fd99c7644ea1dac76e348fa8a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134266.html",
+      "bytes": 201307,
+      "sha256": "4ee031049149116a9ddb27ca458ba6b9c028e79e05aa5c41cc12f969ecf9dbb8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134426.html",
+      "bytes": 208404,
+      "sha256": "2c1330f9b42ef6f9a1430f638014f84faf8f8990819e3cf5d0acc029834a1879"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134613.html",
+      "bytes": 189640,
+      "sha256": "66c69c8445e87375b673490970d1f729136e24ce5de5927f44ba7c02bc1a5640"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134833.html",
+      "bytes": 202672,
+      "sha256": "2e9b50eb104b48893ed96d26c3490c6e359d5ecdc04c300096cabccb4ccf37ce"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134835.html",
+      "bytes": 188439,
+      "sha256": "09d4101ae2e0d771cf1af224c8d01a134a451782c51484384959134a42976bb2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5134837.html",
+      "bytes": 191359,
+      "sha256": "af8d43a4c8ec1c2e1ea6c4cf1002d450d91a637ce83097fce322cbc6761d1bc2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5135658.html",
+      "bytes": 190103,
+      "sha256": "3f8e30d08e955386582f08ef840babd670ea33313e5da74985177159052be6b8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5135666.html",
+      "bytes": 190731,
+      "sha256": "c870b4af241fce1d0ef9dcc6630de79ee770a0d3e7004906fccf2cd9c5f4814c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5135668.html",
+      "bytes": 190586,
+      "sha256": "5965d8d34d9e8ba687a7a46bfbbb8113cbfd2ea558d10c8c049726fcca5e3f0d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5135669.html",
+      "bytes": 191199,
+      "sha256": "07fe5963991faed95506917f3f86cb1516bc23d5ffeb9286bdc02851d6e1e3b2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5136164.html",
+      "bytes": 188750,
+      "sha256": "e41b3891ee48407df5896879fb8498f55710b4f4d884850f668169f803a0288d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5136523.html",
+      "bytes": 191286,
+      "sha256": "cfea4976196a0cbb6b3b05d8a6b7dbcd2e90b0af999c1cd63dcac5c38fc1fb39"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5136836.html",
+      "bytes": 194759,
+      "sha256": "5e88206a7c23d3130c41e18f2a2e5397da8cbfeb49f0cb614aee65ffe2fec810"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137145.html",
+      "bytes": 192694,
+      "sha256": "06f05d7ea69bd88b9a2d178ecbba31dca15ab210e42668b57694feb7fc532e7f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137312.html",
+      "bytes": 191202,
+      "sha256": "f0fec5e3bcdcbea0b15bc9977cfbdd4249db61d4ae600b90fb87e3acdbe3496f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137318.html",
+      "bytes": 190561,
+      "sha256": "498f8e930116e0049413ee025db63e9c24c579c69f8bbd17b839c80e3b6abd09"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137325.html",
+      "bytes": 190142,
+      "sha256": "00eb7b1b38d70af123fcb81557db0bf3b89b1c97f9e7ac16bca9447712e74a40"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137486.html",
+      "bytes": 187697,
+      "sha256": "712dfea9a5f1b77ceb7131fac7588d2efcdaadfad8d28c234ffd0afa7cb0a169"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137487.html",
+      "bytes": 186694,
+      "sha256": "a7530b683646c19e3ff2b5aaaff78075b00c810b3e9a7caf6f875ec147c93a90"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137514.html",
+      "bytes": 201099,
+      "sha256": "db910ceb8a4b8ac0339b0ea059d6eeef794e4b1cfd3499b1dde6ef24d323a31e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137520.html",
+      "bytes": 209299,
+      "sha256": "a8d3b1abd685fadff98c74aa696e111a8406b65586e40d2049438508397b1608"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137874.html",
+      "bytes": 188805,
+      "sha256": "47d912f3d29263290386a4274c63525c7921ba04e976c0cb01a2dc5d8d7e51a9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5137923.html",
+      "bytes": 198105,
+      "sha256": "7e662ad8dcd202ffe34c5edf5d6e675f8e81048ce064c3877a96e4f8e2ae0b97"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5138635.html",
+      "bytes": 192189,
+      "sha256": "bd776e2ff961ef155bccb59b3eec7c761006144ebbfa4a8900b03484b8c6eea3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5138666.html",
+      "bytes": 189754,
+      "sha256": "8b6a00c6df3adc877a155f01cdccf50b3f49a3156b01b0eb2f3612b676046dd8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5138936.html",
+      "bytes": 193039,
+      "sha256": "91c494356373f9ce856640bc1a9316db74ad00f7b4805e8668d3eff001686511"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5138940.html",
+      "bytes": 191414,
+      "sha256": "7981a5c5f0d85f929c2ac97c31e4b135e7b74bbcf5aadf0ede92d9c84ff029da"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5138944.html",
+      "bytes": 191981,
+      "sha256": "2f611537eda42230e18d0fc8bdd2b67e0d30664aae2ecde283c848ecf49abff2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5139038.html",
+      "bytes": 187343,
+      "sha256": "9812000e7a9bb9f02dc8878115f470a2e0bd1c5df876929fc7fe85a5efad4236"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5139051.html",
+      "bytes": 205523,
+      "sha256": "49923a1284234a64eb2fe0ba6122a90e845dbd427b65e666826a0e2c9f78070d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5139181.html",
+      "bytes": 192297,
+      "sha256": "494cbbf87145921f60eb56f70bccddf1c7f05731122cdf76c53569a5e23f5531"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5139540.html",
+      "bytes": 188815,
+      "sha256": "44000dbc9b705370260aaf9ac9b5d472c5e9b92a33c8d26d146a05a7360b309f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5139629.html",
+      "bytes": 196754,
+      "sha256": "d388ce19fd54f797c5b3d68ab4623b07888c92a24064306d1e7f268bc0cf72aa"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5139790.html",
+      "bytes": 189388,
+      "sha256": "0f0820904a5120d24b7334e67e6cba31565396c9a90db17f03c213dd8aa4fb66"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140158.html",
+      "bytes": 192446,
+      "sha256": "72f98e113a4e425e132486cc94337dd4eba63f1434d2565dfd760064106d35f5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140400.html",
+      "bytes": 189996,
+      "sha256": "86bfbf7e30a13ed142166518306d2aa59838dd8094521fb20321bbe168d81a65"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140523.html",
+      "bytes": 192131,
+      "sha256": "14e1e442d89d85458fb52d882da852862169978b8be60c57aabc33104031ecbf"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140542.html",
+      "bytes": 204103,
+      "sha256": "7959e967d0772dae6af0dcfef5c661ad4a01b44d87d111f75bdf5131af712e1c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140654.html",
+      "bytes": 188052,
+      "sha256": "b102cb94d8758b2ee2982051e855dd493d4ee427477577c53eb159a579c084d2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140657.html",
+      "bytes": 190956,
+      "sha256": "c91e0342512cd271cdd4a93146bde7820caf4f4b1cbd0eb430e69803bd51182e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140660.html",
+      "bytes": 206374,
+      "sha256": "ab4f9d88a6afa4a3512cbc95dbaf0cd221a0780514eb57559a1c20b9ad545d79"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140883.html",
+      "bytes": 191870,
+      "sha256": "229eefe6aee0f1930e36a17924f92f22e10edd848ade6f8547512089d655813b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140899.html",
+      "bytes": 209587,
+      "sha256": "cdec50dd96a4da826eef485be28e518b50c9e7c0d071dc76fed29433311c4f2d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5140929.html",
+      "bytes": 194817,
+      "sha256": "69176be6ec19118eaeacde02934895eed03d25b0edc8b8fc7b70d4fea2d927d4"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141276.html",
+      "bytes": 209190,
+      "sha256": "3bacc70698851a6822757a304eda91db678e607750871af9056c466bfbb66820"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141293.html",
+      "bytes": 192582,
+      "sha256": "85a66aa2c9567bcc469ff3994a2c0ccb97b11a9a10389f86e4bc9e7f0dda7dcc"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141344.html",
+      "bytes": 197539,
+      "sha256": "c323aeb716022cbc85713ba263d1f6ffdda4550e52d59c3be73c68a027a3e783"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141556.html",
+      "bytes": 189761,
+      "sha256": "2c13db0cdc39b5fa3d643b21c462bd9d7733d12abe3f9adffa60aedeb718c5a1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141557.html",
+      "bytes": 189472,
+      "sha256": "99c539a108ec06f69ee2ff80fbcdb079672c1d2103c7ec1c569a9f8323dfc41d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141559.html",
+      "bytes": 190204,
+      "sha256": "ada734eff03d1997f94d539a74028b6ae510dcc3e743f7d0ee4c0508e2bc5d81"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141747.html",
+      "bytes": 190044,
+      "sha256": "4207e500ca27f8df4a9cf65854866a1ddf3a7a5fe22b310fb0ecb0937d9777a5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141762.html",
+      "bytes": 195448,
+      "sha256": "2be69af2dae4a2c01b3fff085a6c719b707565c70dccbb63a74838b5004dad5d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141763.html",
+      "bytes": 193949,
+      "sha256": "8af2364c146bd2f82182a7554a18c07264b700524e19ffcc08fb2f381ab649c9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5141932.html",
+      "bytes": 189920,
+      "sha256": "10b1341894b781827ef8ffa887b99dd4dbca3737ff266ded9e04ef5d93c9ddf2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5142211.html",
+      "bytes": 192337,
+      "sha256": "a0c43b37190bcd3c2a7a567c3a75dd332f4cad10f0b355163925b85cdef24d5d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5142315.html",
+      "bytes": 189034,
+      "sha256": "747d24efe356398829d01e0bbb99273e0e2105d6e64744475c48b5307700092f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5142321.html",
+      "bytes": 203079,
+      "sha256": "00f91581dfefb2602cba7da9df81341a7ec066ca7feb1a01e7c06e4f12367227"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5142410.html",
+      "bytes": 193494,
+      "sha256": "a420ef470c74c49f2d07d7993c65d5b0edb11e5ad598d980f12beae3ff0d585c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5142806.html",
+      "bytes": 189549,
+      "sha256": "a5afb5f9d047d8eee49dfb306b0332b32d98419025ba280a5e86e0eeb0c76903"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5142963.html",
+      "bytes": 188508,
+      "sha256": "fe4b2b4e86330bf80db1a5c517dd622301f45def7c6b23fe491e678324034c4b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5143179.html",
+      "bytes": 191806,
+      "sha256": "f89bed98863f45006815eb8f9c50cfc6c3dbd193e9bcaba72ff1c6f5ca9f44d3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5143183.html",
+      "bytes": 190091,
+      "sha256": "2a1f3ed1467b539a04b5e55adc3c22e4b360ec66ecb99fd8c050d944a441b710"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5143184.html",
+      "bytes": 188891,
+      "sha256": "532248e9bc5228a923c2d08658b6c7c428759fed8560e2d353b29cafaf5e8194"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5143797.html",
+      "bytes": 192268,
+      "sha256": "5431870f2c3a5a9bdca88b84f9848a39b2ce3e63b04f2f7f3fda031fad1ba5d0"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5143936.html",
+      "bytes": 191168,
+      "sha256": "d6afde1a927dd4303b8ab5e3afdf265bbd48e55fb5d06086894cf789ae03efc4"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5143939.html",
+      "bytes": 190538,
+      "sha256": "1185577a8d954dc78aa5e13b7277f321e717d5b38e59145ce670497380cd9bac"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5144165.html",
+      "bytes": 183680,
+      "sha256": "1f95016a024bec6f16d8768b369e96f070c99a9d6940ee1c388655f82192a129"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5145026.html",
+      "bytes": 189482,
+      "sha256": "8361c4f56c62ad9d97d6938104f053eeb5eb67302be3d97fe58bffd8b911360f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5145029.html",
+      "bytes": 190500,
+      "sha256": "d10b8132fbc1af5790f74401bc963bde5082a2e849ccc68c550152e1eb95da98"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5145050.html",
+      "bytes": 200487,
+      "sha256": "72e66af817bc0b4bed39f7d591e23e1f44b5c5a87aaf95b636fa29f1b0e6ee80"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5145688.html",
+      "bytes": 208297,
+      "sha256": "75a54e5243ed65cead9a915d674d3947778be2d6d10b68fb1f0a30654a7da052"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146184.html",
+      "bytes": 191602,
+      "sha256": "2232152e9de029354e83316a6445d6413cbb2b5fa212527523c0d66e5f294e41"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146294.html",
+      "bytes": 191218,
+      "sha256": "8f115deb2c8902ebe4a66b8800b92185bac5ad6c870442c594dbdba006270e6d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146297.html",
+      "bytes": 190913,
+      "sha256": "95c82b2798664c9153a89e3d9281aaca8d887916175454c036ef35fe3d88873b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146298.html",
+      "bytes": 189575,
+      "sha256": "6b2d7c90239be6858d945d0fd6150cf27e5ffbf4b7c02697f4cd92bd4d5f5af1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146409.html",
+      "bytes": 199325,
+      "sha256": "e0a52e87fbbc18f7f258850777472d9f5d98dc1bf6439ab6a0c6723967455f63"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146600.html",
+      "bytes": 191264,
+      "sha256": "aa25bfe9d0d7ce9a41a10132491437a8d17807e9fc316f4667f1b65b720b1ac2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146814.html",
+      "bytes": 189270,
+      "sha256": "f79746ad6bd7592b5decb1c2cc00cb0dd617fda42228b7431841604f2eb579f6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146816.html",
+      "bytes": 189660,
+      "sha256": "4d16a04b79e3fec39492c9c553db7469dd5c39c71ea8f39fc49db82323002f20"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146817.html",
+      "bytes": 189862,
+      "sha256": "eae07f3f9865e789be73683ef8cee1bf786fa4ee97d7ba984a31062092cd0a81"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5146912.html",
+      "bytes": 185781,
+      "sha256": "287e1fb70165b74da574dd98e705ff426466e965deb0ef525ba01113182a9951"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5147739.html",
+      "bytes": 193127,
+      "sha256": "e3c28eae861440e096d3dc29c3cef8b18df10a44419eb9cf169b490495ec4f98"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5147893.html",
+      "bytes": 186995,
+      "sha256": "73320eb9c80f9964ca726cac17d734e26b95ecc4f204549adf109dc77fb7ac80"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5147896.html",
+      "bytes": 188640,
+      "sha256": "2ab594a80356c5fab7306a82f7c6d46edbeac9cb758041f89690c5e2473e1246"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5148427.html",
+      "bytes": 191456,
+      "sha256": "d76f9aae5346a4a389b93bfdcba11babb652f08706c090c08ddd4b105b6ffcea"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5148443.html",
+      "bytes": 189561,
+      "sha256": "ff8a15474d2019b226a75aee8f464bad887ed22b85f923b6c1bca5103beb329b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5148445.html",
+      "bytes": 190866,
+      "sha256": "7a6788fdd219353eea40c0e7743bab84f9dc544958acadc2bb9c0d06be67b548"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5148693.html",
+      "bytes": 190400,
+      "sha256": "8f7b082c1f9e2902602de9db0d80ea85dd3d6d96fe3fdd1b83050337bf271ee5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5148706.html",
+      "bytes": 189462,
+      "sha256": "59eba77bc3eb3437a49926d6aad7b994189741ceb9b8483515c2f27acd50dda3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5148713.html",
+      "bytes": 206814,
+      "sha256": "1b82efae85a423765180700b7cb28c8f6090befbedad9294649fddddb41ad8fd"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5149268.html",
+      "bytes": 191567,
+      "sha256": "10d6ac52d381a4c3cd71ee7b2aac4fcfe9815f119479482669f7677e4b678956"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150012.html",
+      "bytes": 189633,
+      "sha256": "823c1f297b1fccd7c3de265630f7da1a645263069558d65bb769a1fd33527f4a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150018.html",
+      "bytes": 190005,
+      "sha256": "731ae5a0dea284ebea0de958606139ea5d755e60aed4778577d3cdf6217ea6ae"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150021.html",
+      "bytes": 191320,
+      "sha256": "92c737cc6cb902cb37750d6003ca48f223d234452a048ec70f32061585108f7c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150140.html",
+      "bytes": 188963,
+      "sha256": "b99a68d2ed9e5b6749a21b5da2fc20531e2c865c6b1ea479d0c6e766ea9a6a00"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150144.html",
+      "bytes": 189256,
+      "sha256": "bf72aa9210574ce506c442ee1ee896270595d8b8449e100263ab41c61d02ddac"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150166.html",
+      "bytes": 191731,
+      "sha256": "cae019503a9d331e2ef00cc1329d979c8bbaf188310f263d81a182a711d0eb68"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5150388.html",
+      "bytes": 213964,
+      "sha256": "c41e9504c62db1ec99963c5e6c79619546d0dfcdb4b548801f4a2dbfd316825c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151055.html",
+      "bytes": 192498,
+      "sha256": "24d1a1ef3b14d5655a254244c93d3ef9eac90d32ab29cee1f19fcf07725e95fc"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151122.html",
+      "bytes": 197274,
+      "sha256": "71b6bd6937bff556ac6a9f0bb880433c32464f8a877820cc3e45f7aee874fd27"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151130.html",
+      "bytes": 190769,
+      "sha256": "80b642be306545dd872fd1b7c025eb7a2bba13305a3f6d9872a5a876e800e6b9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151136.html",
+      "bytes": 190530,
+      "sha256": "deef6c7dae12112fac2ade1099f34004e7c59335d5d7c4d8f37343461b96d490"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151720.html",
+      "bytes": 208256,
+      "sha256": "276b43037a85a15b492f603135301e8e74d76dde43e5dfad845a3b24719bbee1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151726.html",
+      "bytes": 196849,
+      "sha256": "09a7d346ea7d4cb815ff670c8a05a699a8f3a895971d2d8d88d699041860b921"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5151735.html",
+      "bytes": 190459,
+      "sha256": "1b59bdb99fc286c96ceeeec6d385183bd1a3cc3c81f922476f04def282dd8efb"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152037.html",
+      "bytes": 188637,
+      "sha256": "aadbdf13a65c5f6ec0e5de993e1c6babb5e4c0c09ad159d825d60a88e2377a6e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152044.html",
+      "bytes": 191083,
+      "sha256": "03d93e527fa333933a9e7e7136eb4f4294544a58da8e92f813bb1aefe2863428"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152046.html",
+      "bytes": 191209,
+      "sha256": "7486f07d72eccb781f6df509ea611fbdfbb6287f6e9cf3a70bb34fd8c05aab34"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152115.html",
+      "bytes": 197347,
+      "sha256": "cf9d7ed0b25d3c90817a9ed3e970714327ce685f2ab8e83f9298f71262a51272"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152677.html",
+      "bytes": 191908,
+      "sha256": "dab6671d3c5de0a3e21e4176b319d515b8131a4895b71caf58e32ac2c2194c7f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152792.html",
+      "bytes": 190656,
+      "sha256": "3f625ffd2e90c3a4e9f0c284a2f694a423b2304d233aeff96bcfb0d996b94b36"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152793.html",
+      "bytes": 189312,
+      "sha256": "6b901b14eb0f306d0ef6faaa852740e345f6d22c58f59e4943501c55ef08e7ce"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152809.html",
+      "bytes": 192414,
+      "sha256": "325269ea1c32b1a072ebc0155b876a4feafb9ac5d26baaaaad54aae3b0088d41"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152823.html",
+      "bytes": 209953,
+      "sha256": "cdd5b937ef86186a10b77bf35652eee48a72173ab031b815be81fb9cdd7b8a40"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152889.html",
+      "bytes": 191260,
+      "sha256": "4c333581d30c7416ac1e60ca50d60dc2ebcef85d2bedb3daa966e05c54d5aa74"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152911.html",
+      "bytes": 208457,
+      "sha256": "9823eafd5d18d3671d3df380eed8c935e3b1d472322ca2c2179f519c9dcd8bee"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5152938.html",
+      "bytes": 206190,
+      "sha256": "c9007cec849d83351422cdbc583f21286b469cddb37dff0ad5b5dc33aa75a2f3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5153326.html",
+      "bytes": 197640,
+      "sha256": "296c396b6ebc9be8a452ad77b203004ad66da60b42a1bbc185bde91328f040e9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5153402.html",
+      "bytes": 188788,
+      "sha256": "a6d75da5a462ae2942a4e87aef7902c85a6b2eda1ee1830d18a0c96d1639e094"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5153411.html",
+      "bytes": 210781,
+      "sha256": "926da3df8c4909b5ad5c084941cd2a762fd8f6e94d58021f45b3c59975d1a03b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5153432.html",
+      "bytes": 191409,
+      "sha256": "14810758d2f627fec7497a6863546e351c974fae4618b1c7ad11109523f76f15"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5154114.html",
+      "bytes": 184692,
+      "sha256": "ce5ad1e9c64ba9c2412972781bb4b37b5c7909ea7b5ada7f9a7b2ed873b76e75"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5154411.html",
+      "bytes": 192067,
+      "sha256": "61d53bc5cf818194f02f79221d6a06c2919b34e9e0438ed8ad4d1fbe8f8417de"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5154502.html",
+      "bytes": 198635,
+      "sha256": "f176227fdd670d88ea4f5d676a0a4a25ba5343d9a40011cac40f1937133d645f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5154506.html",
+      "bytes": 190995,
+      "sha256": "a99cc39e1b7ab72c296d56ffaf57463a40c6af9b3ffdb61336fd99b46ad56202"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5154507.html",
+      "bytes": 190507,
+      "sha256": "b1cfba0a6255c731366d99d1a74d6ea25e245818851d5606d944af110f1e38da"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5154713.html",
+      "bytes": 184412,
+      "sha256": "507c2a661429565c7279dd33c479e5fb9a335709b0dcee21a1af7a657f902c75"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5155148.html",
+      "bytes": 190132,
+      "sha256": "986d8c8c3fd06b059dcca681fc8add1d1b7af0b1f19b83af9625875712a25b62"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5155150.html",
+      "bytes": 189446,
+      "sha256": "2cb793158b7df05604b8257c89ebcb1aa7814454889e61fd6cd0437bfbf22321"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5155151.html",
+      "bytes": 189763,
+      "sha256": "8cb9475eec9ebfa1e8c43593325fc63f25f70de3ee7eb0c190acc0666a0bb28e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156025.html",
+      "bytes": 204545,
+      "sha256": "0d9449b5567d1d9d86ac459a91999bd49c04f91e082e4de5910a2fe933eb07c8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156119.html",
+      "bytes": 192068,
+      "sha256": "eb916ff9fa5dab73d9d198570397d4d4c4a76a2a39d6ce5d64baccc63b728307"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156269.html",
+      "bytes": 191743,
+      "sha256": "c8f02aa92bb2197ded337dbfdee0073acaa28c469fb1e2ed5fa922c7319110c1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156271.html",
+      "bytes": 191208,
+      "sha256": "bbf23b0764e80af8621dd09caa8869fea8b1386bfa357b159a47559ea51915a5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156277.html",
+      "bytes": 190461,
+      "sha256": "2e62a1b939d55a63296ec84fa4a281a4f52dbe4737642595f9f2b392da040338"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156284.html",
+      "bytes": 196819,
+      "sha256": "6f3dfa0b8c8becb8196e332ee4dad2b30c3b85dd5fa2c77416dd617f3842d8e5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156328.html",
+      "bytes": 215424,
+      "sha256": "3043a9a4b7d937eae7e6cc4924c0b89bbb5f4d46efd161a31ffbc6b42acc1cda"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156534.html",
+      "bytes": 186706,
+      "sha256": "13a9ed72e6f5a63bfd0f968eb6eb7e833cdf3ab5f541d6a7ee36ad97cd27729a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156804.html",
+      "bytes": 188406,
+      "sha256": "559b3d3ae7f36749413db9c711a719e8deada4573d7d9c67ae72a4b82ee92aa9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156825.html",
+      "bytes": 189615,
+      "sha256": "b2cdb6155deba63eba813daeb2fae2854b999b76891e9ed22bbdb86ca9945ec5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156935.html",
+      "bytes": 189683,
+      "sha256": "21d4090af01952c1c428431a46e0a627590b63cf9f91c58c5ff186ee13f5def2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156937.html",
+      "bytes": 189903,
+      "sha256": "18d3ba01cf00071aa1a957f1aaab70634aea4cded7d31349996df290ed37bd9a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5156943.html",
+      "bytes": 183823,
+      "sha256": "ed8f1fbdbd268103c80df8e6def5ff2129bbc9e8958bb50f56d1d9f88ab37587"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5157229.html",
+      "bytes": 193847,
+      "sha256": "ab56cff3290bd359038d4a2deece5612732c77d511aa27668054359bf7bd50e6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5157500.html",
+      "bytes": 188789,
+      "sha256": "718835206068670fd49986721ef98aa12b58c49ca875296c55de17551bd2e6cf"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5157502.html",
+      "bytes": 205138,
+      "sha256": "744011441bb8dd058b519c47070f401516162e04d712a2fcae5bcd2537f977d4"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5157892.html",
+      "bytes": 191059,
+      "sha256": "d3ac8ed4ce1c7df8b88f4d9d9b47d9da6954657f8056d20f2f4efcb3e86f0f70"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158134.html",
+      "bytes": 191165,
+      "sha256": "853b31345b2cd43c1756aa7067095d8ab803c5cec44e34edee08fd0ac44de0fd"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158137.html",
+      "bytes": 190073,
+      "sha256": "b1a8d1b786e2ad006bda33de36507e142658e2284bf0eb333da40db9b2d0d4f1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158138.html",
+      "bytes": 190713,
+      "sha256": "ad8684c513008ca81ef5bbae850242c36e7b6faf4295d21c9973e9377c535e78"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158618.html",
+      "bytes": 189571,
+      "sha256": "4fc63be2f2fb5cc14d1faa819aa8c06e6155cade58f6dd3e42c33383142f4248"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158722.html",
+      "bytes": 186152,
+      "sha256": "650480ffb79499c08e993848d93a7e9801929b1b8c8f20887bec08531bf9b1f9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158845.html",
+      "bytes": 210451,
+      "sha256": "83e9e167aacad5cc9f733e4b8fac922877885afc44b1dc9f9f7d6e810b21f6c2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5158848.html",
+      "bytes": 188798,
+      "sha256": "6e36fa86716aa03e7d4e60ba116c6cd13fad0d3a0ec688599c4ccd9a7b2eb210"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159042.html",
+      "bytes": 200394,
+      "sha256": "1b49d76db9866b66014f8af4cfbb8fc08670a148b4e4ced937471b8770f04d26"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159043.html",
+      "bytes": 195120,
+      "sha256": "609a9c0f0487a0b13763c34ae7b160ac695f02952ce126c594e17cd78f5191b6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159466.html",
+      "bytes": 209747,
+      "sha256": "e3d7b5c72f8278b1e4027ad6085d88783fecdb90ae4bc8e98e0a3a58fee12671"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159640.html",
+      "bytes": 192548,
+      "sha256": "494fbebbc314b2f0765030fd778a3f916ebcd28a8f1712e3d4a592e70738ada5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159895.html",
+      "bytes": 191106,
+      "sha256": "2b66799c6056535ea1b6c61b3c64d8bf28bc87142c740e8d88d14b802328b934"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159896.html",
+      "bytes": 189801,
+      "sha256": "a8e985a3b7bd55ecc1f64a4c5d2a3a51854277685a608cf040b56e28644bc014"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159905.html",
+      "bytes": 208991,
+      "sha256": "9d6de10a8e154048e5a971f3e4c8f48e2fe8bbb17aad4a543fc8ea835a56d0c9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159976.html",
+      "bytes": 198728,
+      "sha256": "8fbac349da5eff89528900e63d5f83492f8a6a933c8f2e132f6da96870459f2a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5159984.html",
+      "bytes": 206314,
+      "sha256": "3cfa696a6c6f42b4c1c4ae5f1d9452015f0af4d779e891922928792f1464bc24"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160099.html",
+      "bytes": 211162,
+      "sha256": "e0564eaaa3ffc194ac2daf5b3ce0465233f6faffdc03c9a02551dfdf1b8f9a17"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160105.html",
+      "bytes": 202922,
+      "sha256": "767c7feb5017fde2238c72b9877b6af9bf0ded9ef0f43d817f8cf2a6b894bb90"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160363.html",
+      "bytes": 213725,
+      "sha256": "f5d38b5d3fcd2ec73673e8f593fa24d048d363d905e52c93e10487b538a31093"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160368.html",
+      "bytes": 189846,
+      "sha256": "569aeac3c787d675b91cdb3c9fa1ca3af98ca94e7c800098d786bae0ed4e6e35"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160371.html",
+      "bytes": 189724,
+      "sha256": "7b7b93225063dbd967fb3f43a80bb304894813ecdbe2537326d3c4acb68ae8b5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160424.html",
+      "bytes": 210510,
+      "sha256": "e005ca0675feb1c519bb33c719b203452094dee40275c4aa49c43ddba8a31385"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160437.html",
+      "bytes": 204920,
+      "sha256": "84d422ba751d8cd1e406d41069bc1d539dac928d7fab41329b4ac8da24dfed0d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160438.html",
+      "bytes": 209920,
+      "sha256": "6201817c0e290f45eb5d2f24948269311e76f78aec1bb6bf7474beb2a4b0804a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160679.html",
+      "bytes": 189144,
+      "sha256": "f1a21d89711fc8f9dd1fd7c6dbeede3f1b85e9656dcfac072317de0a91d929a2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160763.html",
+      "bytes": 188365,
+      "sha256": "8c64114f6805831fd12531f8652021a76b9fac24141cc57f4e0466012e828398"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160764.html",
+      "bytes": 191181,
+      "sha256": "be75e4b560a367dbe57280de5ee4df9d1058c1e34d59b971775a33a594f3fc2a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5160848.html",
+      "bytes": 183865,
+      "sha256": "915c5d40bd05a5f3c1cc98de02f47e1f5a2538acd6ea649854d0ba31d18d98f4"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161069.html",
+      "bytes": 207000,
+      "sha256": "165dad13a7cc8a20f5fe6f64eca4bf6798f8bf5b20f1ab4054d614bde5877b64"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161362.html",
+      "bytes": 191666,
+      "sha256": "639f0dd3f569ed0cd26c9afb97986c1b85f26bd89c00be8dffc60da8f79f8c63"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161451.html",
+      "bytes": 191950,
+      "sha256": "eca8c8c4aad451ddcc40a7c46a0144f7071ef6f413dcae28c57718c46ee81ecb"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161454.html",
+      "bytes": 190990,
+      "sha256": "87085ea1029deff97ebaf10ba2e5321411a0a2b9ad8f0fd60a1de90b0e77af10"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161528.html",
+      "bytes": 196865,
+      "sha256": "1c48690ebd80536f71d792b78a82c9ce76cd92445faa8c007a0859e1a7ae4942"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161533.html",
+      "bytes": 209901,
+      "sha256": "a1f925392daae2f1772a45c660041ef88e9a09e7587be132552d09acc07d514b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5161796.html",
+      "bytes": 200273,
+      "sha256": "aebd949b76a6598292d73c7b44e9bb658c737d58ccee3541736a86897aeb85bd"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5162061.html",
+      "bytes": 189690,
+      "sha256": "2fdd5b2ebceefb87b39fa5fa38c4456ada5839098a17a382912ea13eccf16a19"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5162062.html",
+      "bytes": 188948,
+      "sha256": "5cf699917df4bf1fec3b2081d0630eaf81e1b0b1724701ea98ae4cc1a4c1aff8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163012.html",
+      "bytes": 192361,
+      "sha256": "0b4aededae51c30cc25d3abd1d9314fe1f59077db7dd3cdeb6b8288cef777e1d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163127.html",
+      "bytes": 192006,
+      "sha256": "861bfdff159c1e61c2e2e53bc094ce1178f34bf3d9dc17a109801462fc29085a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163129.html",
+      "bytes": 186999,
+      "sha256": "414023c3afd4278f99636a2fdb593a44b0936af7d7e13fbaba857fc973181901"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163146.html",
+      "bytes": 211290,
+      "sha256": "77117115f3c1f9e3b978f32aa95a95c515ca559e8c5bbfeadfd7d16352033610"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163533.html",
+      "bytes": 203576,
+      "sha256": "69fffffdf00cab434762ace3aa5c95339d933e2efdafaaf41cf579394ad31c71"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163624.html",
+      "bytes": 190311,
+      "sha256": "ff7e2594e9a230f2a5348f9891279e6cde5a4791ad8c8fe2daf66f9601b9d338"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163643.html",
+      "bytes": 189926,
+      "sha256": "991a9fbc6db2ff03274f76378ec46c93439250f904f3fe80393c9db21ca8c3a7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5163742.html",
+      "bytes": 190177,
+      "sha256": "6889f6f8ef0004d653bd2baaca04fd7aaa3b0b8422359a15527b01fcb8b36e84"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164351.html",
+      "bytes": 188971,
+      "sha256": "6c63238ae3034464697241334799779fae9f944c59abc50aa2546bcc33cb4156"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164529.html",
+      "bytes": 192365,
+      "sha256": "316a9c51a316d602bbc2b5fbe96ac2578b3adf28996934450878da741a20dd9c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164600.html",
+      "bytes": 190774,
+      "sha256": "5c864e8fb1551cbda6967b05820ee934788be7fbdd80f2b28a506b3aa23fef68"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164611.html",
+      "bytes": 190891,
+      "sha256": "55dfedada84793d3c3c3e71baf16d28e6c8dff9d46794f01434689fff7eaa968"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164639.html",
+      "bytes": 226764,
+      "sha256": "7759804d5d342fefe1bd6cdc40ddde6dd06b06a049ec9e0381e0dff7b14ffda3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164646.html",
+      "bytes": 210574,
+      "sha256": "49a0a95909ae242b8031d02390ba99bd394631da97e10dd3e76a5f4b37813dac"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5164687.html",
+      "bytes": 186615,
+      "sha256": "d677756df17ef5250ebec1b7c09522cf76536e8f8b74795cf55e6fd9e5cdb873"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5165028.html",
+      "bytes": 197779,
+      "sha256": "78f35fbf2a43d424cb65ea1c725d535ba0e0a8896ccb78284ddebfed14d4f3e0"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5165134.html",
+      "bytes": 184643,
+      "sha256": "28c067ed6837827c16304e1ece7fb05e5f0c1eddbf567062644516057f66ad9c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5165306.html",
+      "bytes": 189214,
+      "sha256": "2b8bd1eddef8bccfbc0de3ae1effeb53eea848f3c785c9419b357172dd45fa98"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5165309.html",
+      "bytes": 190421,
+      "sha256": "4f842b1bae45a6267d0f6cdf0b5c673092cdc883274a7e8ebd853decba955b68"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5165645.html",
+      "bytes": 184853,
+      "sha256": "0fa17a84180bfc308b7799a4ea594215fa39de38b0886140ac200d92245b1296"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/culture/5165775.html",
+      "bytes": 188884,
+      "sha256": "8e2a1c6518d956db077fb24dba250c0b66baa363fd8e2a0089d6745edf0b8d9f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5132951.html",
+      "bytes": 189691,
+      "sha256": "2fcf93adf795809731eab18f8417ee80d1743801f06b8b9262db910f324d078a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5133622.html",
+      "bytes": 189378,
+      "sha256": "4f15b31ff87488c3e5590494c2ad550faeac0b5627672050c6937178858688e1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5134415.html",
+      "bytes": 189218,
+      "sha256": "15615562232d9f5e15aba0e3fbb006fa199b811eeda8575b5e2673bd5659ed5b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5134843.html",
+      "bytes": 189375,
+      "sha256": "de8117eff19f3713c4a4fb69ee5dbff56e906db04ce97ded55c88aac39a98374"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5135657.html",
+      "bytes": 188645,
+      "sha256": "f015e4b5600e47d75a29bf7bea153a2cc0e2a3a47af532d17f054528b4edf424"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5136165.html",
+      "bytes": 189176,
+      "sha256": "42b30c68faa441bb3c9c4c47542ea82d36984c68235ca617a1cca72aa339119d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5136517.html",
+      "bytes": 189410,
+      "sha256": "7a3086e8626fa82b86fbb7a4c4488ca35387afe997ca01c54bc0a344a2ebd951"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5137328.html",
+      "bytes": 188542,
+      "sha256": "e856b12c0ef22acb7ab11f067050f3405f5cf720e0f908f01d51db958f38a09b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5137872.html",
+      "bytes": 189220,
+      "sha256": "22859b007a6880c6f27bd81891a5156e075d2ec02302ae6f29a1d6df1d2d1d74"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5137925.html",
+      "bytes": 194598,
+      "sha256": "d26d8da61e87046e8603d39f78bc40610cb88c26a59a4df4a4801a1c93eccab5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5138667.html",
+      "bytes": 189250,
+      "sha256": "a724b2760ca428e67371067ccab6ee39e46552e5d7c3363439ab97e8540aafe0"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5138669.html",
+      "bytes": 189612,
+      "sha256": "e7caf3c2af0503ebe70879770c2d6d50f056eaf163450713d08131d93a6226c1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5139295.html",
+      "bytes": 189945,
+      "sha256": "359d6652140f126e744fe2cce03a1f10ee1f33d6f17e30c02f294b001853e77f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5139539.html",
+      "bytes": 189162,
+      "sha256": "fcb7088768e56adde9f993518032af6dbbce9f7fda9f60fd84291b78c0e19f31"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5139796.html",
+      "bytes": 190060,
+      "sha256": "055f4e081503fd1e32f6d070542c712dac9b885616d919491e4d7183a9709a74"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5140656.html",
+      "bytes": 189787,
+      "sha256": "472b7d7ae4fa6e7026090d6acad1ebed575041517200d6354960bb4afad8e016"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5141284.html",
+      "bytes": 197441,
+      "sha256": "893be8eed63a340b81bedcb338693ba8b32e187ba392c7332c542460aa99de64"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5141560.html",
+      "bytes": 188958,
+      "sha256": "119fafb74ca0ab56435d115f0adda3d401441a4e18ba69319530b54bb6ba3410"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5142316.html",
+      "bytes": 188643,
+      "sha256": "f9d2eb5f60255e3892a77c96ddaaf87523521e4a5844f3b03a135c03302d3a51"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5143146.html",
+      "bytes": 191634,
+      "sha256": "4b473d00ffa99944e49bf93abc230d20d1e2dc1ce1e49e011fea3dfa405e7ce7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5143180.html",
+      "bytes": 189190,
+      "sha256": "0b4af126b64d5d44faaa6d02d0db2d6a5c13353717da9de6fafb824e761e6a59"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5143702.html",
+      "bytes": 189358,
+      "sha256": "b908c6731ea978b0fb64aa8315b9f36a174301a1ecbb274a8afbf1e9decae16d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5144444.html",
+      "bytes": 189585,
+      "sha256": "460a5a3e79e878ea5d5b60b58010e6c41de67c8629ed8bd38efddc73ce1b5475"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5144445.html",
+      "bytes": 189287,
+      "sha256": "cf068e131253b874946405faa9682a5f14b9d4838b4d16750307fbe076c808f7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5145033.html",
+      "bytes": 189893,
+      "sha256": "d48ea2020f1b80379fd323924ae99230db609e738f8eff9485a2f3f7d1766db6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5145053.html",
+      "bytes": 189650,
+      "sha256": "0796c0f54a0bacfc8c7e52a52795d47c56f4d6dd8f0c1d368c78e144baa971e1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5145868.html",
+      "bytes": 192048,
+      "sha256": "46f51585aac213ca80ddddcdc1c567babbf3efd30cd7dad0aeada10ac9a7f3aa"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5145869.html",
+      "bytes": 190509,
+      "sha256": "60b350dcfafe4d6e5243ef4a3aa070fadd5e2ed6907fc922cd6b6aafdea7ade8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5146292.html",
+      "bytes": 190011,
+      "sha256": "e905cbd14b89463ffda2353fbe99a50055415b9039e78cb817efb15545388e8f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5147630.html",
+      "bytes": 199724,
+      "sha256": "b2b9e14eae4a5f99cf0ea8ad91c55f1d00a1d986ab92dc1fa08ea53db0d64659"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5148424.html",
+      "bytes": 188229,
+      "sha256": "1a0ae6bbfbafe00e53095873193c31186d9ddf867ee409ea16fcce3ea1fe0bd1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5148711.html",
+      "bytes": 189170,
+      "sha256": "c491a628559925447c74abf437cf3d721e553b9828106a104b6091138328b4e5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5149049.html",
+      "bytes": 189578,
+      "sha256": "b425834ccf20164f78d3993f5dfa479c8bbb67fa1938a1a75ff1a5c14bae89e3"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5149772.html",
+      "bytes": 184609,
+      "sha256": "3cd36a75162a2d8ef06e64a1d416c2f54ec574f8e0c7297d7b9e34ce13cb7716"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5151214.html",
+      "bytes": 190234,
+      "sha256": "d8a9995b9597a5cebab5978faf3f319cb90a9711002b1f36e6eeed8fc50a237a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5151728.html",
+      "bytes": 189035,
+      "sha256": "77c66dcd390862b96890dc9a86352e288f9a1d54e3a2136e6a270c59deb8f5b0"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5152041.html",
+      "bytes": 189231,
+      "sha256": "556069f3612d165f6fde175acd677e4b20022c0499d13c086cafbbad8fb93c2b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5152042.html",
+      "bytes": 189237,
+      "sha256": "967953dab996d8d496e273028e286c985dd7c3ff3668e61240aae51b6b85b68c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5153396.html",
+      "bytes": 189056,
+      "sha256": "e92aa8b94069fde52136d0a188f899c5eb40ba3e39ff030c697f05935947c296"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5153400.html",
+      "bytes": 190045,
+      "sha256": "2d44f702b91fa07a985f3cadd3c424c171f660915177bb0adbb97bcd618e6361"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5153435.html",
+      "bytes": 189052,
+      "sha256": "3f89533018591a49b986a95be6ffcaf1204b7f9700a6a7093e181e52edb3b553"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5153753.html",
+      "bytes": 190448,
+      "sha256": "72f818adf1ad6cd019e4b56abfd24bd0e4c8423f7551a2cb70401fe618497cb6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5156026.html",
+      "bytes": 187032,
+      "sha256": "a4167570a7bb0dee7815cf954065fdd7881d80a54f2524b8616da29445e6b1d4"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5156828.html",
+      "bytes": 188212,
+      "sha256": "662f52c0e52ad0ba878281bb86205861afce76bd6e61c56bd8665da724ce458c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5156835.html",
+      "bytes": 190455,
+      "sha256": "f5982e031d8151c3c7dddd10fd77e4d5ba9d012ab5877dc9eae6ada89491f6c7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5157501.html",
+      "bytes": 189319,
+      "sha256": "0780e67e856459cabf3604e4bb0d38a435a168adfbc32ebe2830bfc290684522"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5159468.html",
+      "bytes": 189158,
+      "sha256": "01af67ead2c7ffc8b51e2bf733e941eb38c08ae15d4deace95f599bde1251ac7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5160372.html",
+      "bytes": 189527,
+      "sha256": "c5b7bb7985463d1edcea939714c343939043f0b887d080a6fd51d83bafe52f6e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5160677.html",
+      "bytes": 189139,
+      "sha256": "da21d201829b717e9e0e7529518658bac1ee78240492a3509a70c7bdbe495f5b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5161449.html",
+      "bytes": 189794,
+      "sha256": "49822c110bc489b3733b2f469020a851d4df7f1b10ed3adfb040926290b8112a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5161531.html",
+      "bytes": 189902,
+      "sha256": "94b0e8fc2ed530bf9ced513c9b9ba0a45cbe81d528fc1616ccaf608c55ea61b1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5162060.html",
+      "bytes": 189345,
+      "sha256": "377406cbf258906670a03afe83e8ed3a7a7278cddcc5cffc79079bffccb1286f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5162157.html",
+      "bytes": 200288,
+      "sha256": "24e9f6bc570e364b08d9f78734f4df7abccc24c5fdbd4a735a09cff4e9aa543c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5162626.html",
+      "bytes": 189124,
+      "sha256": "8681249c46dfbaee52861493eb8b4d80cac786f13f8dc72fca38ab9104345181"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5162627.html",
+      "bytes": 189459,
+      "sha256": "0afb07e93621bd44d42fab3d4e07a350167ec34f8e48e89a0cfcf04a42b1bee1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5163204.html",
+      "bytes": 189422,
+      "sha256": "c5932b3cd6ba7ace4e17a6ba2c639ed605f1ed641f187ab644d0781b90645017"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5163205.html",
+      "bytes": 190171,
+      "sha256": "b3cdfdeff1237832d038baf4dbd87ca361b5146cb41124acccf0c0d6622b1790"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5163206.html",
+      "bytes": 187216,
+      "sha256": "507ab8ee1585e0ac45febbb43f36758b8d3a2045deb3e8d4b74bf8b6531f19a8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5163741.html",
+      "bytes": 189303,
+      "sha256": "86390471018c4070534fb5199b4225fed1c91d2279d30e6f97b1eec2fa30c8fe"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5164352.html",
+      "bytes": 189284,
+      "sha256": "4bc860ce6a86d365df9a1fe97e24e32cc485081e06839af41d3e6c066b415ab5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5164353.html",
+      "bytes": 189852,
+      "sha256": "3c1f9e751ac085afa91ca703457e823556dc2a0e9085c7cd9082b164cf764480"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5165312.html",
+      "bytes": 189112,
+      "sha256": "ec4e6a872079dac18050fbd1393cef4cc8412132937285ded60e029b6733b5a7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5165772.html",
+      "bytes": 188928,
+      "sha256": "b3aa4230c262645733b8df396df939f9591fd65f5cb92ac004b0654bcf2633f8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/articles/life/5165773.html",
+      "bytes": 188807,
+      "sha256": "22efdd21203c4f2bdd61e6a2ce8844e869e256c103495e77b3cb471f4a0ffc91"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_001.html",
+      "bytes": 206182,
+      "sha256": "223ff8391573c0e9a9e075e36331fee3441c41ac48d0f207793e6f099bbd613c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_002.html",
+      "bytes": 230921,
+      "sha256": "09ea4ff1cbe14fa1b26c7856dc49fc4b6483d5adba19fc51447a03c8a3eed743"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_003.html",
+      "bytes": 207533,
+      "sha256": "8cf986e7f9a60f1c67018a22089048e2c3c497fb4e9a0764e2836175c1bd69ee"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_004.html",
+      "bytes": 219781,
+      "sha256": "01f9c2f62a30fe27c2cd1bfd3f8aa441af8051f7f6ff4fbaa305fa2b20b6d339"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_005.html",
+      "bytes": 244873,
+      "sha256": "a02d1a52be18489773f609089a0f0aec17c28d831eb755ca1ad526ddb2c7c1f5"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_006.html",
+      "bytes": 205006,
+      "sha256": "2bdb6928e0873bba6f8caf96b8314e9cd027a9a7c80579f3d2f44b6df4e74b60"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_007.html",
+      "bytes": 212518,
+      "sha256": "f6cb9ef238e9bd6c3378b7f08f133fa0838e7445149a5c075bf738c73a55dc6a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_008.html",
+      "bytes": 195901,
+      "sha256": "f058a041329f952b8543ca443b89159773157d66aed05de2142990e6e16a81cc"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_009.html",
+      "bytes": 216908,
+      "sha256": "cb2cb034a527bbbba0f47b262d9fa8084e86c6403bf0f369f5cf8e428cc00dec"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_010.html",
+      "bytes": 199322,
+      "sha256": "713672c0ebaff111017b1c3d97ee01b44de031dd5a3df8f0ccbed80b9ba4f2c1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_011.html",
+      "bytes": 206971,
+      "sha256": "bba5fa4966d22d019e8eafe702fb634cf841dbb2c6cfff81efe6bb0564a2712a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_012.html",
+      "bytes": 202092,
+      "sha256": "91ebc811f97f9bbba961f54d56c95ff2aed33d38e3747a352e8614eb9d3af8d6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_013.html",
+      "bytes": 209213,
+      "sha256": "22295e0b2228df8340f115fd4e6e01809fdcd1f53c73a08a7bae561b9edd05d1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_014.html",
+      "bytes": 216116,
+      "sha256": "834e08a9d25a634bdcece88b352db7546fb4e5bf1b003b93ec8754cd80a818f8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_015.html",
+      "bytes": 200127,
+      "sha256": "a80c37959ed01ac79ffc65323544e8207439c81f27862ce10d16f883788a7961"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_016.html",
+      "bytes": 207520,
+      "sha256": "85398e141c157435f9399a55b7ab521fdd70a25c1ae4f3616ae4af885b3513b9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_017.html",
+      "bytes": 200716,
+      "sha256": "a23da9ed9a93a80fe4b6cf9195671233c4b313483266f9f8b728b0cbde1f9dab"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_018.html",
+      "bytes": 206591,
+      "sha256": "1d98c6142151538b9f4af3dc674055c2cd9003da8c65a89e09f319c619c3f36e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_019.html",
+      "bytes": 228073,
+      "sha256": "6fd40ca4ab6ef877a4cfa4aa25161c7d19bb1755795668b219d23e3e139508f6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_020.html",
+      "bytes": 215348,
+      "sha256": "02d7ff6b2e7a144c585677573092655e24b156c204bca2c665e65e615ab90746"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_021.html",
+      "bytes": 199062,
+      "sha256": "752dd840c3103492117671c78105d71487253bf8d69448dd66daba49a9086006"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_022.html",
+      "bytes": 192246,
+      "sha256": "5bb59c92edfc745fbaf6bbac402067ad26db47f05fa1e4e7fed0d106987680af"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_023.html",
+      "bytes": 185900,
+      "sha256": "68e8688249b7e66cb09acd338a3c05e1d1fe4bc44d7b5f19d3ae0064d82cd11a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_024.html",
+      "bytes": 234479,
+      "sha256": "f585b5cf7fc390b1bc64d5cc3397a5413bdd073ac1a78800d33d420f0ea3710a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_025.html",
+      "bytes": 198222,
+      "sha256": "ca6bba11cc8e808bb6de68eca39ae1cac037b1fd5d10ade35e4237faa2aa1b5f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_026.html",
+      "bytes": 197903,
+      "sha256": "5b3c3570df2b88c9bf5775c57cafd88154999e72f240f5a01fe59e35a374b363"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_027.html",
+      "bytes": 200656,
+      "sha256": "28ce4cf15fa92476668ee6f510c6e449cb3fab21d379c854ffc1d7b1f229b52c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_028.html",
+      "bytes": 212464,
+      "sha256": "9d3ff22ce7d7dd8b2e307efca5c56d6a3b8c77defdc67214829f3c69f39e398f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_029.html",
+      "bytes": 210557,
+      "sha256": "a930033121718029bb553033877795b851db1af0f68de4200a808f76ff384bd8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_030.html",
+      "bytes": 220106,
+      "sha256": "90a188a61cc1a1d63c0e57de1243d56b208e92e1e7ed93363edf8ac834b7ec85"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_031.html",
+      "bytes": 197318,
+      "sha256": "37ee49705a805be74c6301226c365aa94180ec0bbc7fe73cd8a0812f2e556f11"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_032.html",
+      "bytes": 187333,
+      "sha256": "7b238512ba9feeb9f0ec17d96d6b9296d6dd0e442f272fde52ef8f7a95fbf6b7"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_033.html",
+      "bytes": 191125,
+      "sha256": "73bc53319a436cfbfcb03af074e2144802b7fc31fb3f85479da142f6795227ec"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_034.html",
+      "bytes": 220079,
+      "sha256": "c49a4f0621e4682a0b1c6c5630d62b100f2e85e23c65ff2e472f1b663983a972"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_035.html",
+      "bytes": 183150,
+      "sha256": "4a297b79e1f01482cc0386afe768d9cf1d930c311de63b727a772063efa4ec64"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_036.html",
+      "bytes": 195654,
+      "sha256": "b9435e63aa44f5774ceaa1c2967e5d6b118cf39ddcd13f9eac44d4af22575657"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_037.html",
+      "bytes": 187572,
+      "sha256": "127ef49e30f0c6ea6fe697ae62439018ce3aa581c5705e997e3b1eb03abbf489"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_038.html",
+      "bytes": 211130,
+      "sha256": "2f448de27e355a4688c4fa6b18bc0c97f86e8064beddaab7132bea10a6a91fa1"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_039.html",
+      "bytes": 189970,
+      "sha256": "1f82657714caae44c63fa2ea28296d484811070e7524fd4232fa5751c8eca71b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_040.html",
+      "bytes": 224139,
+      "sha256": "2c88c3be7d754b4fdf001b9f9251969d22a03002c2dcd44edc0a7a416562ff06"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_041.html",
+      "bytes": 224460,
+      "sha256": "6948468df7d52aec89f8d7fdba36d004a467c7b95a9f7981d3447abaab5896fc"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_042.html",
+      "bytes": 198154,
+      "sha256": "6debd52608006f17997e3acbf03f4c398f0e0cecf1d37bcb3d8d5da9f5919b85"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_043.html",
+      "bytes": 210885,
+      "sha256": "922c71c9918dabbf556659daf3ae767d41d247c017e45d1ad897883d91af24c9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_044.html",
+      "bytes": 188179,
+      "sha256": "2a18f7085a456de686cf4c5fdf95d2c75ee7d327e3c606ba98e23400f5512a1d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_045.html",
+      "bytes": 197972,
+      "sha256": "0822600164e849694373fe8fa8da065f0b2ac21aa95caa0ee0bdc6aa8b6ebfa6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_046.html",
+      "bytes": 198297,
+      "sha256": "6f3b211944a08e7177b86d9d69330c1bb74bb37cd659c4ccf1f2096eef5a3f00"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_047.html",
+      "bytes": 208349,
+      "sha256": "c40c709fd9f5da6234096730f0ccee9d8ef740df197846ed80af35bf076331ed"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_048.html",
+      "bytes": 199248,
+      "sha256": "13178e77cc019a484481260f824b7fdac22ab454f4bcdb5a1930711dde4d5c13"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_049.html",
+      "bytes": 201260,
+      "sha256": "d4851f6819e88eee61ab5ab6cc1c6675a167d88545c3ac625d6377ee8e6ff446"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_050.html",
+      "bytes": 201161,
+      "sha256": "335af5301027fa693d4c7314835dbd1be1a2f9f45a7dfe695e36c8bf62315fe8"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_051.html",
+      "bytes": 180373,
+      "sha256": "31d6cbbe193ae8e17eccc1eaef2da559cde63285be1c0250b7e7d5d05eedeb45"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_052.html",
+      "bytes": 210329,
+      "sha256": "d49fddf11e8bc9040a06dcb549c5fdf0e0dd91cd455b3fff32daa80227290be2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_053.html",
+      "bytes": 195329,
+      "sha256": "3bae9bb30d03aa885c9b0157acf1be701c9bf73d9783a8a49146c344c8156a86"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_054.html",
+      "bytes": 203872,
+      "sha256": "eb842b3f32e718015a6ac5f1447db943b63bfaf56f6e2ca1b128d8225ffed4a4"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_055.html",
+      "bytes": 196029,
+      "sha256": "8a17e4054e21c6c2ff837ad169a0c5547d2beb1120da5bf7ec3b20ff8c7f7357"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_056.html",
+      "bytes": 208895,
+      "sha256": "df21dc5ed0ce7c8d97f46f0aaa823b3c242c53238c5f12090d2a42dc55263d9d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_057.html",
+      "bytes": 226737,
+      "sha256": "13ef47ffb3dca12e75978e7a0eec47427486111be4e40efc6fa0c3e562f89fad"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_058.html",
+      "bytes": 182339,
+      "sha256": "3e5a1a519f79694cc28deb36593d6f1fe6406da07bf5e646538713c8d6e88d16"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_059.html",
+      "bytes": 184557,
+      "sha256": "1ad9cf56e59419f19926debcfcf16aec9fe5b8e3f866f7e8ee3ef9b0adb1fe99"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_060.html",
+      "bytes": 207434,
+      "sha256": "b9a24495aac329c1fdac0b1c2ca51c10174a949d4112998572f3c9302faa6656"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_061.html",
+      "bytes": 232205,
+      "sha256": "845d09a3cf7a03df98c9ce7cf838bf8bdf45f448d5b2180bf6bb628d5024b3eb"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_062.html",
+      "bytes": 185951,
+      "sha256": "3ef50171116cf4d867fc5b2f38f2fc451af6cec344ab93b7c14e354d3f4f7a94"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_063.html",
+      "bytes": 204339,
+      "sha256": "19952c9c9c84223a7b2a1fbbd27080b657f9a70ff581cf168f09ec1e23f54251"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_064.html",
+      "bytes": 181592,
+      "sha256": "ddec8a063ddc53c6a798b259c6dcd763b57be2c43d7c3c7b0125b5bb96afa629"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_065.html",
+      "bytes": 202034,
+      "sha256": "75a64a160127683237eb76f1cbe122711bf38e8bc7133cbd8130d1b1cc785a65"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_066.html",
+      "bytes": 194904,
+      "sha256": "92ba5fe291785172283442603bd11394469b819a7ccb5479b69b9feb4a90958d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_067.html",
+      "bytes": 234834,
+      "sha256": "d8fec70c9b8d41699bed0be041935fb492e81ab900f5a7646c8b18cc2aa64973"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_068.html",
+      "bytes": 228868,
+      "sha256": "f7d739ece861c8ece7e7df093ac7f442c3d23e10076a2fe461c824e8e4651d0a"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_069.html",
+      "bytes": 200831,
+      "sha256": "4cc0a0f629ac077ad8984251b7fea87c1762701e968b6734d261a9d291622580"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_070.html",
+      "bytes": 214407,
+      "sha256": "a28eff41fa4e56f617b0765cbdf4868e83c93f4733ccaffc23f7815920197e1e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_071.html",
+      "bytes": 191601,
+      "sha256": "ca818be184179f7f1125492ee8c699a35f95303332498d195c4b7802c91418a2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_072.html",
+      "bytes": 185081,
+      "sha256": "c5a208d0614bb6786cf9a9e2a24b22bc098dd8e0eca36e6ad32f0064d933e587"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_073.html",
+      "bytes": 205026,
+      "sha256": "55e85329999b00666a45c51571ee0dc53aecf18d8828e3f66966d705d0fac4da"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_074.html",
+      "bytes": 183917,
+      "sha256": "4d81fca17e9b55d5ebe8a65398cde772150d2ba8a921529c83b31c7c7fc9a5bd"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_075.html",
+      "bytes": 190734,
+      "sha256": "4c9424b7eb233c17fdde529440e95d5f2b0ae58e22dfc9a7b72d77975a4f940b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_076.html",
+      "bytes": 235766,
+      "sha256": "d5eb49b6a9776c0ae7b31c4eae1db29dfa926fa56ed9bb4639de1aa9ce39a14c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_077.html",
+      "bytes": 190149,
+      "sha256": "540a2d725e95350c398be4b9732d4b00ef3b97ed8bfd7256eb702b577c4c1fbf"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_078.html",
+      "bytes": 202159,
+      "sha256": "13e6cb5132b988024203f0e3b280253eb9d89318f033885f00d04cc32af5a992"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_079.html",
+      "bytes": 219752,
+      "sha256": "078da500a4188f73ae86e53e5f9f3acae000ea83d95f5b2944788802121c183f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_080.html",
+      "bytes": 210647,
+      "sha256": "22116ed830da8e850315e73c29bc2d35339244595e944b465ef4869d569af27c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_081.html",
+      "bytes": 194838,
+      "sha256": "78c10c9c8006b8c01ac8aa8bcce34401fe356fde53b89490030980baa337ce71"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_082.html",
+      "bytes": 181386,
+      "sha256": "8352742d0f686ad38f993da65423f4fb8cb83cee814300d536060023111fa1ea"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_083.html",
+      "bytes": 211528,
+      "sha256": "5930644e80bd9f5defe0a4488becffc256d93c405c138c2e59193cadaecc2859"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_084.html",
+      "bytes": 195207,
+      "sha256": "411d727f3665184a19248184221b90d04a4e538f37faf744defc0e9554c8483b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_085.html",
+      "bytes": 207148,
+      "sha256": "870cf2d1d937967a588f6dd94f847298939f9aaeb213bbe48f3c34112f47d8fb"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_086.html",
+      "bytes": 185250,
+      "sha256": "a7511c2c4e1b8f2aff3c9b082dbc2e4a1ed3f253957a8973ccedfba2c934030e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_087.html",
+      "bytes": 206355,
+      "sha256": "763ac045c4194456aac7e0f9016978c74cd975f32f17f06dac8f46e19c3f2fb2"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_088.html",
+      "bytes": 203807,
+      "sha256": "9171eb93de6fdad7ade7d4fa781d52bcc0f242792ad3c94af3f19637b25dc770"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_089.html",
+      "bytes": 212054,
+      "sha256": "b2be1198ba9beb106f7909d2ef9b04bfabd726f30d2e1504325ad705f6819f72"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_090.html",
+      "bytes": 221733,
+      "sha256": "2fc05fdb5110d6b9536661efb32364b9ec2361d829ee8e26cffdc7c1bc47ec1e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_091.html",
+      "bytes": 190456,
+      "sha256": "f3f749754f6048510d5764c495e8eb0cfbf6a4a48f1150af245a7d90db171426"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_092.html",
+      "bytes": 212187,
+      "sha256": "42615d4e0b1a39fa8a39062092160d4c8d584b81044966d4132e562761b3ab5f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_093.html",
+      "bytes": 179836,
+      "sha256": "53735ad111d28756419c6793759f27cc8c0375c9c406d7f049153383ac650024"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_094.html",
+      "bytes": 195272,
+      "sha256": "c5b94679324a4357d3be2e5a4c3bafd0a4fd312f44dbfb52e748b0e1058e051e"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_095.html",
+      "bytes": 235730,
+      "sha256": "9b2fbb1173f73e623e5ffd09dace10422df300909f0d1b7b01583d56cf5c62ce"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/culture/page_096.html",
+      "bytes": 203971,
+      "sha256": "08b809c3c16007240d99798e9520ac2a206d7615f5f1f131c27a628a649efa05"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_001.html",
+      "bytes": 203447,
+      "sha256": "e86bdf0a35536e6e93858a3425fab83cd6072e239a5fe5614281725b07710f7b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_002.html",
+      "bytes": 185907,
+      "sha256": "dab93553b80df5a7131e25014c0de377ca3eea44ec53b54950a11e6672b73d22"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_003.html",
+      "bytes": 190527,
+      "sha256": "12ecfbed248632580e058786d0f0773f53a1519ce46b2ed5a94bf5bac29ca95d"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_004.html",
+      "bytes": 197435,
+      "sha256": "bbce0b9efcb785be47f0b31f2f7f975eb82c287e0e964e066081dce91314a5c6"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_005.html",
+      "bytes": 208780,
+      "sha256": "d9a9b13ca60ba6944c763773b2a2f8869b606a99c00f7e8bb61e69b56315ae6f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_006.html",
+      "bytes": 193557,
+      "sha256": "f79be15b4944e65141ce6c1231ec6d8e0ca6f44ef309c23085094d20c6b17dbb"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_007.html",
+      "bytes": 200615,
+      "sha256": "82f63fc2aaa5783db73d7719d0421be128dd18a0a651b8d9d554eca8756d3b1f"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_008.html",
+      "bytes": 192181,
+      "sha256": "a17c58069fe3a859957160ccd1587c57768e760ba4508b1d215cc0fa8c75e16b"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_009.html",
+      "bytes": 182242,
+      "sha256": "82d900218bc2170dd9774a3c614db97ffe6be83e9a67718d912aedf8d6eb4713"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_010.html",
+      "bytes": 221813,
+      "sha256": "c40c755982b97f5312e9b91e7a013002c53778f794a42dcbbb917f233b8b51dd"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_011.html",
+      "bytes": 197868,
+      "sha256": "d6bb1a7916be3a8a96ac17b9c12c44c64a5c058f68b94179550d73e97887bed9"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_012.html",
+      "bytes": 197035,
+      "sha256": "0c03c08bdc23237a431ba9fa39f57515cc26dd4af0de88877bf4a6fcf090bb4c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_013.html",
+      "bytes": 193367,
+      "sha256": "b5d535316ebd1285d64d65673e42686ec4add23cc032c78bf9870b6813d35454"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_014.html",
+      "bytes": 196319,
+      "sha256": "6efe457b05f350766ef952351879077cfb83f55229e42aee236aaf2367de9beb"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_015.html",
+      "bytes": 204086,
+      "sha256": "a225185d49addde8699ac41c5acfcf539b278dc5a51a9e0e91d731f68ed15013"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_016.html",
+      "bytes": 203333,
+      "sha256": "e5011bd8e0c1348e7dd36e1cfb7c508fd0602b9210f62ea6b906e15999e9d938"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_017.html",
+      "bytes": 195967,
+      "sha256": "e91c8b9e190bba137bd0b6f2d41da470ab2f5bf0613cc133438e85892f6ab4dd"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_018.html",
+      "bytes": 190943,
+      "sha256": "66c3264236d6a92ed77416370d12751d3a7c3be811fd66d34e29f69c5f1d535c"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_019.html",
+      "bytes": 193301,
+      "sha256": "f8c67bcf4567b995c128b4eafbfe5967c280558895b0e6c1ec98f12ebc916898"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/mbn_culture_backfill.source.json",
+      "bytes": 245787,
+      "sha256": "d7f52f1599d36dad38f18c34305d6eced6d9ba7ab5b9617c244b36e735690895"
+    },
+    {
+      "path": "data/10_raw/mbn/backfill_20250808_20251231/index/mbn_life_backfill.source.json",
+      "bytes": 50808,
+      "sha256": "18b61ba91425f2fc2b8341046dcb8fd9eee27ec6936a6845c1290fa65eb17f96"
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/backfill_article_authors.parquet",
+      "bytes": 9894,
+      "sha256": "9a69564cdefb7d06bb68e7f315d9bf638ccec0517e8eb8f0353bdf342a608c4f",
+      "rows": 283
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/backfill_article_body.parquet",
+      "bytes": 1856009,
+      "sha256": "e2fe692f7a8b6c83098be504cc7311fffe648507a092e1c417a2d12f582cc368",
+      "rows": 283
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/backfill_article_body_block.parquet",
+      "bytes": 1993456,
+      "sha256": "b455d0d7ba5967f8dbdfca5b92002bb95ef08886305e3a649f98af21bd814ba6",
+      "rows": 6072
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/backfill_article_index.parquet",
+      "bytes": 85264,
+      "sha256": "0d12ad5063b9d75ff57cc550abbd3871ae7766d205f7a3a55060084101c3855e",
+      "rows": 875
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/backfill_eligible_articles.parquet",
+      "bytes": 35425,
+      "sha256": "735069cb661c88e89b2e48d3a31d82e285b287668fc3a469e4d114a18741c32e",
+      "rows": 283
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/backfill_title_labels.parquet",
+      "bytes": 8980,
+      "sha256": "e4958f01c40d8238e0b0697d382977037fdac373a48886c0b4653ba6df435c93",
+      "rows": 283
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/culture_entity_mentions_v1.parquet",
+      "bytes": 277019,
+      "sha256": "c9707167c9c46ed127417d231fb4496288daeca4923c4916edf1cd45b0f62f24",
+      "rows": 4523
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_article_authors.parquet",
+      "bytes": 16885,
+      "sha256": "9b28f4fbf571c3642199ab69d215c7a3a4ce8073e3ab99f471238bccae49ee3e",
+      "rows": 744
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_article_body.parquet",
+      "bytes": 4711693,
+      "sha256": "79ec5aad8b0569199f0b885276e847a1e4c91ba7916717ef93a15574e43c17d7",
+      "rows": 744
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_article_body_block.parquet",
+      "bytes": 5085933,
+      "sha256": "bc48f05e5eeb75b447acaa724798a75666fe506cdb57ca85dca0912affdd6646",
+      "rows": 16190
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_article_index.parquet",
+      "bytes": 219760,
+      "sha256": "ae86179787a7b4b4a47b1b8eb84d2655bcca5b1acc10ed6c58088e32a9c28dab",
+      "rows": 2297
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_corpus_manifest.json",
+      "bytes": 829,
+      "sha256": "c815fa6d71a3a81d780b9715ec95737946a2031762745222d2a4c0eced9f9740"
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_eligible_article_body_block.parquet",
+      "bytes": 5085933,
+      "sha256": "bc48f05e5eeb75b447acaa724798a75666fe506cdb57ca85dca0912affdd6646",
+      "rows": 16190
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_eligible_articles.parquet",
+      "bytes": 2447302,
+      "sha256": "bfb599d296f586c422ec5c43065714492227ea30d3d4b5793b3bfa103a308557",
+      "rows": 744
+    },
+    {
+      "path": "data/20_corpus/mbn/one_year_v1/one_year_title_labels.parquet",
+      "bytes": 13755,
+      "sha256": "6a5ee61d3e7d0526d8c77c2c5ca5f2f3cee3ada7b3b7c1cf5c693b6792ea69a6",
+      "rows": 745
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/backfill_body_fetch_attempts.parquet",
+      "bytes": 11929,
+      "sha256": "54f069a53c5cc72b39a7877407a8ee70255d635c742782e7142401f3e5c3dea0",
+      "rows": 283
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/culture_index_checkpoint.json",
+      "bytes": 230,
+      "sha256": "8d662811cf3884d45041e3fdbfb278705d06f71a436b42fbb531865348c58950"
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/culture_index_fetch_attempts.parquet",
+      "bytes": 7772,
+      "sha256": "a2ae6490872fc8a9cfd8ac9a9bac947b7485b5a3cb7cc66cb74e79002a4b734d",
+      "rows": 97
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/life_index_checkpoint.json",
+      "bytes": 224,
+      "sha256": "99499e271c2c5e6473c8a4e9f80f334aea1a6e08a26b02864668b8521db814e3"
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/life_index_fetch_attempts.parquet",
+      "bytes": 5957,
+      "sha256": "ecd7582752e5dab90334948e6c403ab0f69922576c31faed17c2adec03b66d74",
+      "rows": 19
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/m15_quality_report.json",
+      "bytes": 863,
+      "sha256": "28ab80f66ac7d4ab41e50d257f2518c85f3637b64af437f6154b80c3b6b1c596"
+    },
+    {
+      "path": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/run_state.json",
+      "bytes": 228,
+      "sha256": "97c5915fb063a14e87144ab1ae597d6e70ef6327b932f0daa0cb5fd1d291d7a7"
+    }
+  ]
+}

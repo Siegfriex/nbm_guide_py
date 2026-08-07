@@ -1,0 +1,21 @@
+pilotRowId,articleId,section,label,stratum,pilotRole,selectionReason,expectedDifficulty,selectedAt,selectionVersion
+pilot_row_01,5168194,life,Find Dining,S1,POSITIVE_PLACE,spec-designated primary positive stratum,EASY,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_02,5180085,life,Find Dining,S1,POSITIVE_PLACE,spec-designated primary positive stratum,EASY,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_03,5187792,life,Find Dining,S1,POSITIVE_PLACE,spec-designated primary positive stratum,EASY,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_04,5194018,life,Find Dining,S1,POSITIVE_PLACE,spec-designated primary positive stratum,EASY,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_05,5202639,life,Find Dining,S1,POSITIVE_PLACE,spec-designated primary positive stratum,EASY,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_06,5209482,life,Find Dining,S1,POSITIVE_PLACE,spec-designated primary positive stratum,EASY,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_07,5207975,life,Travel Trend,S2,POSITIVE_PLACE,"spec label, available in life",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_08,5200560,life,Travel News,S2,POSITIVE_PLACE,"spec label, available in life",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_09,5166117,life,Consumer News,S2,POSITIVE_PLACE,"SUBSTITUTE for Tour List/Travel (culture-only, unavailable) — closest life label with venue evidence (department stores)",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_10,5208065,life,Consumer News,S2,POSITIVE_PLACE,"SUBSTITUTE for Tour List/Travel (culture-only, unavailable) — closest life label with venue evidence (department stores)",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_11,5179259,life,Mind Note,S3,POSITIVE_MIXED,"SUBSTITUTE for Movie/Music/굿모닝문화 (culture-only, unavailable) — low place-density topic piece, chosen for label diversity",HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_12,5190776,life,Issue Pick,S3,POSITIVE_MIXED,"SUBSTITUTE for Movie/Music/굿모닝문화 (culture-only, unavailable) — topic-diverse, low expected place-density",HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_13,5187832,life,진료는 의사에게,S3,POSITIVE_MIXED,"SUBSTITUTE for Movie/Music/굿모닝문화 (culture-only, unavailable) — medical Q&A, expected near-zero place evidence",HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_14,5187391,life,MBN이 본 신간,S3,POSITIVE_MIXED,"SUBSTITUTE for Movie/Music/굿모닝문화 (culture-only, unavailable) — book review, PRODUCT/CULTURE_TOPIC-heavy",HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_15,5210752,life,Season Item,S4,POSITIVE_PLACE,"spec-designated stratum, available in life",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_16,5193172,life,Hotel News,S4,POSITIVE_PLACE,"spec-designated stratum, available in life",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_17,5184969,life,Style,S4,POSITIVE_PLACE,"spec-designated stratum, available in life",MEDIUM,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_18,5170666,life,Health Recipe,S5,NEGATIVE_CONTROL,spec's own negative-control example label,HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_19,5210310,life,Health Recipe,S5,NEGATIVE_CONTROL,spec's own negative-control example label,HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1
+pilot_row_20,5203626,life,AI기상캐스터,S5,NEGATIVE_CONTROL,spec's own negative-control example label,HARD,2026-08-07T12:12:11.917544+00:00,pilot_manifest@1

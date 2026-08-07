@@ -1,0 +1,7 @@
+{
+  "runId": "run_20260808_pre_api",
+  "stage": "03_architecture_benchmark",
+  "completedAt": "2026-08-07T15:59:27.591131+00:00",
+  "selectedArchitecture": "LLM_FIRST_REQUIRED_FOR_QUERY_PROMOTION",
+  "referenceRows": 123
+}

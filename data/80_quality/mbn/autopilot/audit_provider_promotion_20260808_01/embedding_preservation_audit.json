@@ -1,0 +1,24 @@
+{
+  "embeddingExecution": 0,
+  "items": [
+    {
+      "path": "data/80_quality/mbn/autopilot/run_20260808_pre_api/article_title_embedding_input.parquet",
+      "exists": true,
+      "hashMatchesPriorManifest": true,
+      "rows": 461
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/run_20260808_pre_api/article_body_chunk_embedding_input.parquet",
+      "exists": true,
+      "hashMatchesPriorManifest": true,
+      "rows": 1062
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/run_20260808_pre_api/pre_embedding_readiness_report.json",
+      "exists": true,
+      "hashMatchesPriorManifest": true,
+      "rows": null
+    }
+  ],
+  "verdict": "PRESERVED"
+}

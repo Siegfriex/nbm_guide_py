@@ -1,0 +1,361 @@
+articleId,rawBracketToken,normalizedBracketToken,normalizationMethod,normalizationVersion,isExcludedEditorialLabel,extractionMethod,extractionVersion
+5210830,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5210309,Buzz Buzz,Buzz Buzz,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5210026,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209645,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209643,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209640,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209509,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209507,현장M,현장M,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209489,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209485,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209433,김도열의 AI 시대 문화 오디세이,김도열의 AI 시대 문화 오디세이,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5209350,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208754,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208677,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208667,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208421,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208420,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208149,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208148,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208146,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208144,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208143,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208109,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208052,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208051,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208050,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5208029,김도열의 AI 시대 문화 오디세이,김도열의 AI 시대 문화 오디세이,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5207886,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5207813,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206928,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206926,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206925,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206800,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206797,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206796,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206689,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206669,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206657,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206655,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206412,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5206409,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205907,현장M,현장M,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205650,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205649,Buzz Buzz,Buzz Buzz,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205646,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205528,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205133,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205118,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205117,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5205104,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5204972,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5204533,MBN이 만난 저자,MBN이 만난 저자,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5204260,신간소개,신간소개,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5204107,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5204035,MBN이 만난 에녹,MBN이 만난 에녹,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5204034,MBN이 만난 배우,MBN이 만난 배우,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203971,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203970,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203807,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203806,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203805,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203662,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203659,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203658,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203546,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5203175,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202870,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202824,신간소개,신간소개,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202713,현장M,현장M,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202290,Buzz Buzz,Buzz Buzz,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202289,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202288,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202287,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5202017,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201671,Buzz Buzz,Buzz Buzz,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201667,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201634,신간소개,신간소개,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201537,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201535,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201322,단독,단독,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201223,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5201219,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200928,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200772,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200770,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200686,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200296,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200169,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5200058,MBN이 만난 저자,MBN이 만난 저자,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199904,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199899,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199889,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199886,Cine Interview,Cine Interview,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199874,남도마실,남도마실,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199735,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199733,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199732,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199429,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199428,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199427,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199422,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5199304,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198750,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198578,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198437,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198218,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198217,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198216,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198058,Cover,Cover,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198023,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198017,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5198016,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197893,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197826,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197683,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197669,박기자 어디가,박기자 어디가,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197497,박기자 어디가,박기자 어디가,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197231,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197221,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197220,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197079,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5197069,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196703,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196698,Book City,Book City,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196694,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196622,MBN이 본 전시,MBN이 본 전시,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196571,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196549,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196469,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5196000,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195621,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195620,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195619,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195386,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195381,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195280,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5195162,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194771,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194770,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194498,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194495,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194259,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194258,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194028,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194026,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5194024,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193872,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193266,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193265,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193264,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193262,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193073,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193040,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5193038,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192816,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192813,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192806,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192729,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192643,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192641,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192505,굿모닝 문화,굿모닝문화,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192119,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192009,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5192008,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191856,Buzz Buzz,Buzz Buzz,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191855,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191854,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191853,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191830,MBN이 만난 인물,MBN이 만난 인물,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191272,현장M,현장M,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191237,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191234,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191037,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5191014,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190681,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190680,Trend,Trend,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190619,인사,인사,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190607,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190632,남도마실,남도마실,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190631,남도마실,남도마실,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190206,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190168,Buzz Buzz,Buzz Buzz,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190167,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190165,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190162,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5190134,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189786,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189785,Interview,Interview,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189504,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189492,Trend,Trend,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189486,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189232,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189215,MBN이 본 공연,MBN이 본 공연,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189179,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5189176,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188727,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188726,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188724,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188711,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188625,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188107,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188106,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5188040,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187794,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187372,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187359,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187358,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187353,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187350,OVERSEAS TRIP,Overseas Trip,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187304,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187302,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187291,Stage,Stage,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187289,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5187223,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5186928,남도마실,남도마실,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185930,MBN 인터뷰,MBN 인터뷰,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185895,현장M,현장M,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185881,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185880,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185862,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185807,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185569,Film,Film,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5185508,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184958,Mind Note,Mind Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184469,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184422,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184421,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184420,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184387,속보,속보,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184359,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184287,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5184286,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183953,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183453,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183450,공연 소식,공연 소식,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183304,Hotel News,Hotel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183296,뉴스추적,뉴스추적,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183193,뉴스추적,뉴스추적,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183171,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5183019,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182978,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182971,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182965,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182852,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182788,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182264,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182075,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182064,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182019,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5182008,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181553,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181538,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181536,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181535,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181533,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181421,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181053,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5181035,문화,문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5180571,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5180561,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5180557,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5180478,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5180086,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5179904,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5179825,현장M,현장M,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5179292,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5179159,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5178718,Travel News,Travel News,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5178513,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5178500,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5178465,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5178407,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177830,AI Trend,AI Trend,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177776,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177774,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177438,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177435,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177417,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177376,Travel NEws,Travel News,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177207,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5177206,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5176813,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5176810,BOOK,Book,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5176716,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5176582,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5176578,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5176575,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5175827,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5175785,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5175769,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5175647,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5175565,남도찰칵,남도찰칵,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5175566,남도마실,남도마실,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174700,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174696,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174558,MBN이 본 전시,MBN이 본 전시,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174440,Trend,Trend,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174186,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174184,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174066,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5174049,여기는 밀라노,여기는 밀라노,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173487,Trend Note,Trend Note,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173483,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173482,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173441,Gourmet Interview,Gourmet Interview,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173420,BOOK,Book,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173419,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173157,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5173004,속보,속보,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172991,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172625,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172622,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172546,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172540,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172423,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172073,Culture,Culture,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5172059,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5171596,MBN이 만난 사람,MBN이 만난 사람,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5171441,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5171433,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5170871,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5170856,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5170849,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5170767,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5170665,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5170603,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169922,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169921,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169919,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169863,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169860,BOOK,Book,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169289,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169286,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169284,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169161,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169150,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5169098,신간,신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5168698,MBN이 본 신간,MBN이 본 신간,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5168612,박기자 어디가,박기자 어디가,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5168520,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5168189,Book,Book,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5168155,속보,속보,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167948,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167901,Overseas Trip,Overseas Trip,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167881,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167879,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167744,Cover Story,Cover Story,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167634,Tour List,Tour List,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167630,Musical,Musical,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167628,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5167546,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166613,Pet,Pet,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166584,BOOK,Book,alias,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166472,속보,속보,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166123,Gallery,Gallery,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166107,Issue Pick,Issue Pick,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166094,Travel,Travel,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166016,Movie,Movie,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5166011,Music,Music,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1
+5165939,굿모닝문화,굿모닝문화,identity,label_normalization@2,False,regex_leading_bracket,mbn_index_parser@1

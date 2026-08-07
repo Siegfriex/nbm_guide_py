@@ -1,0 +1,175 @@
+{
+  "runId": "run_20260808_pre_api",
+  "stage": "04_full_rule_candidate_extraction",
+  "completedAt": "2026-08-07T15:59:29.403024+00:00",
+  "extractionMethod": "RULE_V4_CANDIDATE",
+  "articleCount": 461,
+  "mentionCount": 2901,
+  "status": "CANDIDATE_ONLY_UNVERIFIED_FOR_PROVIDER",
+  "invalidSpanCount": 12,
+  "evidenceCoverage": 1.0,
+  "benchmarkAgainstAutonomousLlmGold": {
+    "L1_EXACT_SPAN": {
+      "overall": {
+        "tp": 23,
+        "fp": 285,
+        "fn": 99,
+        "precision": 0.07467532467532467,
+        "recall": 0.1885245901639344,
+        "f1": 0.10697674418604651
+      },
+      "mappable": {
+        "tp": 15,
+        "fp": 64,
+        "fn": 59,
+        "precision": 0.189873417721519,
+        "recall": 0.20270270270270271,
+        "f1": 0.19607843137254902
+      },
+      "perType": {
+        "PLACE_POI": {
+          "tp": 2,
+          "fp": 3,
+          "fn": 19,
+          "precision": 0.4,
+          "recall": 0.09523809523809523,
+          "f1": 0.15384615384615385
+        },
+        "VENUE": {
+          "tp": 13,
+          "fp": 55,
+          "fn": 28,
+          "precision": 0.19117647058823528,
+          "recall": 0.3170731707317073,
+          "f1": 0.2385321100917431
+        },
+        "AREA": {
+          "tp": 8,
+          "fp": 161,
+          "fn": 2,
+          "precision": 0.047337278106508875,
+          "recall": 0.8,
+          "f1": 0.08938547486033518
+        },
+        "EVENT": {
+          "tp": 0,
+          "fp": 6,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        }
+      }
+    },
+    "L2_NORMALIZED_CONTAINMENT": {
+      "overall": {
+        "tp": 24,
+        "fp": 176,
+        "fn": 94,
+        "precision": 0.12,
+        "recall": 0.2033898305084746,
+        "f1": 0.1509433962264151
+      },
+      "mappable": {
+        "tp": 16,
+        "fp": 48,
+        "fn": 57,
+        "precision": 0.25,
+        "recall": 0.2191780821917808,
+        "f1": 0.23357664233576642
+      },
+      "perType": {
+        "PLACE_POI": {
+          "tp": 3,
+          "fp": 0,
+          "fn": 18,
+          "precision": 1.0,
+          "recall": 0.14285714285714285,
+          "f1": 0.25
+        },
+        "VENUE": {
+          "tp": 13,
+          "fp": 46,
+          "fn": 27,
+          "precision": 0.22033898305084745,
+          "recall": 0.325,
+          "f1": 0.2626262626262626
+        },
+        "AREA": {
+          "tp": 8,
+          "fp": 70,
+          "fn": 2,
+          "precision": 0.10256410256410256,
+          "recall": 0.8,
+          "f1": 0.18181818181818182
+        },
+        "EVENT": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 12,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": null
+        }
+      }
+    },
+    "L3_ENTITY_TYPE": {
+      "overall": {
+        "tp": 20,
+        "fp": 42,
+        "fn": 25,
+        "precision": 0.3225806451612903,
+        "recall": 0.4444444444444444,
+        "f1": 0.3738317757009346
+      },
+      "mappable": {
+        "tp": 15,
+        "fp": 8,
+        "fn": 8,
+        "precision": 0.6521739130434783,
+        "recall": 0.6521739130434783,
+        "f1": 0.6521739130434783
+      },
+      "perType": {
+        "PLACE_POI": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 2,
+          "precision": 1.0,
+          "recall": 0.3333333333333333,
+          "f1": 0.5
+        },
+        "VENUE": {
+          "tp": 13,
+          "fp": 8,
+          "fn": 2,
+          "precision": 0.6190476190476191,
+          "recall": 0.8666666666666667,
+          "f1": 0.7222222222222222
+        },
+        "AREA": {
+          "tp": 4,
+          "fp": 19,
+          "fn": 0,
+          "precision": 0.17391304347826086,
+          "recall": 1.0,
+          "f1": 0.29629629629629634
+        },
+        "EVENT": {
+          "tp": 1,
+          "fp": 0,
+          "fn": 4,
+          "precision": 1.0,
+          "recall": 0.2,
+          "f1": 0.33333333333333337
+        }
+      }
+    },
+    "negativeControlPassRate": 0.8,
+    "negativeControlUnsupportedArticleIds": [
+      "5210310"
+    ],
+    "invalidSpanCount": 2
+  },
+  "architectureSelection": "LLM_FIRST_REQUIRED_FOR_QUERY_PROMOTION"
+}

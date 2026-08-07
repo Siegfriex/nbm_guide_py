@@ -1,0 +1,22 @@
+{
+  "ruleVersion": "culture_key_rules_v4_context_gate_score_rebalance",
+  "artifacts": [
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/30_geo/mbn/pilot/refinement/culture_key_rules_v4_context_gate_score_rebalance/culture_key_candidates.parquet",
+      "rows": 266,
+      "sha256": "6718a1515ab6ae32cc1c226b023d2611b74704c35673d885a653879dd1fc9dd8"
+    },
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/80_quality/mbn/pilot/refinement/culture_key_rules_v4_context_gate_score_rebalance/metrics.json",
+      "sha256": "c942f419877a1c2224a74f906fe990ba43b3593302ec44e804eedb586704f249"
+    },
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/80_quality/mbn/pilot/refinement/culture_key_rules_v4_context_gate_score_rebalance/error_taxonomy.csv",
+      "sha256": "36b16c2b54f1ff8f396b5c62c44e15f7bbede9dca17f3d0e944fde208464efeb"
+    },
+    {
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/80_quality/mbn/pilot/refinement/culture_key_rules_v4_context_gate_score_rebalance/rule_snapshot.yaml",
+      "sha256": "e4498c0a2d8a6a7804f3a62fcb02ffe628aadb210311f4e26b927ff07c3bdfe2"
+    }
+  ]
+}

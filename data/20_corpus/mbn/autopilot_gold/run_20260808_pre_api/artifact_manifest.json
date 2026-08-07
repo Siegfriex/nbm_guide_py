@@ -1,0 +1,91 @@
+{
+  "runId": "run_20260808_pre_api",
+  "scope": "03d_autonomous_gold",
+  "generatedAt": "2026-08-07T15:59:32.336668+00:00",
+  "files": [
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/01_input_validation_stage_manifest.json",
+      "bytes": 1422,
+      "sha256": "059c0403ba4caecf215f18c7468517518768df450b0cc39125469e7a5db6a21b"
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/02_adjudication_stage_manifest.json",
+      "bytes": 679,
+      "sha256": "1908919916ad22d2bae82cb27d4b58a37975e73bf314abf94e69900ef05877ce"
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/adjudication_trace.parquet",
+      "bytes": 64280,
+      "sha256": "a022568271b091a11829adcae6c3caafd60c16ab35b710e8a45e70f0da38e159",
+      "rows": 137
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/combined_30_benchmark_manifest.parquet",
+      "bytes": 8092,
+      "sha256": "cdbe6c921a202c54eccc40500bc69433cfd17289593062d9c5efc38535513614",
+      "rows": 30
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_conflict_adjudications.json",
+      "bytes": 5825,
+      "sha256": "c5fa9260500892b93fbfe6fea61b76bbd4a51747f33f7ffa3d787403c6ca8c21"
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_gold_conflicts.parquet",
+      "bytes": 24522,
+      "sha256": "ea71fc7448eb13ab94fb487df84b591a4e272bd069047b1f0a4e2c8e952a62df",
+      "rows": 2
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_gold_mentions.parquet",
+      "bytes": 60665,
+      "sha256": "9b45d7b4c31873a70fa4bd9769a6f174e35148cf7879f891aee048851ce969ff",
+      "rows": 137
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_gold_provenance.parquet",
+      "bytes": 6729,
+      "sha256": "97b2d18e1cd7a1fc138245b167a8ab5f4716fbb0b7006d3827dbcc57ef10eb6a",
+      "rows": 1
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_gold_provisional.parquet",
+      "bytes": 38739,
+      "sha256": "f86d4d70eee3fa3d38f1ff42696c07dc1076a3984487c4894d3006f96b8c330d",
+      "rows": 42
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_gold_quality_report.json",
+      "bytes": 596,
+      "sha256": "92a4416fc25a8f16c5f1ba6e4eee3916cdb73042b225a1d0642510a7f1d0fc30"
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/llm_gold_rejected.parquet",
+      "bytes": 32350,
+      "sha256": "4c847305889d00af9e59488bbffc17c8ffbf67e2af73cb5bbbedd9c06e7d81af",
+      "rows": 12
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/needs_adjudication_input.json",
+      "bytes": 35939,
+      "sha256": "58d601e7a39043156a6d87cbd087b3b007bb42499c6c37c28e8a54288033a112"
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/normalized_generator_mentions.parquet",
+      "bytes": 45773,
+      "sha256": "47017a12dba00726d7eff98bc51670c048651ef04520488ae7fd262123cf1954",
+      "rows": 285
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/normalized_verifier_verdicts.parquet",
+      "bytes": 15705,
+      "sha256": "dbbd1852d4218f3d95c15d0478625eec4c45c9f92f026808724de7a83a274a7f",
+      "rows": 274
+    },
+    {
+      "path": "data/20_corpus/mbn/autopilot_gold/run_20260808_pre_api/run_state.json",
+      "bytes": 685,
+      "sha256": "3ac45d1fc50a5e515d72b24af383d50e01cc45baba6a428a0263528e0d141584"
+    }
+  ]
+}

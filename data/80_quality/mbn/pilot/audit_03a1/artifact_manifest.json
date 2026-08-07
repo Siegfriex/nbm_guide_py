@@ -1,0 +1,62 @@
+{
+  "generatedAt": "2026-08-07T13:18:29.634041+00:00",
+  "scope": "read-only audit",
+  "files": [
+    {
+      "path": "article_id_join_audit.csv",
+      "sha256": "f4fd5cb108e6255e6c62bcc6b1be7757b349ee62becf122003ac59ebb394e453",
+      "bytes": 1090
+    },
+    {
+      "path": "audit_summary.md",
+      "sha256": "490bb220693701bd8def50e1c5a5826c2224f8aeb66096aae688b0b9a076dbe8",
+      "bytes": 4783
+    },
+    {
+      "path": "canonical_quality_report_change_audit.json",
+      "sha256": "a336ffdeca594170c6c0bdd60676929552b1aa3196f2b891403a1450160a135a",
+      "bytes": 1001
+    },
+    {
+      "path": "event_contribution_audit.csv",
+      "sha256": "b03a71993b088342d6cd41f5ad758769798aaf7dce80e5cf4f60f247884715ea",
+      "bytes": 841
+    },
+    {
+      "path": "event_regex_fixture_results.csv",
+      "sha256": "629b9017fe2c34bc71e6bf3fbc257f7c02e4dc744778fad98a2d50548957460d",
+      "bytes": 6650
+    },
+    {
+      "path": "high_confidence_candidate_audit.csv",
+      "sha256": "43ea2781352a63203168298b13ecc92d91dd37a61da3566263695e6ee58cbccd",
+      "bytes": 8012
+    },
+    {
+      "path": "input_inventory.csv",
+      "sha256": "b3c553f5962ecff618e7117a8db2d6f4f08fc5c33002112a97de225706e18c1d",
+      "bytes": 8744
+    },
+    {
+      "path": "metric_semantics_audit.csv",
+      "sha256": "aad6d7824eeae389edc9d9c2a0405743231e104740da74ec8f75a2710e9ed671",
+      "bytes": 6493
+    },
+    {
+      "path": "run_audit.py",
+      "sha256": "ccacaaa54e8824fb58d4da30b0d196c012b3c36e12eaceae79beeb1f4c4ec8f9",
+      "bytes": 33324
+    },
+    {
+      "path": "span_boundary_audit.csv",
+      "sha256": "a720f6431912835b1575a553f402f56ff8510c46d976d4ca89264a80785f80ff",
+      "bytes": 1050
+    },
+    {
+      "path": "stop_verdict_audit.json",
+      "sha256": "522dd391910b4c6d4eebade7c2c3247c758b317e0bcaf93331f79716d5396b03",
+      "bytes": 714
+    }
+  ],
+  "manifestNote": "artifact_manifest.json itself is excluded from the recursive file-hash list because a file cannot contain its own final SHA-256. run_audit.py is included as the reproducibility source."
+}

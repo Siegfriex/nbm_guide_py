@@ -1,0 +1,21 @@
+{
+  "runId": "run_20260808_pre_api",
+  "stage": "06_final_gates",
+  "completedAt": "2026-08-07T15:59:32.294372+00:00",
+  "counts": {
+    "sourceLabeledArticleCount": 461,
+    "bodyParsedArticleCount": 461,
+    "entityExtractionEligibleArticleCount": 461,
+    "articlesWithCultureMention": 426,
+    "cultureMentionCount": 2901,
+    "mappableMentionCount": 1023,
+    "localEntityCandidateCount": 795,
+    "queryReadyEntityCount": 0,
+    "eventCandidateCount": 31,
+    "articlesWithoutCultureEntity": 35,
+    "titleEmbeddingInputCount": 461,
+    "bodyChunkInputCount": 1062
+  },
+  "preProvider": "PRE_PROVIDER_READY_WITH_FINDINGS",
+  "preEmbedding": "PRE_EMBEDDING_READY"
+}

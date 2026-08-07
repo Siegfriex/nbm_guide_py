@@ -1,0 +1,26 @@
+{
+  "runId": "run_20260808_pre_api",
+  "branch": "nbM_GUIDE_PY",
+  "head": "1b34c95b47fd9d4a0e0efa1e8405577678658148",
+  "trackingState": "origin/nbM_GUIDE_PY ahead 1 (verified at run start)",
+  "lifeIndexCount": 225,
+  "lifeLabeledCount": 101,
+  "lifeEligibleCount": 101,
+  "lifeBodyParsedCount": 101,
+  "cultureIndexCount": 1197,
+  "cultureLabeledCount": 360,
+  "cultureBodyParsedCount": 360,
+  "combinedPlannedCount": 30,
+  "combinedAvailableCount": 461,
+  "bodyBlockCount": 10118,
+  "existingAutonomousGoldCount": 137,
+  "currentDetectorVersion": "culture_key_rules_v4_context_gate_score_rebalance@1",
+  "latestDetectorAuditVerdict": "RULE_AUXILIARY_ONLY; LLM_FIRST_REQUIRED_FOR_QUERY_PROMOTION",
+  "providerResolutionCount": 0,
+  "mapRenderableCount": 0,
+  "embeddingCount": 0,
+  "blockingIssues": [
+    "Full-corpus candidates are rule-only and require independent local LLM confirmation before provider promotion.",
+    "Two combined-30 groups remain LLM_CONFLICT."
+  ]
+}

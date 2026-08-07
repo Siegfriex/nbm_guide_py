@@ -1,0 +1,12 @@
+contextEntityDraftId,targetArticleId,relationTier,relationMethod,sameNormalizedMention,sameArea,sameLabel,sourceEvidenceArticleId,rank,retrievalVersion
+pilot_draft_001,5180085,0,SOURCE_PROVENANCE,True,True,True,5180085,1,pilot_related_article@1
+pilot_draft_001,5210752,1,SAME_NORMALIZED_MENTION,True,False,False,5180085,2,pilot_related_article@1
+pilot_draft_001,5202639,1,SAME_NORMALIZED_MENTION,True,True,True,5180085,3,pilot_related_article@1
+pilot_draft_001,5190776,1,SAME_NORMALIZED_MENTION,True,True,False,5180085,4,pilot_related_article@1
+pilot_draft_001,5187832,1,SAME_NORMALIZED_MENTION,True,True,False,5180085,5,pilot_related_article@1
+pilot_draft_001,5187792,1,SAME_NORMALIZED_MENTION,True,True,True,5180085,6,pilot_related_article@1
+pilot_draft_001,5187391,1,SAME_NORMALIZED_MENTION,True,True,False,5180085,7,pilot_related_article@1
+pilot_draft_001,5179259,1,SAME_NORMALIZED_MENTION,True,True,False,5180085,8,pilot_related_article@1
+pilot_draft_001,5168194,1,SAME_NORMALIZED_MENTION,True,True,True,5180085,9,pilot_related_article@1
+pilot_draft_001,5209482,3,SAME_LABEL,False,False,True,5180085,10,pilot_related_article@1
+pilot_draft_001,5194018,3,SAME_LABEL,False,False,True,5180085,11,pilot_related_article@1

@@ -1,0 +1,975 @@
+{
+  "runId": "run_20260808_pre_api",
+  "purpose": "conflict-only LLM adjudication; source evidence and roles preserved",
+  "items": [
+    {
+      "candidateKey": "5167948|39|칸하이 미술관",
+      "articleId": "5167948",
+      "blockIndex": 39,
+      "normalizedMention": "칸하이 미술관",
+      "evidenceText": "↑ 칸하이 미술관 전경",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_B:5167948:7",
+          "generatorRole": "GEN_B",
+          "mentionText": "칸하이 미술관",
+          "normalizedMention": "칸하이 미술관",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5167948:8",
+          "generatorRole": "GEN_C",
+          "mentionText": "칸하이 미술관",
+          "normalizedMention": "칸하이 미술관",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.97,
+          "reasonCode": "SOURCE_EXPLICIT_POI"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": "칸하이 미술관",
+          "correctedNormalizedMention": "칸하이 미술관",
+          "correctedKeyType": "PLACE_POI",
+          "correctedShouldResolve": true,
+          "correctedShouldMap": true,
+          "reasonCode": "TYPE_CORRECTED_TO_MUSEUM_POI"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5176810|7|우주 농업",
+      "articleId": "5176810",
+      "blockIndex": 7,
+      "normalizedMention": "우주 농업",
+      "evidenceText": "우주에서 인류가 식량을 자급자족하려면 『우주 농업』",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5176810:1",
+          "generatorRole": "GEN_A",
+          "mentionText": "우주 농업",
+          "normalizedMention": "우주 농업",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_BOOK_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5176810:1",
+          "generatorRole": "GEN_B",
+          "mentionText": "『우주 농업』",
+          "normalizedMention": "우주 농업",
+          "keyType": "PRODUCT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_BOOK_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5176810:1",
+          "generatorRole": "GEN_C",
+          "mentionText": "우주 농업",
+          "normalizedMention": "우주 농업",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.97,
+          "reasonCode": "SOURCE_EXPLICIT_BOOK"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5183296|5|광화문",
+      "articleId": "5183296",
+      "blockIndex": 5,
+      "normalizedMention": "광화문",
+      "evidenceText": "전 세계적 이목이 쏠렸던 어제 광화문 공연과 관련해 현장에서 취재한 문화부 심가현 기자와 더 자세한 이야기 나눠보겠습니다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5183296:0",
+          "generatorRole": "GEN_A",
+          "mentionText": "광화문",
+          "normalizedMention": "광화문",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_POI_CONTEXT"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5183296:0",
+          "generatorRole": "GEN_B",
+          "mentionText": "광화문",
+          "normalizedMention": "광화문",
+          "keyType": "AREA",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.98,
+          "reasonCode": "EXPLICIT_NAMED_AREA"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "PLACE_POI",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_PHYSICAL_LANDMARK"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": "광화문",
+          "correctedNormalizedMention": "광화문",
+          "correctedKeyType": "PLACE_POI",
+          "correctedShouldResolve": true,
+          "correctedShouldMap": true,
+          "reasonCode": "TYPE_CORRECTED_TO_NAMED_POI"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5184387|1|작별하지 않는다",
+      "articleId": "5184387",
+      "blockIndex": 1,
+      "normalizedMention": "작별하지 않는다",
+      "evidenceText": "[속보] 한강 '작별하지 않는다' 전미도서비평가협회상 수상",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5184387:0",
+          "generatorRole": "GEN_A",
+          "mentionText": "작별하지 않는다",
+          "normalizedMention": "작별하지 않는다",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_BOOK_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5184387:0",
+          "generatorRole": "GEN_B",
+          "mentionText": "작별하지 않는다",
+          "normalizedMention": "작별하지 않는다",
+          "keyType": "PRODUCT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_BOOK_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5184387:0",
+          "generatorRole": "GEN_C",
+          "mentionText": "작별하지 않는다",
+          "normalizedMention": "작별하지 않는다",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_EXPLICIT_BOOK"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": "작별하지 않는다",
+          "correctedNormalizedMention": "작별하지 않는다",
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": true,
+          "correctedShouldMap": false,
+          "reasonCode": "TYPE_CORRECTED_TO_BOOK_TITLE"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5184387|1|전미도서비평가협회상",
+      "articleId": "5184387",
+      "blockIndex": 1,
+      "normalizedMention": "전미도서비평가협회상",
+      "evidenceText": "[속보] 한강 '작별하지 않는다' 전미도서비평가협회상 수상",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5184387:1",
+          "generatorRole": "GEN_A",
+          "mentionText": "전미도서비평가협회상",
+          "normalizedMention": "전미도서비평가협회상",
+          "keyType": "EVENT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.97,
+          "reasonCode": "SOURCE_AWARD_NAME"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5184387:1",
+          "generatorRole": "GEN_C",
+          "mentionText": "전미도서비평가협회상",
+          "normalizedMention": "전미도서비평가협회상",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.95,
+          "reasonCode": "SOURCE_EXPLICIT_AWARD"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "EVENT",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_AWARD_EVENT"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": "전미도서비평가협회상",
+          "correctedNormalizedMention": "전미도서비평가협회상",
+          "correctedKeyType": "EVENT",
+          "correctedShouldResolve": true,
+          "correctedShouldMap": false,
+          "reasonCode": "TYPE_CORRECTED_TO_AWARD_EVENT"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5187391|4|ICU, 희망의 기록",
+      "articleId": "5187391",
+      "blockIndex": 4,
+      "normalizedMention": "ICU, 희망의 기록",
+      "evidenceText": "대한중환자의학회는 지난 10여 년간 중환자실 의료 현장에서 엮어낸 의료진과 환자, 그리고 가족들의 목소리를 담은 신간 'ICU, 희망의 기록'을 출간했다고 밝혔습니다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5187391:0",
+          "generatorRole": "GEN_A",
+          "mentionText": "ICU, 희망의 기록",
+          "normalizedMention": "ICU, 희망의 기록",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_BOOK_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5187391:0",
+          "generatorRole": "GEN_B",
+          "mentionText": "ICU, 희망의 기록",
+          "normalizedMention": "ICU, 희망의 기록",
+          "keyType": "PRODUCT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_BOOK_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5187391:0",
+          "generatorRole": "GEN_C",
+          "mentionText": "ICU, 희망의 기록",
+          "normalizedMention": "ICU, 희망의 기록",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.97,
+          "reasonCode": "SOURCE_EXPLICIT_BOOK"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5187832|8|더케이부산병원",
+      "articleId": "5187832",
+      "blockIndex": 8,
+      "normalizedMention": "더케이부산병원",
+      "evidenceText": "더케이부산병원 내과 황석준 진료원장은 \"내시경 검사 중 우연히 발견되는 위 내부 낭종이나 다발성 용종은 환자의 선천적 체질과 밀접한 관련이 있다\"며 \"특히 위저선 용종(Fundic gland polyp)이 수십 개씩 발견되는 경우, 단순히 노화로 인한 기능 저하가 아니라 유전적 소인을 의심해봐야 한다\"고 설명했습니다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5187832:0",
+          "generatorRole": "GEN_A",
+          "mentionText": "더케이부산병원",
+          "normalizedMention": "더케이부산병원",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.97,
+          "reasonCode": "SOURCE_INSTITUTION_CONTEXT"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5187832:0",
+          "generatorRole": "GEN_B",
+          "mentionText": "더케이부산병원",
+          "normalizedMention": "더케이부산병원",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.98,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5187832:0",
+          "generatorRole": "GEN_C",
+          "mentionText": "더케이부산병원",
+          "normalizedMention": "더케이부산병원",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.96,
+          "reasonCode": "SOURCE_EXPLICIT_INSTITUTION"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5191853|2|룸 포 원더: 상상의 문을 열다",
+      "articleId": "5191853",
+      "blockIndex": 2,
+      "normalizedMention": "룸 포 원더: 상상의 문을 열다",
+      "evidenceText": "전시 ‘룸 포 원더: 상상의 문을 열다’는 세계 각지에서 활동 중인 조형-설치 아티스트 4인의 대규모 기획전이다. 이들은 각각 호기심, 도시, 기억, 감정 등 서로 다른 주제를 탐구해 온 아티스트이다. 영국 출신의 에이든은 3D 프린팅 조형을 통해 ‘물음표’를 시각화하는 실험적 조형 작가이다. 호주 출신 마이클 페더슨은 도심 속 틈새를 유머러스한 미니어처와 함께 재해석하는 공공 설치 작가이다. 또 미국 출신 캠버 캐롤은 음식이 가진 추억을 주제로 대형 오브제 작품을 조작하는 조형작가이며, 이탈리아 출신 그렉 고야는 참여형 스트리트 아트를 통해 감정을 마주하게 하는 설치 작가이다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5191853:0",
+          "generatorRole": "GEN_A",
+          "mentionText": "룸 포 원더: 상상의 문을 열다",
+          "normalizedMention": "룸 포 원더: 상상의 문을 열다",
+          "keyType": "EVENT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_EXHIBITION_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5191853:0",
+          "generatorRole": "GEN_B",
+          "mentionText": "룸 포 원더: 상상의 문을 열다",
+          "normalizedMention": "룸 포 원더: 상상의 문을 열다",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_EXHIBITION_TITLE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5191853:0",
+          "generatorRole": "GEN_C",
+          "mentionText": "룸 포 원더: 상상의 문을 열다",
+          "normalizedMention": "룸 포 원더: 상상의 문을 열다",
+          "keyType": "CULTURE_TOPIC",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_EXPLICIT_EXHIBITION"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "EVENT",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_EXHIBITION_EVENT"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5191853|11|그라운드시소 이스트",
+      "articleId": "5191853",
+      "blockIndex": 11,
+      "normalizedMention": "그라운드시소 이스트",
+      "evidenceText": "장소: 그라운드시소 이스트",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5191853:1",
+          "generatorRole": "GEN_A",
+          "mentionText": "그라운드시소 이스트",
+          "normalizedMention": "그라운드시소 이스트",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_VENUE_INFO"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5191853:1",
+          "generatorRole": "GEN_B",
+          "mentionText": "그라운드시소 이스트",
+          "normalizedMention": "그라운드시소 이스트",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5191853:1",
+          "generatorRole": "GEN_C",
+          "mentionText": "그라운드시소 이스트",
+          "normalizedMention": "그라운드시소 이스트",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_EXPLICIT_VENUE"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5194024|12|충무아트센터",
+      "articleId": "5194024",
+      "blockIndex": 12,
+      "normalizedMention": "충무아트센터",
+      "evidenceText": "장소: 충무아트센터",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5194024:2",
+          "generatorRole": "GEN_A",
+          "mentionText": "충무아트센터",
+          "normalizedMention": "충무아트센터",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_VENUE_INFO"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5194024:1",
+          "generatorRole": "GEN_B",
+          "mentionText": "충무아트센터",
+          "normalizedMention": "충무아트센터",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5194024:1",
+          "generatorRole": "GEN_C",
+          "mentionText": "충무아트센터",
+          "normalizedMention": "충무아트센터",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "SOURCE_EXPLICIT_VENUE"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5200560|11|알리페이",
+      "articleId": "5200560",
+      "blockIndex": 11,
+      "normalizedMention": "알리페이",
+      "evidenceText": "한국 발급 유니온페이 카드를 알리페이(Alipay) 및 위챗페이(WeChat Pay) 앱에 직접 등록할 수도 있어, 중국 전역에서 가장 널리 쓰이는 결제 플랫폼을 통해 더욱 넓은 선택권을 누릴 수 있다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5200560:2",
+          "generatorRole": "GEN_A",
+          "mentionText": "알리페이",
+          "normalizedMention": "알리페이",
+          "keyType": "BRAND",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_BRAND_CONTEXT"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5200560:3",
+          "generatorRole": "GEN_B",
+          "mentionText": "알리페이",
+          "normalizedMention": "알리페이",
+          "keyType": "BRAND",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_BRAND"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5200560:2",
+          "generatorRole": "GEN_C",
+          "mentionText": "알리페이(Alipay)",
+          "normalizedMention": "알리페이",
+          "keyType": "PRODUCT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.96,
+          "reasonCode": "SOURCE_EXPLICIT_APP"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5200560|11|위챗페이",
+      "articleId": "5200560",
+      "blockIndex": 11,
+      "normalizedMention": "위챗페이",
+      "evidenceText": "한국 발급 유니온페이 카드를 알리페이(Alipay) 및 위챗페이(WeChat Pay) 앱에 직접 등록할 수도 있어, 중국 전역에서 가장 널리 쓰이는 결제 플랫폼을 통해 더욱 넓은 선택권을 누릴 수 있다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5200560:3",
+          "generatorRole": "GEN_A",
+          "mentionText": "위챗페이",
+          "normalizedMention": "위챗페이",
+          "keyType": "BRAND",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_BRAND_CONTEXT"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5200560:4",
+          "generatorRole": "GEN_B",
+          "mentionText": "위챗페이",
+          "normalizedMention": "위챗페이",
+          "keyType": "BRAND",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_BRAND"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5200560:3",
+          "generatorRole": "GEN_C",
+          "mentionText": "위챗페이(WeChat Pay)",
+          "normalizedMention": "위챗페이",
+          "keyType": "PRODUCT",
+          "shouldResolve": true,
+          "shouldMap": false,
+          "confidence": 0.96,
+          "reasonCode": "SOURCE_EXPLICIT_APP"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5206928|4|렛츠런팜",
+      "articleId": "5206928",
+      "blockIndex": 4,
+      "normalizedMention": "렛츠런팜",
+      "evidenceText": "논개 영정을 모신 의암사, 승마 체험을 할 수 있는 렛츠런팜 등도 가볼 만한 여행지다. 고원의 청정한 대기와 기온 차가 큰 환경에서 자란 장수 한우는 고기 맛 좀 안다는 이들이라면 그 맛을 단연 높이 친다. 육질이 무르지 않고 단단하며, 지방의 고소함이 고기 결마다 촘촘하게 박혀 있다.",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5206928:2",
+          "generatorRole": "GEN_A",
+          "mentionText": "렛츠런팜",
+          "normalizedMention": "렛츠런팜",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.96,
+          "reasonCode": "SOURCE_POI_CONTEXT"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5206928:3",
+          "generatorRole": "GEN_B",
+          "mentionText": "렛츠런팜",
+          "normalizedMention": "렛츠런팜",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.98,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5206928:2",
+          "generatorRole": "GEN_C",
+          "mentionText": "렛츠런팜",
+          "normalizedMention": "렛츠런팜",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.94,
+          "reasonCode": "SOURCE_EXPLICIT_POI"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5206928|7|고원힐링캠핑장",
+      "articleId": "5206928",
+      "blockIndex": 7,
+      "normalizedMention": "고원힐링캠핑장",
+      "evidenceText": "강원 태백시가 지난해 전국적인 폭염 속에서도 열대야가 나타나지 않으며 ‘폭염·열대야 없는 도시’로 주목받은 점을 적극 홍보하고 있다. 태백의 평균 해발고도는 900m로, 서울 남산(270m)보다 3배 이상 높다. 한여름에도 내부 온도가 9~10도를 유지하는 용연동굴은 대표적인 피서 명소로 꼽힌다. 비가 내려야 장관을 이루는 비와야폭포, 숲속 휴식 공간인 고원힐링캠핑장 등도 여름철 관광객을 즐겁",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_A:5206928:4",
+          "generatorRole": "GEN_A",
+          "mentionText": "고원힐링캠핑장",
+          "normalizedMention": "고원힐링캠핑장",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.97,
+          "reasonCode": "SOURCE_POI_CONTEXT"
+        },
+        {
+          "sourceCandidateId": "GEN_B:5206928:7",
+          "generatorRole": "GEN_B",
+          "mentionText": "고원힐링캠핑장",
+          "normalizedMention": "고원힐링캠핑장",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5206928:5",
+          "generatorRole": "GEN_C",
+          "mentionText": "고원힐링캠핑장",
+          "normalizedMention": "고원힐링캠핑장",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.96,
+          "reasonCode": "SOURCE_EXPLICIT_POI"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": NaN,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_CONTEXT_SUPPORTED"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5208065|1|롯데백화점 본점",
+      "articleId": "5208065",
+      "blockIndex": 1,
+      "normalizedMention": "롯데백화점 본점",
+      "evidenceText": "↑ 서울시 중구 소공동에 위치한 롯데백화점 본점 전경(사진 롯데백화점 제공)",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_B:5208065:0",
+          "generatorRole": "GEN_B",
+          "mentionText": "롯데백화점 본점",
+          "normalizedMention": "롯데백화점 본점",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5208065:0",
+          "generatorRole": "GEN_C",
+          "mentionText": "롯데백화점 본점",
+          "normalizedMention": "롯데백화점 본점",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_EXPLICIT_POI"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "VENUE",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_NAMED_RETAIL_VENUE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": "롯데백화점 본점",
+          "correctedNormalizedMention": "롯데백화점 본점",
+          "correctedKeyType": "PLACE_POI",
+          "correctedShouldResolve": true,
+          "correctedShouldMap": true,
+          "reasonCode": "TYPE_CORRECTED_TO_BRANCH_POI"
+        }
+      ]
+    },
+    {
+      "candidateKey": "5208065|4|신세계백화점 본점",
+      "articleId": "5208065",
+      "blockIndex": 4,
+      "normalizedMention": "신세계백화점 본점",
+      "evidenceText": "↑ 신세계백화점 본점(사진 신세계백화점 제공)",
+      "generatorCandidates": [
+        {
+          "sourceCandidateId": "GEN_B:5208065:1",
+          "generatorRole": "GEN_B",
+          "mentionText": "신세계백화점 본점",
+          "normalizedMention": "신세계백화점 본점",
+          "keyType": "VENUE",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.99,
+          "reasonCode": "EXPLICIT_NAMED_VENUE"
+        },
+        {
+          "sourceCandidateId": "GEN_C:5208065:1",
+          "generatorRole": "GEN_C",
+          "mentionText": "신세계백화점 본점",
+          "normalizedMention": "신세계백화점 본점",
+          "keyType": "PLACE_POI",
+          "shouldResolve": true,
+          "shouldMap": true,
+          "confidence": 0.98,
+          "reasonCode": "SOURCE_EXPLICIT_POI"
+        }
+      ],
+      "verifierVerdicts": [
+        {
+          "verifierRole": "VER_A",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": NaN,
+          "correctedNormalizedMention": NaN,
+          "correctedKeyType": "VENUE",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_NAMED_RETAIL_VENUE"
+        },
+        {
+          "verifierRole": "VER_B",
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": "신세계백화점 본점",
+          "correctedNormalizedMention": "신세계백화점 본점",
+          "correctedKeyType": "PLACE_POI",
+          "correctedShouldResolve": true,
+          "correctedShouldMap": true,
+          "reasonCode": "TYPE_CORRECTED_TO_BRANCH_POI"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "runId": "pilot_refinement_gate_20260807T121625637079+0000",
+  "executionTimestamp": "2026-08-07T12:16:25.637079+00:00",
+  "verdict": "BLOCKED_HUMAN_GOLD_REVIEW",
+  "headDiscrepancy": {
+    "localHead": "1b34c95",
+    "remoteTrackingHead": "ace484a",
+    "ahead": 1,
+    "behind": 0,
+    "interpretation": "local HEAD is ahead of origin by uncommitted-to-remote local commit(s); no divergence/conflict"
+  },
+  "goldGate": {
+    "goldPath": "data/30_geo/mbn/pilot/pilot_culture_key_gold.csv",
+    "goldSha256": "544c7d95b51a561c360491d0f1c5ad5bcfb9a3057f4fda13602621a7321005f2",
+    "totalRows": 20,
+    "reviewStatusCounts": {
+      "NOT_REVIEWED": 20
+    },
+    "unreviewedRowCount": 20,
+    "unreviewedArticleIds": [
+      "5168194",
+      "5180085",
+      "5187792",
+      "5194018",
+      "5202639",
+      "5209482",
+      "5207975",
+      "5200560",
+      "5166117",
+      "5208065",
+      "5179259",
+      "5190776",
+      "5187832",
+      "5187391",
+      "5210752",
+      "5193172",
+      "5184969",
+      "5170666",
+      "5210310",
+      "5203626"
+    ],
+    "negativeControlArticleIds": [
+      "5170666",
+      "5203626",
+      "5210310"
+    ],
+    "negativeControlsHaveExplicitNoneGold": false
+  },
+  "manifestSha256": "896d76d833367d74247b16d20e9a2562226a6e9354f088fdfca35bf3f862c4c8",
+  "originalCandidatesSha256": "23dbc0207d6d541c5bff939b0e80e643c616380c3319c2517bd0282d9d69829f",
+  "iterationsRun": 0,
+  "maxIterations": 3,
+  "note": "No refinement iteration ran. No detector rule, config, or lexicon file was created or modified in this notebook run. pilot_culture_key_candidates.parquet from the original 03a run was read but not overwritten."
+}

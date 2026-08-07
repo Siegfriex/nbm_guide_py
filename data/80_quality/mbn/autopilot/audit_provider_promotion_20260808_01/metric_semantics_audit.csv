@@ -1,0 +1,12 @@
+metricName,numerator,denominator,grain,inclusionRule,exclusionRule,zeroDenominatorBehavior,reportedValue,recomputedValue,delta
+verificationCoverage,795,795,candidate,documented deterministic recomputation,none,0,,1.0,
+queryReadyRate,270,795,candidate,documented deterministic recomputation,none,0,,0.33962264150943394,
+rejectRate,519,795,candidate,documented deterministic recomputation,none,0,,0.6528301886792452,
+holdRate,12,795,candidate,documented deterministic recomputation,none,0,,0.01509433962264151,
+splitRate,3,795,candidate,documented deterministic recomputation,none,0,,0.0037735849056603774,
+evidenceCoverage,265,270,candidate,documented deterministic recomputation,none,0,,0.9814814814814815,
+literalSpanValidity,1023,1023,mappable mention,documented deterministic recomputation,none,0,,1.0,
+invalidTypePromotionCount,0,270,candidate,documented deterministic recomputation,none,0,,0.0,
+conflictPromotionCount,0,270,candidate,documented deterministic recomputation,none,0,,0.0,
+unverifiedPromotionCount,0,270,candidate,documented deterministic recomputation,none,0,,0.0,
+providerExecutionCount,0,270,candidate,documented deterministic recomputation,none,0,,0.0,

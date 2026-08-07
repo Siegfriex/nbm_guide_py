@@ -1,0 +1,18 @@
+{
+  "notebook": "02cIngestCultureCorpus.ipynb",
+  "executionTimestamp": "2026-08-07T15:12:04.822410+00:00",
+  "cohortSize": 360,
+  "cacheHits": 0,
+  "newlyFetched": 360,
+  "parseStatusCounts": {
+    "ok": 360
+  },
+  "rowCounts": {
+    "article_index": 1197,
+    "title_labels": 360,
+    "article_body": 360,
+    "article_body_block": 8499,
+    "article_authors": 360,
+    "fetch_attempts": 360
+  }
+}

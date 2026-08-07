@@ -1,0 +1,271 @@
+queryId,entityCandidateId,entityType,queryText,nameEvidenceSupported,regionSuffix,regionEvidenceSupported,unsupportedQueryEnrichment,invalidType,verificationStatus,articleCount,blockCount
+verified_query_00001,entity_000001,EVENT,강진청자축제 대구,True,대구,False,True,False,LLM_VERIFIED,1,2
+verified_query_00002,entity_000002,EVENT,양구 곰취축제 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00003,entity_000003,EVENT,공룡세계엑스포 전남,True,전남,False,True,False,LLM_VERIFIED,1,1
+verified_query_00004,entity_000004,EVENT,홍천강 꽁꽁축제 서울,True,서울,False,True,False,LLM_CORRECTED,1,2
+verified_query_00005,entity_000005,EVENT,담양대나무축제 전남,True,전남,False,True,False,LLM_VERIFIED,1,1
+verified_query_00006,entity_000006,EVENT,대구국제뮤지컬페스티벌 니스,True,니스,False,True,False,LLM_VERIFIED,2,2
+verified_query_00007,entity_000007,EVENT,담양 대나무축제 전남,True,전남,True,False,False,LLM_CORRECTED,1,1
+verified_query_00008,entity_000008,EVENT,대전빵축제 경기도 고양,True,경기도 고양,False,True,False,LLM_VERIFIED,1,1
+verified_query_00009,entity_000009,EVENT,대한민국와인축제 강릉,True,강릉,False,True,False,LLM_VERIFIED,1,1
+verified_query_00010,entity_000010,EVENT,일본 독립출판엑스포 고양,True,고양,False,True,False,LLM_CORRECTED,1,1
+verified_query_00011,entity_000011,EVENT,럭키페스티벌 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00012,entity_000012,EVENT,계족산 맨발축제 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00013,entity_000013,EVENT,DMZ 피스트레인 뮤직페스티벌 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00014,entity_000014-S01,EVENT,2026 카페&베이커리페어 경기도 고양,True,경기도 고양,True,False,False,LLM_SPLIT_VERIFIED,1,1
+verified_query_00015,entity_000014-S02,EVENT,2026 서울 카페& 베이커리페어 시즌1 경기도 고양,True,경기도 고양,False,True,False,LLM_SPLIT_VERIFIED,1,3
+verified_query_00016,entity_000014-S03,EVENT,고양 카페&베이커리페어 경기도 고양,False,경기도 고양,False,True,False,LLM_SPLIT_VERIFIED,1,1
+verified_query_00017,entity_000015,EVENT,삼양검은모래축제 제주,True,제주,True,False,False,LLM_VERIFIED,1,1
+verified_query_00018,entity_000016,EVENT,강정마을 생태축제 제주,True,제주,True,False,False,LLM_CORRECTED,1,1
+verified_query_00019,entity_000017-S01,EVENT,서울재즈페스티벌 서울,True,서울,True,False,False,LLM_SPLIT_VERIFIED,2,2
+verified_query_00020,entity_000017-S02,EVENT,서울재즈페스티벌×GS아트센터 협력 공연 2026 서울,False,서울,True,True,False,LLM_SPLIT_VERIFIED,1,1
+verified_query_00021,entity_000017-S03,EVENT,서재페 앳 더 씨어터 서울,False,서울,True,True,False,LLM_SPLIT_VERIFIED,1,2
+verified_query_00022,entity_000018,EVENT,선양계족산맨발축제 경기,True,경기,False,True,False,LLM_VERIFIED,1,1
+verified_query_00023,entity_000019,EVENT,선양마사이마라톤 경기,True,경기,False,True,False,LLM_VERIFIED,1,1
+verified_query_00024,entity_000020,VENUE,아시아월드엑스포 일본,True,일본,False,True,False,LLM_CORRECTED,1,1
+verified_query_00025,entity_000021,EVENT,싱가포르 아트북페어 고양,True,고양,False,True,False,LLM_CORRECTED,1,1
+verified_query_00026,entity_000022,EVENT,영덕대게축제,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00027,entity_000023,EVENT,울산옹기축제,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00028,entity_000024,EVENT,월드디제이페스티벌 경기,True,경기,False,True,False,LLM_VERIFIED,1,4
+verified_query_00029,entity_000025,EVENT,임실N장미축제 세종,True,세종,False,True,False,LLM_VERIFIED,1,1
+verified_query_00030,entity_000026,EVENT,삼척 장미축제 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00031,entity_000027,EVENT,B주류초대석 비밀파티 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00032,entity_000028,EVENT,평창송어축제 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00033,entity_000029,EVENT,한국고미술페어,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00034,entity_000030,EVENT,화성뱃놀이축제 강화,True,강화,False,True,False,LLM_VERIFIED,1,1
+verified_query_00035,entity_000031,EVENT,후지록페스티벌 경기,True,경기,True,False,False,LLM_VERIFIED,1,1
+verified_query_00036,entity_000032,VENUE,CJ토월극장 니스,True,니스,False,True,False,LLM_CORRECTED,2,2
+verified_query_00037,entity_000033,PLACE_POI,경상남도수목원 경기,True,경기,True,False,False,LLM_VERIFIED,1,2
+verified_query_00038,entity_000034,VENUE,고려청자박물관 대구,True,대구,True,False,False,LLM_CORRECTED,1,1
+verified_query_00039,entity_000035,PLACE_POI,충주 관아공원 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00040,entity_000036,PLACE_POI,서울대학교 관악수목원 경기,True,경기,True,False,False,LLM_CORRECTED,1,1
+verified_query_00041,entity_000037,PLACE_POI,구례수목원 경기,True,경기,True,False,False,LLM_VERIFIED,1,1
+verified_query_00042,entity_000039-S01,VENUE,국립극장 해오름극장 강화,False,강화,False,True,False,LLM_SPLIT_VERIFIED,2,2
+verified_query_00043,entity_000039-S02,VENUE,국립극장 하늘극장 강화,False,강화,False,True,False,LLM_SPLIT_VERIFIED,1,1
+verified_query_00044,entity_000039-S03,VENUE,국립극장 강화,True,강화,False,True,False,LLM_SPLIT_VERIFIED,1,1
+verified_query_00045,entity_000040,VENUE,엘살바도르 국립도서관 대전,True,대전,False,True,False,LLM_CORRECTED,1,1
+verified_query_00046,entity_000041,VENUE,국립등대박물관,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00047,entity_000042,VENUE,국립민속박물관 서울,True,서울,True,False,False,LLM_CORRECTED,1,8
+verified_query_00048,entity_000044,PLACE_POI,국립세종수목원 세종,True,세종,True,False,False,LLM_VERIFIED,1,2
+verified_query_00049,entity_000045,PLACE_POI,국립수목원 경기,True,경기,False,True,False,LLM_VERIFIED,2,6
+verified_query_00050,entity_000046,VENUE,국립중앙박물관 강화,True,강화,False,True,False,LLM_CORRECTED,9,18
+verified_query_00051,entity_000047,VENUE,국립현대미술관 니스,True,니스,True,False,False,LLM_CORRECTED,3,4
+verified_query_00052,entity_000048,PLACE_POI,장안산 군립공원 전주,True,전주,False,True,False,LLM_CORRECTED,1,2
+verified_query_00053,entity_000049,VENUE,비엔나 궁정극장 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00054,entity_000051,PLACE_POI,달아공원 충청,True,충청,False,True,False,LLM_VERIFIED,1,1
+verified_query_00055,entity_000053,PLACE_POI,대만원주민문화공원 일본,True,일본,False,True,False,LLM_VERIFIED,1,1
+verified_query_00056,entity_000054,PLACE_POI,도산공원 니스,True,니스,False,True,False,LLM_VERIFIED,1,1
+verified_query_00057,entity_000055,PLACE_POI,도쿄타워 강화,True,강화,False,True,False,LLM_VERIFIED,1,1
+verified_query_00058,entity_000056,VENUE,스웨덴 동아시아박물관 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00059,entity_000057,VENUE,프랑스 국립 기메 동양박물관 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00060,entity_000058,PLACE_POI,롱판공원 일본,True,일본,False,True,False,LLM_VERIFIED,1,1
+verified_query_00061,entity_000059,VENUE,리치오디현대미술관 니스,True,니스,False,True,False,LLM_CORRECTED,1,2
+verified_query_00062,entity_000061,PLACE_POI,몽돌해수욕장,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00063,entity_000062,PLACE_POI,미동산수목원 경기,True,경기,True,False,False,LLM_VERIFIED,1,1
+verified_query_00064,entity_000063,VENUE,박수근미술관 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00065,entity_000065,PLACE_POI,벽초지수목원 고양,True,고양,False,True,False,LLM_VERIFIED,1,2
+verified_query_00066,entity_000066,VENUE,빙하미술관,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00067,entity_000067,VENUE,뿌리깊은나무박물관 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00068,entity_000068,PLACE_POI,삼사해상공원 서울,True,서울,False,True,False,LLM_VERIFIED,1,2
+verified_query_00069,entity_000070,PLACE_POI,뜬봉샘 생태공원 전주,True,전주,False,True,False,LLM_CORRECTED,1,1
+verified_query_00070,entity_000071,PLACE_POI,서딩자연공원 니스,True,니스,False,True,False,LLM_VERIFIED,1,1
+verified_query_00071,entity_000072,VENUE,서울미술관 강화,True,강화,False,True,False,LLM_CORRECTED,1,6
+verified_query_00072,entity_000073,PLACE_POI,속초해수욕장 강릉,True,강릉,False,True,False,LLM_VERIFIED,1,2
+verified_query_00073,entity_000074,PLACE_POI,송도달빛축제공원 경기,True,경기,False,True,False,LLM_VERIFIED,1,1
+verified_query_00074,entity_000075,VENUE,수원미술관 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00075,entity_000076,PLACE_POI,시로야마공원 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00076,entity_000078,PLACE_POI,아들바위공원 강릉,True,강릉,False,True,False,LLM_VERIFIED,1,1
+verified_query_00077,entity_000079,VENUE,아리리박물관 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00078,entity_000081,VENUE,양구군립박수근미술관 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00079,entity_000082,PLACE_POI,행주산성 역사공원 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00080,entity_000083,PLACE_POI,영흥수목원 경기,True,경기,False,True,False,LLM_VERIFIED,1,1
+verified_query_00081,entity_000084,VENUE,예술의전당 오페라극장,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00082,entity_000085,PLACE_POI,올림픽공원 경기,True,경기,True,False,False,LLM_VERIFIED,5,6
+verified_query_00083,entity_000086,PLACE_POI,완도수목원 세종,True,세종,False,True,False,LLM_VERIFIED,1,1
+verified_query_00084,entity_000087,PLACE_POI,원문공원 전남,True,전남,False,True,False,LLM_VERIFIED,1,1
+verified_query_00085,entity_000088,VENUE,롯데시네마 월드타워 서울,True,서울,True,False,False,LLM_CORRECTED,1,1
+verified_query_00086,entity_000089,PLACE_POI,월악산국립공원,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00087,entity_000090,VENUE,의병박물관 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00088,entity_000091,VENUE,도하 이슬람예술박물관 니스,True,니스,False,True,False,LLM_CORRECTED,1,2
+verified_query_00089,entity_000092,VENUE,일민미술관 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00090,entity_000093,PLACE_POI,일월수목원 경기,True,경기,True,False,False,LLM_VERIFIED,1,1
+verified_query_00091,entity_000094,PLACE_POI,임진각평화누리공원 고양,True,고양,False,True,False,LLM_VERIFIED,1,1
+verified_query_00092,entity_000095,PLACE_POI,오십천 장미공원 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00093,entity_000096,VENUE,전혁림미술관 충청,True,충청,False,True,False,LLM_CORRECTED,1,2
+verified_query_00094,entity_000098,PLACE_POI,진해해양공원 전주,True,전주,False,True,False,LLM_VERIFIED,1,1
+verified_query_00095,entity_000099,PLACE_POI,천리포수목원 경기,True,경기,True,False,False,LLM_VERIFIED,2,4
+verified_query_00096,entity_000100,PLACE_POI,컨딩국가공원 니스,True,니스,False,True,False,LLM_VERIFIED,3,3
+verified_query_00097,entity_000101,PLACE_POI,컨딩국립공원 일본,True,일본,False,True,False,LLM_VERIFIED,1,3
+verified_query_00098,entity_000102,PLACE_POI,태백산도립공원 경기,True,경기,False,True,False,LLM_VERIFIED,1,1
+verified_query_00099,entity_000103,VENUE,CJ 토월극장,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00100,entity_000104,PLACE_POI,판교타워 니스,True,니스,True,False,False,LLM_VERIFIED,1,1
+verified_query_00101,entity_000105,PLACE_POI,평화기념공원 고양,True,고양,False,True,False,LLM_VERIFIED,1,1
+verified_query_00102,entity_000106,PLACE_POI,평화누리공원 고양,True,고양,False,True,False,LLM_VERIFIED,1,2
+verified_query_00103,entity_000107,PLACE_POI,포로수용소유적공원 전남,True,전남,False,True,False,LLM_VERIFIED,1,1
+verified_query_00104,entity_000108,VENUE,국립극장 하늘극장 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00105,entity_000109,VENUE,한가람미술관 강화,True,강화,False,True,False,LLM_CORRECTED,1,1
+verified_query_00106,entity_000110,PLACE_POI,반포 한강공원 제주,True,제주,False,True,False,LLM_CORRECTED,2,2
+verified_query_00107,entity_000111,PLACE_POI,해남포레스트수목원 세종,True,세종,False,True,False,LLM_VERIFIED,1,1
+verified_query_00108,entity_000112,PLACE_POI,해맞이공원 서울,True,서울,False,True,False,LLM_VERIFIED,1,2
+verified_query_00109,entity_000113,PLACE_POI,아차산 해맞이전망대 서울,True,서울,True,False,False,LLM_CORRECTED,1,1
+verified_query_00110,entity_000114,PLACE_POI,해양생물박물관,True,,True,False,False,LLM_VERIFIED,1,2
+verified_query_00111,entity_000116,PLACE_POI,황매산군립공원,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00112,entity_000117,VENUE,6·25 월남전 흔적전시관 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00113,entity_000122,PLACE_POI,인흥마을 대구,True,대구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00114,entity_000135,EVENT,2026 서울국제도서전 고양,True,고양,False,True,False,LLM_CORRECTED,1,1
+verified_query_00115,entity_000138,VENUE,티켓링크 라이브 아레나 서울,True,서울,True,False,False,LLM_CORRECTED,1,1
+verified_query_00116,entity_000144,PLACE_POI,선교장 강릉,True,강릉,False,True,False,LLM_CORRECTED,1,1
+verified_query_00117,entity_000146,VENUE,GS아트센터 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00118,entity_000154,VENUE,파주 덕성원 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00119,entity_000155,VENUE,현대카드 언더스테이지 일본,True,일본,False,True,False,LLM_CORRECTED,1,1
+verified_query_00120,entity_000161,EVENT,나 혼자만 레벨업 on ICE 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00121,entity_000178,EVENT,《렘브란트에서 고야까지: 톨레도 미술관 명작》展 강화,True,강화,False,True,False,LLM_CORRECTED,1,1
+verified_query_00122,entity_000179,EVENT,"《스페인의 거장 고야:이성이 잠들 때, 괴물이 깨어난다》展 강화",True,강화,False,True,False,LLM_CORRECTED,1,1
+verified_query_00123,entity_000184,PLACE_POI,현대아울렛 가산점 파리,True,파리,False,True,False,LLM_CORRECTED,1,2
+verified_query_00124,entity_000188,VENUE,가토스 대구,True,대구,False,True,False,LLM_VERIFIED,1,1
+verified_query_00125,entity_000196,VENUE,강서면옥 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00126,entity_000197,PLACE_POI,강원도 정선 만항재 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00127,entity_000198,PLACE_POI,강원 속초 척산온천 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00128,entity_000203,PLACE_POI,개성손만두 용인,True,용인,True,False,False,LLM_CORRECTED,1,1
+verified_query_00129,entity_000206,PLACE_POI,거시기꼬막식당 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00130,entity_000210,PLACE_POI,허브아일랜드 경기,True,경기,True,False,False,LLM_CORRECTED,1,1
+verified_query_00131,entity_000216,PLACE_POI,김포 쉐프부랑제 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00132,entity_000217,PLACE_POI,고양 DMZ 평화의 길 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00133,entity_000220,PLACE_POI,양평 사각하늘 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00134,entity_000224,EVENT,PRESS START♥ 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00135,entity_000226,PLACE_POI,선바위 메밀장터 과천점 용인,True,용인,False,True,False,LLM_CORRECTED,1,1
+verified_query_00136,entity_000230,VENUE,관훈갤러리,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00137,entity_000231,VENUE,광덕식당 강릉,True,강릉,False,True,False,LLM_VERIFIED,1,1
+verified_query_00138,entity_000234,VENUE,하인선생 분당 구미점 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00139,entity_000235,VENUE,구쟁기가 김밥속에 제주,True,제주,True,False,False,LLM_VERIFIED,1,1
+verified_query_00140,entity_000236,VENUE,구찌 오스테리아 서울 서울,True,서울,True,False,False,LLM_VERIFIED,1,1
+verified_query_00141,entity_000239,VENUE,국제갤러리,True,,True,False,False,LLM_VERIFIED,1,10
+verified_query_00142,entity_000254,EVENT,김상유 100주년 전시 《쉽게 닳지 않는 사람》展 강화,True,강화,False,True,False,LLM_CORRECTED,1,1
+verified_query_00143,entity_000260,VENUE,남녘들회국수보쌈,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00144,entity_000262,VENUE,낭가 북촌,True,북촌,False,True,False,LLM_VERIFIED,1,1
+verified_query_00145,entity_000275,VENUE,녹트,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00146,entity_000282,VENUE,닥터로빈 한남 니스,True,니스,True,False,False,LLM_VERIFIED,1,1
+verified_query_00147,entity_000284,VENUE,단상 대구,True,대구,False,True,False,LLM_VERIFIED,1,1
+verified_query_00148,entity_000288,PLACE_POI,순천드라마촬영장 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00149,entity_000292,VENUE,대박물갈비 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00150,entity_000293,PLACE_POI,대진항,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00151,entity_000294,PLACE_POI,거제 저도 제주,True,제주,False,True,False,LLM_CORRECTED,1,1
+verified_query_00152,entity_000299,VENUE,더페이지갤러리 니스,True,니스,False,True,False,LLM_VERIFIED,1,6
+verified_query_00153,entity_000304,VENUE,동래점 본점 역삼동,True,역삼동,False,True,False,LLM_CORRECTED,1,1
+verified_query_00154,entity_000308,VENUE,동아식당 전남,True,전남,False,True,False,LLM_VERIFIED,1,3
+verified_query_00155,entity_000310,EVENT,크라잉넛 30주년 기획 전시 ‘말달리자’ 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00156,entity_000311,VENUE,두에꼬제 역삼동,True,역삼동,False,True,False,LLM_VERIFIED,1,1
+verified_query_00157,entity_000316,PLACE_POI,아차산 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00158,entity_000330,VENUE,르다 제주,True,제주,False,True,False,LLM_VERIFIED,1,1
+verified_query_00159,entity_000332,VENUE,릴리언 한남동,True,한남동,True,False,False,LLM_VERIFIED,1,1
+verified_query_00160,entity_000336,PLACE_POI,마케도니아 광장 대전,True,대전,False,True,False,LLM_CORRECTED,1,1
+verified_query_00161,entity_000337,VENUE,마하 한남 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00162,entity_000338,VENUE,만가타 제주,True,제주,False,True,False,LLM_VERIFIED,1,1
+verified_query_00163,entity_000341,VENUE,만천리상회 청담동,True,청담동,True,False,False,LLM_VERIFIED,1,1
+verified_query_00164,entity_000349,VENUE,먼치스치즈스테이크 강화,True,강화,True,False,False,LLM_VERIFIED,1,1
+verified_query_00165,entity_000350,VENUE,메이필드호텔 서울 서울,True,서울,True,False,False,LLM_CORRECTED,1,1
+verified_query_00166,entity_000351,VENUE,멜트 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00167,entity_000357,VENUE,모아시 대구,True,대구,False,True,False,LLM_VERIFIED,1,1
+verified_query_00168,entity_000358,VENUE,목향원 남양주,True,남양주,True,False,False,LLM_VERIFIED,1,1
+verified_query_00169,entity_000360,EVENT,인천 펜타포트 락 페스티벌 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00170,entity_000361,VENUE,문게야 제주,True,제주,True,False,False,LLM_VERIFIED,1,1
+verified_query_00171,entity_000365,EVENT,뮤지컬 드라큘라 (Dracula：The Musical) 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00172,entity_000368,PLACE_POI,미륵산 충청,True,충청,False,True,False,LLM_CORRECTED,1,1
+verified_query_00173,entity_000369,VENUE,미아식당 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00174,entity_000376,VENUE,바당 블루스 대구,True,대구,False,True,False,LLM_VERIFIED,1,1
+verified_query_00175,entity_000378,VENUE,바참 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00176,entity_000379,EVENT,워터밤 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00177,entity_000395,VENUE,카이 나가토 일본,True,일본,False,True,False,LLM_CORRECTED,1,1
+verified_query_00178,entity_000396,VENUE,별천지 강화,True,강화,False,True,False,LLM_VERIFIED,1,1
+verified_query_00179,entity_000397,VENUE,잠수교집 보광본점 용산구,True,용산구,True,False,False,LLM_CORRECTED,1,1
+verified_query_00180,entity_000404,VENUE,봉황칼국수 용산구,True,용산구,False,True,False,LLM_VERIFIED,1,1
+verified_query_00181,entity_000408,VENUE,북경반점 경리단길,True,경리단길,True,False,False,LLM_VERIFIED,1,2
+verified_query_00182,entity_000417,VENUE,브라체,True,,True,False,False,LLM_VERIFIED,1,1
+verified_query_00183,entity_000418,VENUE,양평 블룸비스타호텔 경기,True,경기,False,True,False,LLM_CORRECTED,1,2
+verified_query_00184,entity_000421,VENUE,빈호 제주,True,제주,False,True,False,LLM_VERIFIED,1,1
+verified_query_00185,entity_000422,VENUE,빌즈 강남 역삼동,True,역삼동,True,False,False,LLM_VERIFIED,1,1
+verified_query_00186,entity_000423,EVENT,싸이 흠뻑쇼 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00187,entity_000434,PLACE_POI,신세계백화점 사우스시티점 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00188,entity_000436,VENUE,산방식당 전주,True,전주,False,True,False,LLM_VERIFIED,1,1
+verified_query_00189,entity_000441,VENUE,목포명가 삼성점 청담동,True,청담동,False,True,False,LLM_CORRECTED,1,1
+verified_query_00190,entity_000442,VENUE,도트블랭킷 삼청한옥점 한남동,True,한남동,False,True,False,LLM_CORRECTED,1,2
+verified_query_00191,entity_000444,VENUE,상주식당 대구,True,대구,True,False,False,LLM_VERIFIED,1,2
+verified_query_00192,entity_000450,VENUE,서울식물원 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00193,entity_000452,VENUE,긴자 서현점 니스,True,니스,True,False,False,LLM_CORRECTED,1,2
+verified_query_00194,entity_000453,VENUE,명정루 선릉본점 경리단길,True,경리단길,False,True,False,LLM_CORRECTED,1,1
+verified_query_00195,entity_000455,PLACE_POI,오천그린광장 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00196,entity_000458,VENUE,섬진강호텔 전남,True,전남,False,True,False,LLM_VERIFIED,1,1
+verified_query_00197,entity_000459,VENUE,미아회관 성수직영점 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00198,entity_000460,EVENT,베니스비엔날레 니스,True,니스,True,False,False,LLM_CORRECTED,1,1
+verified_query_00199,entity_000469,VENUE,솜씨 한남동,True,한남동,False,True,False,LLM_VERIFIED,1,1
+verified_query_00200,entity_000476,VENUE,양와당 본점,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00201,entity_000477,VENUE,태양 수지동천점 남양주,True,남양주,False,True,False,LLM_CORRECTED,1,2
+verified_query_00202,entity_000479,EVENT,그린캠프 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00203,entity_000495,VENUE,시장식당 죠난점 서울,True,서울,False,True,False,LLM_CORRECTED,1,2
+verified_query_00204,entity_000502,EVENT,반야 아재 강화,True,강화,False,True,False,LLM_CORRECTED,1,1
+verified_query_00205,entity_000505,VENUE,아그라 역삼동,True,역삼동,True,False,False,LLM_VERIFIED,1,1
+verified_query_00206,entity_000513,PLACE_POI,아티틀란 호수,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00207,entity_000517,VENUE,단소 제주 애월본점 대구,True,대구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00208,entity_000520,PLACE_POI,산타아나 화산 대전,True,대전,False,True,False,LLM_CORRECTED,1,1
+verified_query_00209,entity_000522,VENUE,이천 에덴파라다이스호텔 경기,True,경기,False,True,False,LLM_CORRECTED,1,2
+verified_query_00210,entity_000524,VENUE,에피세리 콜라쥬 니스,True,니스,False,True,False,LLM_VERIFIED,1,1
+verified_query_00211,entity_000530,VENUE,신촌삼호복집 역삼점 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00212,entity_000540,PLACE_POI,관악산 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00213,entity_000541,VENUE,카이 유후인 일본,True,일본,False,True,False,LLM_CORRECTED,1,1
+verified_query_00214,entity_000547,VENUE,오뎅식당 남양주,True,남양주,False,True,False,LLM_VERIFIED,1,2
+verified_query_00215,entity_000548,PLACE_POI,올드바자르 대전,True,대전,False,True,False,LLM_CORRECTED,1,1
+verified_query_00216,entity_000550,VENUE,오야짬뽕 제주,True,제주,True,False,False,LLM_VERIFIED,1,1
+verified_query_00217,entity_000551,PLACE_POI,오이너구리,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00218,entity_000554,PLACE_POI,옥돔식당 전주,True,전주,False,True,False,LLM_CORRECTED,1,1
+verified_query_00219,entity_000555,PLACE_POI,옥동식 용산구,True,용산구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00220,entity_000556,PLACE_POI,포차포포 옥수점 한남동,True,한남동,False,True,False,LLM_CORRECTED,1,1
+verified_query_00221,entity_000557,PLACE_POI,온6.5 북촌,True,북촌,True,False,False,LLM_CORRECTED,1,1
+verified_query_00222,entity_000559,PLACE_POI,와이낫 한남동,True,한남동,True,False,False,LLM_CORRECTED,1,1
+verified_query_00223,entity_000573,PLACE_POI,육개옥 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00224,entity_000578,PLACE_POI,이그니 용산구,True,용산구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00225,entity_000579,PLACE_POI,주문진항 강릉,True,강릉,False,True,False,LLM_CORRECTED,1,1
+verified_query_00226,entity_000586,PLACE_POI,카이 벳푸 일본,True,일본,True,False,False,LLM_CORRECTED,1,1
+verified_query_00227,entity_000588,PLACE_POI,다이센스시 한국 본점 역삼동,True,역삼동,False,True,False,LLM_CORRECTED,1,1
+verified_query_00228,entity_000589,PLACE_POI,두부마을과 돌솥밥 일죽점 용인,True,용인,False,True,False,LLM_CORRECTED,1,1
+verified_query_00229,entity_000606,VENUE,예스24 라이브홀 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00230,entity_000607,EVENT,대한민국 밤밤 페스타 강릉,True,강릉,False,True,False,LLM_CORRECTED,1,1
+verified_query_00231,entity_000617,PLACE_POI,순천만국가정원 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00232,entity_000618,PLACE_POI,동래정 본점 역삼동,True,역삼동,False,True,False,LLM_CORRECTED,1,1
+verified_query_00233,entity_000625,EVENT,길 위의 리더십 제주,True,제주,True,False,False,LLM_CORRECTED,1,1
+verified_query_00234,entity_000628,VENUE,조계산 보리밥 원조집,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00235,entity_000631,PLACE_POI,순천 낙안읍성 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00236,entity_000632,VENUE,조양회관 대구,True,대구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00237,entity_000633,VENUE,조선팰리스 이타닉 가든 서울,True,서울,False,True,False,LLM_VERIFIED,1,1
+verified_query_00238,entity_000636,VENUE,조양방직 강화,True,강화,True,False,False,LLM_VERIFIED,1,1
+verified_query_00239,entity_000639,VENUE,시장식당 죠난점 서울,True,서울,False,True,False,LLM_CORRECTED,1,2
+verified_query_00240,entity_000645,VENUE,쥬에 한남 용산구,True,용산구,False,True,False,LLM_VERIFIED,1,1
+verified_query_00241,entity_000649,PLACE_POI,지리산 둘레길 전남,True,전남,False,True,False,LLM_CORRECTED,1,1
+verified_query_00242,entity_000654,EVENT,2026 ZICO LIVE: HONG KONG HIGHWAY 일본,True,일본,False,True,False,LLM_CORRECTED,1,1
+verified_query_00243,entity_000657,VENUE,진골목식당 대구,True,대구,True,False,False,LLM_VERIFIED,1,2
+verified_query_00244,entity_000662,EVENT,죽은 시인의 사회 강화,True,강화,False,True,False,LLM_CORRECTED,1,1
+verified_query_00245,entity_000664,VENUE,파주 모티프원&프레농 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00246,entity_000667,PLACE_POI,천리포수목원 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00247,entity_000673,PLACE_POI,철원 한탄강 물윗길,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00248,entity_000675,PLACE_POI,벨라비타 청담점 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00249,entity_000676,PLACE_POI,인제 아침가리계곡 강릉,True,강릉,False,True,False,LLM_CORRECTED,1,1
+verified_query_00250,entity_000687,PLACE_POI,과테말라 라 아우로라 국제공항,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00251,entity_000689,EVENT,숙박세일 페스타,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00252,entity_000690,PLACE_POI,신정관온천탕 세종,True,세종,False,True,False,LLM_CORRECTED,1,1
+verified_query_00253,entity_000691,PLACE_POI,충주호 경기,True,경기,False,True,False,LLM_CORRECTED,1,1
+verified_query_00254,entity_000705,PLACE_POI,조양방직 강화,True,강화,True,False,False,LLM_CORRECTED,1,1
+verified_query_00255,entity_000707,PLACE_POI,토우베 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00256,entity_000712,PLACE_POI,파스티피쵸 북촌,True,북촌,False,True,False,LLM_CORRECTED,1,1
+verified_query_00257,entity_000714,PLACE_POI,판교장어타운 니스,True,니스,False,True,False,LLM_CORRECTED,1,1
+verified_query_00258,entity_000716,PLACE_POI,팔향 경리단길,True,경리단길,False,True,False,LLM_CORRECTED,1,1
+verified_query_00259,entity_000718,PLACE_POI,팬케이크 오리지널 스토리 한남동,True,한남동,True,False,False,LLM_CORRECTED,1,1
+verified_query_00260,entity_000721,PLACE_POI,페르멘토 한남 대구,True,대구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00261,entity_000741,PLACE_POI,핀치브런치바 서울,True,서울,False,True,False,LLM_CORRECTED,1,1
+verified_query_00262,entity_000745,PLACE_POI,다펑완,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00263,entity_000758,PLACE_POI,갓잇 한남점 역삼동,True,역삼동,False,True,False,LLM_CORRECTED,1,1
+verified_query_00264,entity_000770,PLACE_POI,헌화로 강릉,True,강릉,False,True,False,LLM_CORRECTED,1,1
+verified_query_00265,entity_000774,PLACE_POI,현대아울렛 가산점 파리,True,파리,False,True,False,LLM_CORRECTED,1,5
+verified_query_00266,entity_000781,PLACE_POI,워커힐 호텔앤리조트 강화,True,강화,False,True,False,LLM_CORRECTED,2,2
+verified_query_00267,entity_000783,EVENT,혼네 10주년 기념 내한공연,True,,True,False,False,LLM_CORRECTED,1,1
+verified_query_00268,entity_000784,PLACE_POI,혼돈 용산구,True,용산구,False,True,False,LLM_CORRECTED,1,1
+verified_query_00269,entity_000792,PLACE_POI,카이 기리시마 일본,True,일본,False,True,False,LLM_CORRECTED,1,1
+verified_query_00270,entity_000795,PLACE_POI,순천만습지 전남,True,전남,False,True,False,LLM_CORRECTED,1,1

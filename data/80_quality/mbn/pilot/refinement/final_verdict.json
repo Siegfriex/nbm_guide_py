@@ -1,0 +1,51 @@
+{
+  "runId": "pilot_refinement_20260807T125532719518+0000",
+  "executionTimestamp": "2026-08-07T12:55:32.719518+00:00",
+  "goldSha256": "a94714e4243867db5d1b49d4776f49b2c0c5d40043578cded138a8dc96e99a65",
+  "goldProvenance": "ai_panel_independent_read",
+  "maxIterations": 3,
+  "iterationsRun": [
+    "v2_baseline_replay",
+    "v3_area_lexicon_span_boundary",
+    "v4_context_gate_score_rebalance"
+  ],
+  "keptVersion": "v4_context_gate_score_rebalance",
+  "acceptanceByVersion": {
+    "v2_baseline_replay": {
+      "checks": {
+        "mappableCandidatePrecision_ok": false,
+        "negativeControlPassRate_ok": true,
+        "highConfidenceFalsePositiveCount_ok": false,
+        "evidenceCoverage_ok": true,
+        "spanBoundaryFailureCount_ok": true
+      },
+      "passed": false
+    },
+    "v3_area_lexicon_span_boundary": {
+      "checks": {
+        "mappableCandidatePrecision_ok": false,
+        "negativeControlPassRate_ok": true,
+        "highConfidenceFalsePositiveCount_ok": false,
+        "evidenceCoverage_ok": true,
+        "spanBoundaryFailureCount_ok": false
+      },
+      "passed": false
+    },
+    "v4_context_gate_score_rebalance": {
+      "checks": {
+        "mappableCandidatePrecision_ok": false,
+        "negativeControlPassRate_ok": true,
+        "highConfidenceFalsePositiveCount_ok": false,
+        "evidenceCoverage_ok": true,
+        "spanBoundaryFailureCount_ok": false
+      },
+      "passed": false
+    }
+  },
+  "verdict": "RULE_BASELINE_STOP",
+  "reason": "no iteration met the acceptance gate after 3 iterations; v4 still fails: ['mappableCandidatePrecision_ok', 'highConfidenceFalsePositiveCount_ok', 'spanBoundaryFailureCount_ok']",
+  "approvedHighCandidateCount": 0,
+  "providerCallsMade": 0,
+  "coordinatesGenerated": 0,
+  "rfcOptionsProvided": true
+}

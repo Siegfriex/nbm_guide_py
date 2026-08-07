@@ -1,0 +1,42 @@
+{
+  "runId": "run_20260808_pre_api",
+  "stage": "ADJUDICATION_INPUT_VALIDATED",
+  "completedAt": "2026-08-07T15:59:26.060688+00:00",
+  "generatorRows": 285,
+  "verifierRows": 274,
+  "literalSpanValidCount": 262,
+  "literalSpanInvalidCount": 23,
+  "rawInputs": [
+    {
+      "path": "data/10_interim/mbn/autopilot/llm_run_20260808_resume/generator_a.json",
+      "sha256": "9945ebcaf093eaf0af34b2baf57f469993cfd3dd5660e578e69f90941834e382",
+      "role": "GEN_A",
+      "rows": 93
+    },
+    {
+      "path": "data/10_interim/mbn/autopilot/llm_run_20260808_resume/generator_b.json",
+      "sha256": "33d5f8f233a9bb02e95b1f7d16ccb8ee1879b1cdd19337d815ff89b9e5049af2",
+      "role": "GEN_B",
+      "rows": 88
+    },
+    {
+      "path": "data/10_interim/mbn/autopilot/llm_run_20260808_resume/generator_c.json",
+      "sha256": "fc6f161c2167805c9876a9f599463d22f2d97c3356683a12a8553d119b62ea40",
+      "role": "GEN_C",
+      "rows": 104
+    },
+    {
+      "path": "data/10_interim/mbn/autopilot/llm_run_20260808_resume/verifier_a.json",
+      "sha256": "225c615280a845a0811291037086f99fae21d277ec60659d67dca4f56e62eb95",
+      "role": "VER_A",
+      "rows": 137
+    },
+    {
+      "path": "data/10_interim/mbn/autopilot/llm_run_20260808_resume/verifier_b.json",
+      "sha256": "5ae1ab405500dd6c4b6c09d61e4e9eece67df0569fd40d1111d32e5bdbe3c404",
+      "role": "VER_B",
+      "rows": 137
+    }
+  ],
+  "generatorUnionCount": 137
+}

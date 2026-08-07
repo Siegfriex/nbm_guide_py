@@ -1,0 +1,24 @@
+{
+  "runId": "run_20260808_provider_promotion",
+  "verdict": "PRE_PROVIDER_READY",
+  "checks": {
+    "verifiedCandidatesHaveEvidence": true,
+    "verifiedRelationsExist": true,
+    "queryTextComplete": true,
+    "providerExecutionZero": true,
+    "noCoordinatesInvented": true,
+    "noProviderIdInvented": true,
+    "unresolvedConflictPromoted": true
+  },
+  "providerCalls": 0,
+  "geocodingCalls": 0,
+  "queryReadyCount": 270,
+  "verifiedCount": 270,
+  "resultStatusCounts": {
+    "LLM_REJECTED": 519,
+    "LLM_CORRECTED": 158,
+    "LLM_VERIFIED": 103,
+    "LLM_ABSTAIN": 12,
+    "LLM_SPLIT_VERIFIED": 3
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "sourceCommit": "afe4d570cea3aa17ac05fe98e85cf5cc0a6a8439",
+  "releaseId": "mbn-guide-c73f7e3a1e78b898",
+  "status": "M13_RELEASE_BUILT_WITH_WARNINGS",
+  "files": [
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/article_projection_exclusions.parquet",
+      "bytes": 1490,
+      "sha256": "3d87ce4a564170dac64f2d15b704a05115daa6c0acdf5b0470420019be6094a4",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/frontend_fk_preflight.parquet",
+      "bytes": 1812,
+      "sha256": "4fa85c5e7f1a3bdcb92799416a4c24e896d5fe043b96b01d2e0a6229caf1b0d4",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/frontend_handoff_report.md",
+      "bytes": 233,
+      "sha256": "e80923a3ecf61fb4874e9898fa3c1fa517ce603dc46765b937408a5ee739ff66",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/frontend_image_provenance_report.parquet",
+      "bytes": 1916,
+      "sha256": "c49ef2de5dd8a2195574a1e394add9be6010c113b2cef6ca23cf548e930f3c9c",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/frontend_schema_preflight.json",
+      "bytes": 494,
+      "sha256": "7304fa025903b07aeb84e20b4f41a3245985bd2abdc5f8759daead04125dbe4f",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/m13_completion_report.md",
+      "bytes": 130,
+      "sha256": "46f780d005fd0cbbaf47d2316c41d03d676e47148679f5db4d67da836b50f833",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/m13_final_gate.json",
+      "bytes": 371,
+      "sha256": "295ef3846ce01c44d6689c077c179cc239ed62016e821950157f12c0c03d5940",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/place_category_projection_audit.parquet",
+      "bytes": 10698,
+      "sha256": "0c71d78fdbcd174b7beff67a08c7582a37e616ecbda8eff5c714df1ad53e3ffa",
+      "rows": 25
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/place_projection_exclusions.parquet",
+      "bytes": 1490,
+      "sha256": "3d87ce4a564170dac64f2d15b704a05115daa6c0acdf5b0470420019be6094a4",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_minimal_safe_release/recommendation_projection_exclusions.parquet",
+      "bytes": 168036,
+      "sha256": "2cd692faa006e990e5986a8f4af4069b6b7c92aef110f05548681429d77ad31a",
+      "rows": 7340
+    }
+  ]
+}

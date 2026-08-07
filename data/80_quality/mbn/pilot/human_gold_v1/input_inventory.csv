@@ -1,0 +1,28 @@
+﻿path,sha256,rows,schemaSummary,role
+data/10_interim/mbn/pilot/pilot_article_manifest.parquet,896d76d833367d74247b16d20e9a2562226a6e9354f088fdfca35bf3f862c4c8,20.0,"pilotRowId:str, articleId:str, section:str, label:str, stratum:str, pilotRole:str, selectionReason:str, expectedDifficulty:str, selectedAt:str, selectionVersion:str",frozen 03a pilot manifest
+data/20_processed/mbn/pilot/pilot_article_body.parquet,20edcfd604fad8d169d20465ebab76d06481d5dec7dcf62651b3cda6060afb8c,20.0,"articleId:str, rawHtmlSha256:str, rawBody:str, cleanBody:str, bodyLength:int64, paragraphCount:int64, language:str, bodySha256:str, parserVersion:str, parseStatus:str, mainImageUrl:str, parsedAt:str",pilot article body; includes raw HTML hash metadata
+data/20_processed/mbn/pilot/pilot_article_body_blocks.parquet,344ed0f17c65422e03dcb34cfb7305a16b4503089914c1d07ea385eb04544b58,372.0,"articleId:str, blockIndex:int64, blockType:str, rawText:str, cleanText:str, sourceSelector:str, domPathHash:str, charLength:int64, blockSha256:str, imageUrl:str, linkUrl:object",pilot ordered body blocks
+data/20_processed/mbn/life/article_index.parquet,37d1d2b8ff7018ce67dcaa9f57299ee52363d3d6a11822dab866d7fb181dcdda,225.0,"articleId:str, source:str, sourceArticleId:str, url:str, rawTitle:str, publishedAt:str, section:str, collectedAt:str, rawSha256:str, indexParserVersion:str, hasBracketLabel:bool",article index/title/source URL metadata
+data/20_processed/mbn/pilot/pilot_author_metadata.parquet,5b5a5337a82bfebb22246fc27eb8a4197bb7f618d056fb15edf206a3fe3e4914,20.0,"articleId:str, authorRaw:str, authorName:str, authorEmail:str, authorParseMethod:str, authorParseStatus:str",author metadata
+data/80_quality/mbn/pilot/audit_03a1/artifact_manifest.json,1ed17b1b48d7e390affc9781095d9113f91eeb4057f63dcb03d468233fcca769,,non-tabular,03a.1 audit manifest provenance
+data/80_quality/mbn/pilot/audit_03a1/audit_summary.md,490bb220693701bd8def50e1c5a5826c2224f8aeb66096aae688b0b9a076dbe8,,non-tabular,03a.1 audit summary provenance
+data/00_raw/mbn/life/articles/5168194.html,532a3ae23639e08152ad2e186c60dffdf61654f0604cc984be2f50c5014b0690,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5180085.html,5742a21a3b0a591397ca0e191ec29f3036d89952e5d6cf3b0fc694f7385f1505,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5187792.html,25edb74991acdaceffb58f3bc038dc9bda99740f714335bc0890555052783868,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5194018.html,0410e0ca0230a8d507f7416f8e129f0b2c801f418c7be4abb24a14647051586b,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5202639.html,2fa1e37166827d958df3c4c123df215ecef64b8143acbffd8fb49541c362ed85,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5209482.html,1e27cf82638190fc7da9ae74d98f7cd08947497a6a0e748a5dbbd00c35bcf4b4,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5207975.html,e238984459388f7c608f31f62ebed31fc61dbe739ae20a7f7d8503c58ad6e04c,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5200560.html,b0210efc66743fb19fe16cc4f758d71cc38ba8992c383c67761ce0e2ac6c02de,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5166117.html,f9e935b03f96050ce2b4aa37c48e4855e3fdecfa8850798f17dfd1968616a038,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5208065.html,f6c29653ffa3cc1a7c81719fdc8c80aa012378ac2a141929183349db0f2d596f,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5179259.html,410fc37b13b3bb3191f3cae632c94be5aad86da23dd039768f4f66b3546bd1a8,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5190776.html,305dfa9e9084f01f7ae324dc5b0f84077e86ce233c1add0e7f6ea2ef8f0ba077,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5187832.html,ad025dd6e7d26d60ff63d7d4908c34a7f07135cc0fc0aaedf34519db0d1a9dea,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5187391.html,37eb7dc895ce612c96c5d7d4474f3239f9a70039c0948ab6c67a72cb524b9dbc,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5210752.html,6e2bf7e4fb2a4d89bd4511fc0e131371712194ae364582f9b2ab996ee4e058cc,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5193172.html,ac3534787c1e53875c223d4650db6ed80f5a4501b767afd9693759f3185ca420,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5184969.html,4fb90d55cec165e9d3825240c0e0c86e3838fabce46202c477954365b124e517,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5170666.html,37a429bafef6a14418e81b91f516bd65ca3c481d8094372f8f957793cc71ff5b,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5210310.html,ca7a3a30538aa21c816f69aadf7b28d9fc2bdf7ce9adeb4c906de354e4edf2cc,,HTML source document,frozen pilot raw HTML
+data/00_raw/mbn/life/articles/5203626.html,0bf6228c9f834d8a0ff5d1b47827e233f7648909eee323f4015259844cd56d73,,HTML source document,frozen pilot raw HTML

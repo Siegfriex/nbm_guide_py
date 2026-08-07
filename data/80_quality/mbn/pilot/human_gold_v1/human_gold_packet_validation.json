@@ -1,0 +1,18 @@
+{
+  "verdict": "HUMAN_GOLD_PACKET_READY",
+  "scope": "frozen 20 life-only pilot articles",
+  "authority": "HUMAN_GOLD_SINGLE_REVIEWER",
+  "purpose": "detector baseline evaluation",
+  "productionAuthority": false,
+  "articleReviewRowCount": 20,
+  "articleIdUniqueCount": 20,
+  "allArticleIdsInFrozenManifest": true,
+  "bodyReferencesResolve": true,
+  "missingBlockArticleIds": [],
+  "mentionRowCount": 0,
+  "mentionHeadersOnly": true,
+  "allHumanJudgmentFieldsBlank": true,
+  "detectorCandidateJoined": false,
+  "aiSilverJoined": false,
+  "blindnessVerdict": "BLIND_REVIEW_PACKET_PASS"
+}

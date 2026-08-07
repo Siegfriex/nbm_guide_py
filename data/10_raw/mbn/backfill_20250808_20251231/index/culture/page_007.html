@@ -1,0 +1,1481 @@
+    <script type="text/javascript">
+        function goPage(page) {
+            $('#page').val(page);
+
+            $('#pagingForm').submit();
+        }
+
+        function goRange(arg) {
+            $("#vod").val(arg);
+            $('#page').val(1);
+            $('#pagingForm').submit();
+        }
+    </script>
+
+
+    <!DOCTYPE html PUBLIC "-//W3C//DTD HTML 4.01 Transitional//EN" "http://www.w3.org/TR/html4/loose.dtd">
+    <html lang="ko">
+
+    <!--------------------- Header 선언 --------------------->
+    <head>
+    <!-- 홈페이지 유입 관련 Cookie js -->
+    <script type="text/javascript" src="//www.mbn.co.kr/script/js/funnel_tracker.js"></script>
+    
+	<!-- Google Tag Manager -->
+	<script>
+	(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+	new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+	j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+	'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+	})(window,document,'script','dataLayer','GTM-52DNTGB');
+	</script>
+	<!-- End Google Tag Manager -->
+
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="title" content="문화 : MBN 뉴스" />
+	<meta name="keywords" content="매일방송, mbn,매일경제TV, 매경티브이, mbnrich, 매일경제, mbnart, 디자인, 헬스, 증권, 부동산, 라디오,  mpang, 엠팡, 뉴스채널, 원아시아, one asia" />
+	<meta name="descript-xion" content="매일방송, mbn,매일경제TV,매경티브이,mbnrich, 매일경제, mpang, 엠팡, 뉴스채널, 원아시아, one asia, news, vod,  대한민국 뉴스채널 mbn 입니다." />
+	<meta http-equiv="Cache-Control" content="no-cache" /> 
+	<meta http-equiv="Pragma" content="no-cache" />
+    
+    <!-- 로봇 메타태그 -->
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index, follow" />
+
+    	<title>문화 : MBN 뉴스</title>
+
+    <meta property="og:site_name" content="MBN"/>
+    <meta data-rh="true" property="og:site_name" content="MBN"/>
+    
+	<meta data-rh="true" property="og:title" content="문화 : MBN 뉴스" />
+    <meta data-rh="true" property="og:image" content="//img.mbn.co.kr/mobile/2021/mbn_og.jpg" />
+
+    <!-- FAVICON -->
+    <link rel="icon" type="image/png" sizes="16x16" href="https://img.mbn.co.kr/2026/mbn_logo/favicon-16x16.png">
+    <!-- CSS -->
+        <link rel="stylesheet" type="text/css" href="//www.mbn.co.kr/script/css/new/view2020.css?v=1786138157" />
+            <!-- 2024 파리올림픽 css -->
+    <link rel="stylesheet" type="text/css" href="//www.mbn.co.kr/script/css/2024/paris/pc_paris.css">
+    <!-- 2024 파리올림픽 css -->
+        <!-- COMMON JS -->
+	<script type="text/javascript" src="//www.mbn.co.kr/script/js/jquery-1.7.min.js"></script>
+	<script type="text/javascript" src="//www.mbn.co.kr/script/js/jquery.cycle.all.latest.js"></script>
+	<script type='text/javascript' src="//www.mbn.co.kr/script/js/jquery-ui-1.8.2.custom.min.js"></script>
+	<script type="text/javascript" src="//www.mbn.co.kr/script/js/beta.fix.js"></script>
+    <!-- FUNCTION JS -->
+	<script type="text/javascript" src="//www.mbn.co.kr/script/js/player/embedVideoPlayer_2017.js?v=20170531"></script>
+	<script type="text/javascript" src="//www.mbn.co.kr/script/js/common.func.js?v=20141021"></script>
+    <!-- <script type="text/javascript" src="//www.mbn.co.kr/script/js/common.news.v4.js"></script> -->
+    <script type="text/javascript" src="//www.mbn.co.kr/script/js/common.main.v4.1.js?v=20211028"></script>
+    <script type="text/javascript" src="//www.mbn.co.kr/script/js/floater.js"></script>
+    <script type="text/javascript" src="//www.mbn.co.kr/script/js/gnb_search.js"></script>
+	<!-- DATA JS -->
+    <script type="text/javascript" src="//www.mbn.co.kr/mbn_html/newsmain_data.js"></script>
+    <script type="text/javascript" src="//www.mbn.co.kr/mbn_html/newsview_data.js"></script>
+	<script type="text/javascript" src="//www.mbn.co.kr/mbn_html/newsview_contents_gen_v2.js"></script>
+    <script type="text/javascript" src="//www.mbn.co.kr/mbn_html/newsview_aside_gen_v2.js"></script>
+    <script type="text/javascript" src="//www.mbn.co.kr/mbn_html/programSearchData.v2.js"></script>
+
+    <!-- AI -->
+    <script type="text/javascript" src="//www.mbn.co.kr/script/js/2025/ai/ai_search.js"></script>
+    <link rel="stylesheet" type="text/css" href="//www.mbn.co.kr/script/css/2025/ai/ai.css">
+    <link rel="stylesheet" type="text/css" href="//www.mbn.co.kr/2026/ai_sum/ai_sum.css">
+    <!-- AI -->
+    
+    <!-- google DPF -->
+    <script type='text/javascript'>(function() {var useSSL = 'https:' == document.location.protocol;var src = (useSSL ? 'https:' : 'http:') +'//www.googletagservices.com/tag/js/gpt.js';document.write('<scr' + 'ipt src="' + src + '"></scr' + 'ipt>');})();</script>
+    <script type='text/javascript'>
+    googletag.defineSlot('/21863718645/MBN_Website/mbn_news_menus/culture', [[728,90],[970,90],[970,250],'fluid'], 'google_dfp_TC_728x90,970x90,970x250').addService(googletag.pubads()).setTargeting('position', 'TC');
+    
+    googletag.defineSlot('/21863718645/MBN_Website/mbn_news_menus/culture', [[300,250],[300,450],[300,600], 'fluid'], 'google_dfp_MR_300x250,300x450,300x600').addService(googletag.pubads()).setTargeting('position', 'MR');
+    
+    googletag.defineSlot('/21863718645/MBN_Website/mbn_news_menus/culture', [[300,250],[300,265]], 'google_dfp_BR_300x250,300x265').addService(googletag.pubads()).setTargeting('position', 'BR');
+
+    googletag.defineSlot('/21863718645/MBN_Website/mbn_news_menus/culture', [[301,250],[300,266]], 'google_dfp_BR_300x250,300x266').addService(googletag.pubads()).setTargeting('position', 'BR');
+    
+    var category_id='null';
+    var article_num='null';
+    var publish_date='null';
+    var journalist='null';
+     var domainStr='null';var tmp1=document.location.href.split('/');if(tmp1.length>2) {domainStr=tmp1[2];}
+    var refererStr='null';var tmp2=document.referrer.split('/');if(tmp2.length>2) {refererStr=tmp2[2];}
+    var mbn_login='off';
+    var login_type='mbn';
+    googletag.pubads().setTargeting('category_id',category_id);
+    googletag.pubads().setTargeting('article_num',article_num);
+    googletag.pubads().setTargeting('publish_date',publish_date);
+    googletag.pubads().setTargeting('journalist',journalist);
+    googletag.pubads().setTargeting('domain',domainStr);
+    googletag.pubads().setTargeting('referer',refererStr);
+    googletag.pubads().setTargeting('mbn_login',mbn_login);
+    googletag.pubads().setTargeting('login_type',login_type);
+    googletag.pubads().collapseEmptyDivs();
+    //googletag.pubads().enableSyncRendering();
+    googletag.pubads().enableSingleRequest();
+    googletag.enableServices();
+    </script>
+    
+	<!-- google analytics -->
+	<script type="text/javascript">  
+	   var _gaq = _gaq || [];  _gaq.push(["_setAccount", "UA-24427716-1"]);  _gaq.push(["_trackPageview"]);  (function() {    var ga = document.createElement("script"); ga.type = "text/javascript"; ga.async = true;    ga.src = ("https:" == document.location.protocol ? "https://ssl" : "http://www") + ".google-analytics.com/ga.js";    var s = document.getElementsByTagName("script")[0]; s.parentNode.insertBefore(ga, s);  })();
+	</script>
+	
+	<!-- Google tag (gtag.js) 2023-02-09 by junsama -->
+	<!--
+	<script async src="https://www.googletagmanager.com/gtag/js?id=G-8HNY1L894D"></script>
+	<script>
+		window.dataLayer = window.dataLayer || [];
+		function gtag(){dataLayer.push(arguments);}
+		gtag('js', new Date());
+		gtag('config', 'G-8HNY1L894D');
+	</script>
+    -->
+    <!-- 20200803 Dable 스크립트 시작 / 문의 support@dable.io -->
+	<!--
+    <script>
+    (function(d,a,b,l,e,_) {
+    d[b]=d[b]||function(){(d[b].q=d[b].q||[]).push(arguments)};e=a.createElement(l);
+    e.async=1;e.charset='utf-8';e.src='//static.dable.io/dist/plugin.min.js';
+    _=a.getElementsByTagName(l)[0];_.parentNode.insertBefore(e,_);
+    })(window,document,'dable','script');
+    dable('setService', 'mbn.co.kr');
+    dable('sendLogOnce');
+    </script>
+	-->
+    <!-- Dable 스크립트 종료 / 문의 support@dable.io -->
+    
+    <!-- google web vitals -->    
+    <script type="module">
+    import {getCLS, getFID, getLCP} from 'https://unpkg.com/web-vitals@0.2.1/dist/web-vitals.es5.min.js?module';
+    
+    function logDelta({name, id, delta}) {
+        console.log(`${name} matching ID ${id} changed by ${delta}`);
+    }
+
+    getCLS(logDelta);
+    getFID(logDelta);
+    getLCP(logDelta);
+    </script>
+</head>
+<script>
+    window.dataLayer = window.dataLayer || [];
+
+    window.addEventListener('DOMContentLoaded', function() {
+        if(!sessionStorage.getItem('first_page_fired')) {
+            sessionStorage.setItem('first_page_fired', 'true');
+            window.dataLayer.push({
+                event: 'first_page_info',
+                first_page_referrer: document.referrer,
+                first_page_url: window.location.href
+            });
+        }
+    });
+</script>
+    <!---------------------// Header 선언 --------------------->
+    <!-- Promise IE 지원 -->
+<script type="text/javascript" src="//www.mbn.co.kr/script/js/thirdParty/polyfill/es6-promise.min.js"></script>
+<script type="text/javascript" src="//www.mbn.co.kr/script/js/thirdParty/polyfill/es6-promise.auto.min.js"></script>
+<!-- Promise IE 지원 -->
+<script type="text/javascript" src="//www.mbn.co.kr/script/js/cookie.js"></script>
+<script type="text/javascript">
+	var mbn_m_url = "https://m.mbn.co.kr/news/culture/";
+
+    if(mbn_m_url == "vod_main") {
+        mbn_m_url = `https://m.mbn.co.kr${location.pathname}`;
+        mbn_m_url = mbn_m_url.replace('/vod', '/tv');
+    }
+
+	if (mbn_m_url.length > 0) {
+        mbnDomainCheck();
+    }
+
+		function jsonp(uri) {
+ 	    return new Promise(function(resolve, reject) {
+ 	        var id = '_' + Math.round(10000 * Math.random());
+ 	        var callbackName = 'jsonp_callback_' + id;
+ 	        window[callbackName] = function(data) {
+ 	            delete window[callbackName];
+ 	            var ele = document.getElementById(id);
+ 	            ele.parentNode.removeChild(ele);
+ 	            resolve(data);
+ 	        }
+
+ 	        var src = uri + '&callback=' + callbackName;
+ 	        var script = document.createElement('script');
+ 	        script.src = src;
+ 	        script.id = id;
+ 	        script.addEventListener('error', reject);
+ 	        (document.getElementsByTagName('head')[0] || document.body || document.documentElement).appendChild(script)
+ 	    });
+ 	}	
+    	
+    
+function mbnDomainCheck(){
+	if (window.location.href.indexOf("mbn.mk.co.kr") != -1){
+	    var url = '//www.mbn.co.kr/process/agent_cookieCheck.php?callback=?';	    jsonp(url).then(function(data){
+			
+	    	if(data.cookie == "Y") {
+	    		
+				//console.log('json cookie : Y');
+				setCookie('mbnPcVersionBrowserMove', 'Y');
+				//모바일 이동 버튼 추가
+				if(mobileChk() == "M"){
+					
+					setTimeout(function() {
+						mobileMoveBtn();
+					}, 500);
+				}
+			} else {
+				//console.log('cookie : 없거나 N  || 값: '+data.cookie);
+				deleteCookie('mbnPcVersionBrowserMove');
+				if(mobileChk()!=false){
+				                        if (new URLSearchParams(location.search).get('uagent') == 'm') {
+                        //console.log(new URLSearchParams(location.search).get('uagent'));
+                    } else {
+                        location.href = mbn_m_url;
+                    }
+					// location.href=mbn_m_url;
+				}
+			}
+	    	
+    	}); 
+
+	   
+			}else{
+		//모바일 이동 버튼 추가
+		if(mobileChk()!=false){
+			mobileMoveBtn();
+		}
+		//모바일 이동
+		mbnAgentMove();
+	}
+}
+
+function mbnAgentMove(){
+	//console.log("check : "+mobileChk());
+	if( mobileChk() == true ) { //모바일이고 mbn 캐시가 Y가 아니라면(chk == true) 모바일로 돌려보냄
+                if (new URLSearchParams(location.search).get('uagent') == 'm') {
+            //console.log(new URLSearchParams(location.search).get('uagent'));
+        } else {
+            location.href = mbn_m_url;
+        }
+		// location.href=mbn_m_url;
+    }else if(mobileChk() != "M"){
+		//캐시 반영이 되었을 경우를 대비하여 삭제 
+    	$("#mobileChk").remove();
+    }
+}
+
+function mobileMoveBtn(){
+	var img_node = document.createElement("img");
+	img_node.setAttribute('src', '//www.mbn.co.kr/images/btn_mobile.gif');	
+	img_node.setAttribute('style', 'padding-bottom: 20px; padding-right: 330px;');
+
+	var a_node = document.createElement("a");
+	a_node.setAttribute('href', 'javascript:void(0);');
+	a_node.setAttribute('style', 'float: right;');
+	a_node.setAttribute('onclick', 'goMobile()');
+	a_node.setAttribute('id', 'mbnMoveImg');
+	
+	a_node.appendChild(img_node);
+
+	try{
+		setTimeout(function() {
+			document.getElementById("mbnPcVer").appendChild(a_node);
+		}, 500);
+	}catch(e){
+		document.getElementById("footer_newsmain").appendChild(a_node);
+	}
+}
+	
+function goMobile(){
+	if (window.location.href.indexOf("mbn.mk.co.kr") != -1){
+
+		deleteCookie("mbnPcVersionBrowserMove");
+		var url = '//www.mbn.co.kr/process/agent_cookieDelete.php?url='+mbn_m_url;	    location.href=url;
+
+	}else{
+		deleteCookie("mbnPcVersionBrowserMove");
+		document.location.replace(mbn_m_url);
+	}
+	
+	//deleteCookie("mbnPcVersionBrowserMove");
+	//document.location.replace(mbn_m_url);
+}
+
+/*
+ * vod/index 에서 url 분기되어서 변경
+ */
+function moveUrlCheck(){
+	var c_url = "";
+	var str_href = window.location.href;
+	var str_index = str_href.indexOf("culture");
+
+	if(str_href.indexOf("culture") != -1){
+		var strUrlArr = str_href.split('?');
+		c_url = strUrlArr[0] + "?culture";
+
+	}else if(str_href.indexOf("drama") != -1){
+		var strUrlArr = str_href.split('?');
+		c_url = strUrlArr[0] + "?drama";
+		
+		
+	}else if(str_href.indexOf("enter") != -1){
+		var strUrlArr = str_href.split('?');
+		c_url = strUrlArr[0] + "?enter";
+		
+	}
+	//uagent=m 없애기 위해 ...
+	history.pushState(null, null, c_url);
+}
+</script>    <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript>
+        <iframe src="https://www.googletagmanager.com/ns.html?id=GTM-52DNTGB"
+                height="0" width="0" style="display:none;visibility:hidden">
+    </noscript>
+    <!-- End Google Tag Manager (noscript) -->
+    <a href="#container" title="본문 바로가기" class="skip">본문 바로가기</a>
+    <div id="wrap">
+
+        <!-- 헤더 -->
+        	    
+    <!-- 헤더 -->
+	<div id="header"> 
+		<!-- GNB상단메뉴 -->
+		<div class="gnb_top">
+			<div class="top_box">
+				<ul class="left">
+					<li><a href="http://mk.co.kr" target="_blank" rel="noopener noreferrer">매일경제</a></li>
+					<li><a href="http://mbnmoney.mbn.co.kr/" target="_blank">매일경제TV </a></li>
+					<li><a href="http://economy.mk.co.kr/" target="_blank" rel="noopener noreferrer">매경이코노미</a></li>
+					<li><a href="http://luxmen.mk.co.kr/" target="_blank" rel="noopener noreferrer">매경LUXMEN</a></li>
+					<li><a href="http://news.mk.co.kr/newsList.php?sc=60000007" target="_blank" rel="noopener noreferrer">CITYLIFE </a></li>
+					<li><a href="http://gfw.mk.co.kr/" target="_blank" rel="noopener noreferrer">GFW </a></li>
+					<li><a href="https://m-print.mk.co.kr/kr/" target="_blank" rel="noopener noreferrer">M-PRINT </a></li>
+				</ul>
+				<!-- 오늘의 시청률, 채널번호, 로그인, 회원가입 -->
+				<ul class="right" id="nav_service">							
+				</ul>
+				<!--// 오늘의 시청률, 채널번호, 로그인, 회원가입 -->
+			</div>
+		</div>
+		<!-- //GNB상단메뉴 -->
+
+        <div class="gnb_menu" style="height: 88px;">
+            <div class="gnb_menu_in" style="height: 88px;">
+                <!-- 260303_수정 -->
+                <h1>
+                    <a href="/">
+                        <img src="https://img.mbn.co.kr/newmbn/news_2020/logo_mbn.gif" alt="mbn">
+                    </a>
+                    <a href="/news" class="logo_news">
+                        <img src="https://img.mbn.co.kr/newmbn/news_2020/logo_news.gif" alt="news">
+                    </a>
+                </h1>
+                <!-- //260303_수정 -->
+                <ul class="left">
+                    <li class="menu_li"><a href="//www.mbn.co.kr/vod/enter">예능 </a></li>
+                    <li class="menu_li"><a href="//www.mbn.co.kr/vod/culture">교양</a></li>
+                    <li class="menu_li"><a href="//www.mbn.co.kr/vod/drama">드라마</a></li>
+                </ul>
+                <ul class="right">
+                    <li class="menu_li"><a href="//www.mbn.co.kr/vod/schedule">편성표 </a></li>
+                    <li class="menu_li"><a href="//www.mbn.co.kr/vod/onair">온에어</a></li>
+                    <li class="menu_li">
+                        <a href="javascript:void(0);" id="buttonPreSearch" class="aisearch">
+                            <div class="aisearch_box open_search">
+                                <span class="txt_ai">AI</span>
+                                <span class="txt_search">검색</span>
+                                <i class="ic ic_aisearch"></i>
+                            </div>
+                        </a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+
+		<!-- //GNB메뉴 -->
+            <!-- 250304 ai 검색창 레이어/ gnb_srch 뒤에 클래스명 ai 추가 -->
+            <aside class="gnb_srch search_ai_sec" style="display: none;">
+                <div class="search_wrap">
+                    <div class="set_inner">
+                        <div class="search_field_group">
+                            <div class="search_inner">
+                                <form action="#" name="total_search_form" id="gnb_search_form"
+                                      class="search_input_wrap search_form" onsubmit="return false;">
+                                    <div class="input_area search">
+                                        <div class="input_box">
+                                            <input type="search" name="word" id="gnb_search_word" title="통합검색" placeholder="AI 검색으로 쉽고 빠르게 찾아보세요.">
+                                            <button class="btn btn_ic search_btn" id="gnb_search_btn">
+                                                <i class="ic ic_search_l"></i>
+                                                <span class="blind">검색</span>
+                                            </button>
+                                        </div>
+                                    </div>
+                                </form>
+
+                                <!-- s: 예시 질문, 검색 옵션 설정 버튼, 카피라이트 영역 -->
+                                <div class="aique_wrap">
+                                    <div class="question_wrap">
+                                        <p class="que_ttl">똑똑하게 질문하기</p>
+                                        <ul class="grid que_listbox" id="main_ai_search_suggestion">
+                                        </ul>
+                                    </div>
+                                    <div class="switch_wrap">
+                                        <input type="checkbox" id="search_switch">
+                                        <label for="search_switch" class="switch_label">
+                                            <div class="switch_btn">
+                                                <span class="onf_btn"></span>
+                                            </div>
+                                            <p class="switch_txt">
+                                                <span class="txt_org">AI 검색</span>을 우선 설정합니다.
+                                            </p>
+                                        </label>
+                                        <div class="ai_logo_wrap">
+                                            <span>Powered by</span>
+                                            <div class="ai_logo">
+                                                <span class="blind">perplexity</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                <!-- //e: 예시 질문, 검색 옵션 설정 버튼, 카피라이트 영역 -->
+
+                            </div>
+                        </div>
+                        <button class="btn btn_ic close_search">
+                            <span class="">닫기</span>
+                            <i class="ic ic_close_xl"></i>
+                        </button>
+                    </div>
+                </div>
+            </aside>
+            <!-- //250304 ai 검색창 레이어 -->
+		<style>
+            #header .gnb_sub_menu .sub_menu_in ul li.election{position:relative;margin-right: 0}
+            #header .gnb_sub_menu .sub_menu_in ul li.election:before{content:'';background: url("http://img.mbn.co.kr/election2021/news_pc_vote.png"); width: 18px; height: 18px; display: block; position: absolute; margin:4px 0 0 -22px;}
+        </style>
+		<!-- GNB sub_menu -->
+		<div class="gnb_sub_menu">
+			<div class="sub_menu_in">
+				<ul>
+					<li><a href="//www.mbn.co.kr/news/" class="on">뉴스</a></li>
+					<li><a href="//www.mbn.co.kr/vod/programContents/552/2636">다시보기</a></li>
+					<li><a href="//www.mbn.co.kr/news/rank-news/" >이슈플러스</a></li>
+<!--                    <li><a href="--><!--/election/2026">-->
+<!--                            <img src="https://img.mbn.co.kr/2026/election/img_vote_t.png" style="width: 98px; position: relative; top: 2px;"></a>-->
+<!--                    </li>-->
+<!--					<li><a href="//star.mbn.co.kr">연예</a></li>-->
+
+                     <!-- <li><a href="/olympic/milano" >2026 밀라노</a></li> -->
+				</ul>
+								<div class="menu_right"> 
+<!--					<span class="weather_box" style="width:140px;  height: 35px; top: 15px; margin-right: 14px;"></span>-->
+					
+					<!-- sns -->
+					<span class="sns_box">
+						<a href="//twitter.com/#!/mbnlive" title="MBN NEWS 공식 트위터"><img src="//img.mbn.co.kr/newmbn/news_2020/im_sns_t.jpg" alt="트위터"></a>
+						<a href="//www.facebook.com/mbntv" class="ico" title="MBN NEWS 공식 페이스북"><img src="//img.mbn.co.kr/newmbn/news_2020/im_sns_f.jpg" alt="페이스북"></a>
+
+						<!-- 20210325 인스타, 유튜브 추가 -->
+						<a href="//www.instagram.com/mbn_news" class="ico" title="MBN NEWS 공식 인스타그램"><img src="//img.mbn.co.kr/newmbn/main2018/im_sns2020_instargram_on.png" alt="인스타그램"></a>
+						<a href="//www.youtube.com/channel/UCG9aFJTZ-lMCHAiO1KJsirg?sub_confirmation=1" class="ico" title="MBN NEWS 공식 유튜브"><img src="//img.mbn.co.kr/newmbn/main2018/im_sns2020_yutube_on.png" alt="유튜브"></a>
+						<!-- //20210325 인스타, 유튜브 추가 -->
+					</span>
+					<!-- //sns -->
+				</div>
+							</div>
+		</div>
+		<!-- //GNB sub_menu -->
+
+        		<div class="gnb_depth">
+			<div class="gnb_depth_in
+			">
+				<ul>
+                                            <li><a href="//www.mbn.co.kr/news/date/">전체</a></li>
+                        <li><a href="//www.mbn.co.kr/news/politics/">정치</a></li>
+                        <li><a href="//www.mbn.co.kr/news/society/">사회</a></li>
+                        <li><a href="//www.mbn.co.kr/news/economy/">경제</a></li>
+                        <li><a href="//www.mbn.co.kr/news/world/">국제</a></li>
+                        <li><a href="//www.mbn.co.kr/news/culture/">문화</a></li>
+                        <li><a href="//www.mbn.co.kr/news/sports/">스포츠</a></li>
+
+<!--                        <li><a href="--><!--/news/entertain/">연예</a></li>-->
+                        <!-- 240116_추가 -->
+<!--                        <li><a href="--><!--/news/forknews/">지금핫뉴스</a></li>-->
+                        <!--// 240116_추가 -->
+                        <li><a href="//www.mbn.co.kr/news/life/">생활/건강</a></li>
+                        <li><a href="//www.mbn.co.kr/news/allthat/">올댓체크</a></li>
+                        <li><a href="//www.mbn.co.kr/news/planning/">연재</a></li>
+                        <!-- <li><a href="//www.mbn.co.kr/news/local/">지역</a></li> -->
+<!--                        <li><a href="--><!--/news/fact/" class="orange">사실확인</a></li>-->
+<!--                        <li><a href="--><!--/news/focusM/" class="orange">포커스M</a></li>-->
+
+                        <!--<li><a href="/vod/programContents/868/5845" class="orange">엠픽</a></li>-->
+<!--                        <li><a href="--><!--/news/jjale/" >짤e몽땅</a></li>-->
+                        <li><a href="//www.mbn.co.kr/vod/programContents/1028/6637" >팩트체크</a></li>
+<!--						<li><a href="--><!--/news/approaching" >인기척</a></li>-->
+                    				</ul>
+				
+				<!-- 2020총선 
+				<span class="election2020"><a href="//www.mbn.co.kr/election">2020 총선</a></span>
+			     //2020총선 -->
+			
+			</div>
+		</div>
+		<!-- GNB depth -->
+        		
+	</div>
+<!-- 헤더 -->        <!-- 헤더 -->
+
+        <!-- container -->
+        <div id="container">
+            <div id="container_in">
+                <!-- 상단 광고 : 구글 728-->
+                
+<!-- <div style="width:990px; margin:0 auto; border:0px solid red; margin-bottom:10px;"> -->
+
+<div id="ad_container" style="margin: 0px auto; padding: 20px 10px; border: 0px solid red; border-image: none; width: 990px;">
+    <!-- google DPF TC-->
+    <center>
+    	<div id='google_dfp_TC_728x90,970x90,970x250'>
+    		<script type='text/javascript'>
+    			googletag.display('google_dfp_TC_728x90,970x90,970x250');
+    		</script>
+    	</div>
+    </center>
+
+<!--        
+    <a href="javascript:void(0);">
+    <script type="text/javascript" src="http://ad.mbn.co.kr/RealMedia/ads/adstream_jx.ads/ad.mbn.co.kr/program@Top2"></script>    
+    </a>
+	<button class="btn_close" type="button"><img src="http://img.mbn.co.kr/newmbn/news/view/btn_ad_close.gif" alt="닫기" /></button>
+-->     
+</div>
+                <div class="con_left_view">
+                    <form id="pagingForm">
+                        <input type="hidden" name="page" id="page" value="7"> <input
+                                type="hidden" name="vod" id="vod" value=""> <input
+                                type="hidden" name="category" id="category"
+                                value="culture">
+                    </form>
+
+                    <h2 class="tit_section">문화</h2>
+                                        <div class="list_area">
+                                                                                                    <!-- 전체 기사 리스트 상단 -->
+
+                        
+                        <dl class="article_list"><dd class="thumb"><a href="5205755" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/14/17839850366a55738c9adcd_s161.png?v=1" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/14/17839850366a55738c9adcd.png'"  width="90" height="50" alt="'발명가' 장동민 또 일냈다…대기업이 반한 특허 뭐길래"/></a></dd>	<dt class="tit"><a href="5205755">'발명가' 장동민 또 일냈다…대기업이 반한 특허 뭐길래</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+방송인 장동민이 친환경 기술과 관련한 특허를 추가로 취득해 화제입니다.
+
+어제(13일) 소속사 티엔엔터테인먼트에 따르면, 장동민이 대표이사를 맡은 친환경 ...</a></span> <span class="date">2026-07-14 08:46</span>
+                                <span class="rightar"><span class="name_b">김나연</span></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205742" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/14/17839813526a556528c4268_s161.png?v=1" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/14/17839813526a556528c4268.png'"  width="90" height="50" alt=""이적료 700억원" 이강인, 한국서 포착된 근황 보니"/></a></dd>	<dt class="tit"><a href="5205742">"이적료 700억원" 이강인, 한국서 포착된 근황 보니</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+축구 대표팀 미드필더 이강인(파리 생제르맹)이 스페인 프로축구 프리메라리가 아틀레티코 마드리드 이적을 위한 메디컬 체크를 국내에서 진행한 것으로 알려졌습니다....</a></span> <span class="date">2026-07-14 07:35</span>
+                                <span class="rightar"><span class="name_b">김나연</span></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205650" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/13/700036112236_s161x90.jpg?v=1" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/13/700036112236x90.jpg'"  width="90" height="50" alt="[Pet] “내일의 동물원에 바란다”…동물이 주인공인 동물원"/></a></dd>	<dt class="tit"><a href="5205650">[Pet] “내일의 동물원에 바란다”…동물이 주인공인 동물원</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">동물원이 단순히 동물을 전시하고 구경하는 곳이 아니라, 동물의 권리와 복지, 올바른 공존 방식을 경험하는 교육의 장이 되려면 어떻게 해야 할까. 지난 칼럼에 이어...</a></span> <span class="date">2026-07-13 17:46</span>
+                                <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205649" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/13/276231014010_s161x90.png?v=1" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/13/276231014010x90.png'"  width="90" height="50" alt="[Buzz Buzz] 직장 내 ‘냉방’과 ‘복장’의 문화"/></a></dd>	<dt class="tit"><a href="5205649">[Buzz Buzz] 직장 내 ‘냉방’과 ‘복장’의 문화</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">여름이면 사무실 게시판에 공문이 한 장 붙는다. ‘여름철 복장 규정’이라는 제목의 공문에는 ‘7월부터 회의, 보고 시 양복 상의 탈의, 노 넥타이’가 주 내용이다...</a></span> <span class="date">2026-07-13 17:44</span>
+                                <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205646" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/13/142010730001_s161x90.png?v=1" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/13/142010730001x90.png'"  width="90" height="50" alt="[Mind Note] 지연행동의 순기능 “일단 꾸물대 보세요!”"/></a></dd>	<dt class="tit"><a href="5205646">[Mind Note] 지연행동의 순기능 “일단 꾸물대 보세요!”</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">미루는 행동 ‘지연행동(procrastination)’이라 하면 일단 부정적인 인식부터 떠오르게 된다. 주변의 평가도 그렇지만, 우선 당사자부터가 그렇다. 미루고...</a></span> <span class="date">2026-07-13 17:40</span>
+                                <span class="rightar"></span></dd></dl>
+                        
+                        <dl class="article_list"><dd class="thumb"><a href="5205614" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839273676a549247ac07f_s161.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839273676a549247ac07f.jpg'"  width="90" height="50" alt="마음과 공간을 잇는 하모니의 리더십, 정승택 지휘자가 그려낸 '문화도시 천안'"/></a></dd>	<dt class="tit"><a href="5205614">마음과 공간을 잇는 하모니의 리더십, 정승택 지휘자가 그려낸 '문화도시 천안'</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><!------------ PHOTO_POS_0 ------------>
+
+"시민의 일상이 문화로 풍요로워질 때, 비로소 도시의 진정한 품격이 완성됩니다"
+
+하나의 연주가 끝난 뒤 밀려오는 감동은 단순히 소리의 조합 때문만은 아닙니다. 서로 다른 소리를 내는 수많은 연주자의 마음을 하나의 아름다운 언어로 엮어내는 마에스트로의 손끝, 그리고 그 감동의 무대를 온전히 누릴 수 있도록 든든한 토양을 마련해 준 행정가의 헌신이 함께 어우러질 때 비로소 도시는 문화로 숨을 쉬기 시작합니다.
+
+음악가로서의 깊이 있는 전문성과 과감한 추진력을 갖춘 문화예술 행정가로서의 리더십을 동시에 보여주며, 지역 문화예술 발전에 커다란 이정표를 세운 인물이 있습니다. 바로 얼마 전까지 천안예술의전당을 이끌었던 정승택 지휘자의 이야기입니다.
+
+지난 2021년 11월 취임한 이후 뛰어난 성과를 인정받아 연임에 성공하고, 올해 2026년 6월까지의 임기를 명예롭게 마친 정 관장은 "문화는 도시의 미래 경쟁력"이라는 확고한 철학을 바탕으로 천안의 비전을 제시했습니다.
+
+■ 소리를 연구하고 사람을 키우다, 무대와 강단을 오간 학구파 음악가
+정승택 지휘자가 걸어온 음악의 길은 깊고도 넓은 탐구의 여정이었습니다. 처음에는 성악가로 출발하여 대학과 대학원을 거치며 소리의 깊은 울림을 배웠습니다. 하지만 그는 여기에 머무르지 않고, 수많은 사람의 마음을 하나로 모으는 지휘자의 역할에 매료되어 정통 지휘 코스를 밟기 시작했습니다.
+
+러시아 패트로자봇스크 국립음악원 대학원 최고과정에서 지휘를 전공하고, 이태리 니노로타 아카데미에서 지휘 디플롬을 취득했으며, 미국 프린스턴 웨스트민스터 콰이어 컬리지에서 지휘법을 수학하는 등 세계 음악의 흐름을 몸소 경험했습니다. 이러한 학구열은 한세대학교 대학원 음악박사(합창지휘)와 광주대학교 대학원 음악박사(관현악지휘)라는 독보적인 결실로 이어졌습니다. 국내외를 통틀어 합창과 관현악 지휘 박사 학위를 모두 소지한 음악가는 매우 보기 드문 사례입니다.
+
+이처럼 탄탄한 분석력과 예술관을 바탕으로 강단과 현장에서 끊임없이 헌신해 왔습니다. 과거 음악 교사로 교단에 섰던 소중한 경험을 시작으로, 서울벤처대학원대학교 공연예술학과 학과장과 백석대, 경복대 겸임교수를 역임하며 후학 양성과 전문 공연예술 인력 육성에 열정을 쏟았습니다. 예술인은 기술뿐만 아니라 인성과 책임감, 문화에 대한 사명감을 함께 길러야 한다는 것이 그의 오랜 교육 철학이었습니다.
+
+무대 위에서의 활약 또한 눈부셨습니다. 천안시립합창단 상임지휘자를 거쳐 2007년부터 약 9년간 당진시립예술단의 예술감독 겸 상임지휘자를 맡아 합창단의 기량을 최고조로 끌어올렸으며, 미국 알라바마 주립대학교와 조지아 주립대학교에 객원 지휘자로 초청받아 미국인 단원들에게 우리 민요 '아리랑'과 '농부가'를 지도하며 한국 문화의 우수성을 세계에 알리기도 했습니다.
+
+현재도 그는 도솔필하모니오케스트라의 지휘자로서 관현악의 대중화를 이끌고 있으며, 한국합창지휘자협회(KCDA)와 한국교회음악협회 이사, 그리고 천안성결교회 할렐루야성가대 지휘자로 활동하며 클래식과 대중음악, 교회음악을 넘나드는 깊이 있는 하모니를 만들어내고 있습니다.
+
+<!------------ PHOTO_POS_1 ------------>
+
+■ 천안예술의전당의 황금기를 열다, 마스터피스 기획과 상생의 무대
+현장과 학술을 아우르는 정승택 지휘자의 역량은 천안예술의전당 관장으로 재임하는 동안 행정적 리더십으로 만개했습니다. 그는 재임 기간 동안 천안예술의전당 개관 이래 최초로 ‘한국문화예술회관 연합회장상’을 수상하는 영예를 안으며 그 탁월한 성과를 증명해 보였습니다.
+
+정 관장의 가장 큰 목표는 수도권과의 문화 격차를 해소하고, 천안 시민들이 굳이 멀리 가지 않아도 세계 최고 수준의 공연을 안방에서 즐길 수 있도록 하는 것이었습니다. 이에 따라 조수미, 손열음, 임윤찬, 조성진, 선우예권 등 세계 최정상급 아티스트들을 초청하는 ‘마스터피스 공연’을 연이어 성공적으로 유치해 냈습니다. 음악뿐만 아니라 국악, 연극, 무용, 발레 등 다양한 장르를 균형 있게 기획하여 순수 예술의 저변을 넓혔고, 오랜 시간 방치되어 있던 성환문화회관을 전문 공연장으로 새 단장하는 등 적극적인 책임 행정을 펼쳤습니다.
+
+그가 남긴 아름다운 성과 중 하나는 지역 예술인들과의 상생이었습니다. 지역의 훌륭한 음악인들이 거장들과 호흡하며 성장할 수 있도록 '페스티벌 오케스트라'를 직접 기획하고 운영한 것입니다. 세계적인 지휘자의 지휘 아래 지역 연주자들이 한 무대에 올라 대내외에 그 역량을 널리 알렸던 순간들은, 문화행정이 나아가야 할 진정한 방향이 어디인지를 잘 보여주는 사례였습니다.
+
+■ 문턱을 낮추고 시민 품으로, 공원과 광장에 불어넣은 예술의 숨결
+정승택 관장의 혁신은 무대 위에서 멈추지 않고 공연장 밖, 시민들의 발걸음이 닿는 공간으로 뻗어 나갔습니다. "문화예술은 닫힌 공연장 안에만 머무르는 것이 아니라, 시민들의 일상 속으로 걸어 나와야 한다"는 것이 그의 지론이었습니다.
+
+그는 예술의전당 앞에 자리한 기존 '천안온천중앙공원'을 문화예술 공간의 정체성에 걸맞은 '천안예술공원'으로 명칭 변경을 추진하여 관철시켰습니다. 주차 공간을 대폭 넓혀 시민들의 접근성을 높였을 뿐만 아니라, 공원 내 호수 야외무대 조성을 제안하여 멋진 무대를 완공시켰습니다.
+
+이 야외무대에서 개최된 '파크 콘서트'는 천안 문화의 판도를 바꾼 대전환이었습니다. 정 관장은 이 파크 콘서트 무대에 지역 아마추어 합창단들을 대거 주인공으로 세우는 파격적이고 혁신적인 시도를 했습니다. 전문 예술과 생활 예술이 자연 속에서 어우러져 하나의 아름다운 하모니를 만드는 감동적인 화합의 장을 연출한 것입니다.
+
+시민들을 향한 그의 세심함은 공간의 디테일에서도 묻어납니다. 예술의전당 광장 환경을 정비하고 야간 경관 조명을 설치하여 밤에도 생동감 넘치는 공간을 만들었으며, 연말연시에는 화려하고 따뜻한 겨울 트리 장식을 설치해 전당을 찾는 이들에게 따뜻한 위로를 건넸습니다. 대중교통을 이용하는 관람객들이 폭염과 한파에 노출되지 않도록 전당 인근 버스 정류장을 냉난방 시설이 완비된 현대식 스마트 정류장으로 교체한 일화는, 시민을 향한 그의 행정이 얼마나 따뜻하고 세심했는지를 보여주는 대목입니다.
+
+<!------------ PHOTO_POS_2 ------------>
+
+■ 세계적인 음악도시 천안을 향하여, 멈추지 않는 미래 비전
+정승택 지휘자가 꿈꾸는 천안의 미래는 여전히 푸르고 넓습니다. 그는 천안이 대한민국을 대표하는 문화도시를 넘어, 유럽의 유명 음악축제 도시들처럼 매년 세계적인 음악가와 관광객이 찾아오는 '세계 음악축제 도시'로 도약하기를 희망하고 있습니다.
+
+한국문화예술회관연합회(KoCACA)의 전국 규모 행사와 아트마켓을 천안에 유치하여 문화예술의 발전이 곧 지역 경제의 활성화로 이어지는 선순환의 기반을 다지고자 했던 그의 비전은, 천안이 글로벌 문화도시로 나아가기 위해 반드시 이어받아야 할 소중한 유산으로 평가받고 있습니다.
+
+"좋은 공연 한 편이 사람의 마음을 위로하고 도시의 품격을 높입니다. 문화예술은 특정한 사람들만의 것이 아니라, 모든 시민이 함께 누려야 할 삶의 가장 소중한 가치입니다"
+
+지휘봉을 잡았을 때는 수많은 연주자의 마음을 하나로 모으고, 행정가로 섰을 때는 예술과 시민의 거리를 좁히기 위해 대담하게 혁신을 이끌었던 정승택 지휘자. 그가 천안에 심어놓은 문화예술의 씨앗들이 앞으로 얼마나 더 아름다운 글로벌 하모니로 피어나게 될지, 그의 향후 행보와 천안의 미래에 따뜻한 응원과 기대가 모아지고 있습니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-13 16:24</span> 
+                                    <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205590" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839217916a547c7f6e33d_s161.png?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839217916a547c7f6e33d.png'"  width="90" height="50" alt="브로드웨이 명작 '기적 만들기', 내년 8월 한국 초연…배우 오디션 개최"/></a></dd>	<dt class="tit"><a href="5205590">브로드웨이 명작 '기적 만들기', 내년 8월 한국 초연…배우 오디션 개최</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+
+<!------------ PHOTO_POS_0 ------------>
+
+
+디즈니 뮤지컬의 거장 알란 멘켄의 숨은 명작, 뮤지컬 '기적 만들기(원제: Leap of Faith)'가 마침내 한국에 상륙합니다.
+
+공연제작사 쇼노트가 내년(2027년) 8월 말 한국 초연을 앞둔 뮤지컬 ‘기적 만들기’에 참여할 주·조연 및 앙상블 배우를 오디션을 통해 선발한다고 13일 밝혔습니다.
+
+■ 스티브 마틴 주연 영화 원작…'알라딘'·'시스터 액트' 거장들의 만남
+뮤지컬 '기적 만들기'는 1992년 스티브 마틴과 데브라 윙거가 주연을 맡아 전 세계에 유쾌한 감동을 선사했던 동명의 영화를 원작으로 합니다. 전국을 돌아다니며 '기적'을 팔아온 가짜 부흥 전도사이자 천재적인 쇼맨 '조나스'가 미국 캔자스주의 한 작은 마을에 발이 묶이면서 벌어지는 소동을 그립니다. 조나스가 순수한 소년 '제이크'와 그의 어머니이자 마을의 보안관인 '말라'를 만나며 진정한 믿음과 구원의 의미를 깨닫는 과정이 따뜻하게 펼쳐집니다.
+
+이 작품은 2010년 미국 로스앤젤레스에서 초연된 이후, 2012년 브로드웨이에 성공적으로 진출하며 토니상 및 드라마 데스크 어워즈 최우수 뮤지컬상 후보에 오르는 등 탄탄한 작품성을 인정받았습니다.
+
+창작진의 면면이 화려합니다. 《알라딘》, 《미녀와 야수》 등을 작곡한 디즈니의 살아있는 전설 알란 멘켄과 《스쿨 오브 락》, 《시스터 액트》의 작사가 글렌 슬레이터가 의기투합해, 가슴을 울리는 웅장한 가스펠 음악과 역동적인 앙상블 무대를 완성해 냈습니다.
+
+■ 박소영 연출·구소영 음악감독 등 국내 최정상 창작진 총출동
+국내 내로라하는 흥행 메이커들이 참여하는 한국 초연 라인업도 기대를 모읍니다. 《디어 에반 핸슨》, 《컴 프롬 어웨이》의 박소영 연출을 필두로, 《이프덴》, 《베르테르》의 구소영 음악감독, 그리고 《멤피스》, 《킹키부츠》에서 감각적인 움직임을 선보인 이현정 안무감독이 합류해 브로드웨이의 감동을 한국 정서에 맞게 재해석할 예정입니다.
+
+이번 오디션에서는 작품의 중심을 잡을 주요 배역들을 대거 선발합니다.
+
+- 부흥회의 실세이자 조나스의 여동생 '샘 나이팅게일'
+- 합창단의 리드 싱어이자 정신적 지주인 '아이다 메이 스터데반트'
+- 조나스와 날카롭게 대립하는 신학생 '이사야'
+- 사고로 휠체어를 타게 되었지만 순수한 믿음을 가진 소년 '제이크'
+- 극의 에너지를 책임질 오넬라 및 앙상블·스윙 배우
+
+■ 오디션 지원 정보
+
+접수 마감: 2026년 7월 26일(일)까지
+
+상세 요강: 쇼노트 공식 홈페이지 확인
+
+공연 일정: 2027년 8월 말 서울 광림아트센터 BBCH홀 개막 예정
+
+웅장한 가스펠과 압도적인 에너지로 극장 전체를 부흥회 현장으로 탈바꿈시킬 뮤지컬 '기적 만들기'의 첫 여정에 동참할 배우들의 뜨거운 도전이 기대됩니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-13 14:50</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205578" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839178746a546d328fd0c_s161.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839178746a546d328fd0c.jpg'"  width="90" height="50" alt=""문명은 빵을 나누는 순간 시작됐다"…<빵 굽는 철학자> 출간"/></a></dd>	<dt class="tit"><a href="5205578">"문명은 빵을 나누는 순간 시작됐다"…<빵 굽는 철학자> 출간</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><!------------ PHOTO_POS_0 ------------>
+  '참조하는 인간'이라는 개념으로 인류 문명을 새롭게 해석했던 <호모레퍼런스>의 저자 김문식과 공저자 정창원이 신간 <빵 굽는 철학자>를 출간했습니다. 
+
+  이번 책은 인류 문명의 출발점을 '공익'과 '나눔'의 관점에서 다시 읽어내며, '퍼블릭 사피엔스(Public Sapiens)'라는 새로운 화두를 제시합니다.
+
+<b>  <빵 굽는 철학자></b>는 "문명은 풍요가 아니라 나눔에서 시작됐다"는 문제의식 아래 약 1만 년 전 튀르키예 남동부 아나톨리아 고원의 카라한 테페와 괴베클리 테페 유적에 주목합니다. 문자도, 본격적인 농경도 시작되지 않았던 시대에 사람들이 함께 거대한 구조물을 세우고 음식을 나눴던 흔적이 인류 문명의 시작이었다는 새로운 해석입니다. 특히 요르단 사막에서 발견된 약 1만4,400년 전 납작빵의 흔적을 근거로, 빵은 단순한 식량이 아니라 타인과 신뢰를 쌓고 공동체를 형성하기 위한 매개였다고 설명합니다. 저자들은 인류가 여유가 생겨 나눈 것이 아니라, 생존을 위해 먼저 나눔을 선택했기에 살아남았다고 주장하며 이러한 인간상을 '퍼블릭 사피엔스'라고 이름 붙였습니다.
+
+  책은 공익의 정신이 만 년 동안 어떻게 이어졌는지도 추적합니다. 카라한 테페에서 시작된 공동체 의식은 차탈회위크의 평등한 공동체를 거쳐 밀레토스 철학과 아테네 민주주의로 이어진 반면, 나일강 유역에서는 한 사람에게 자원 관리가 집중되면서 왕권 중심의 문명이 형성됐습니다. 민주주의와 왕권이라는 서로 다른 정치체제가 같은 뿌리에서 갈라졌다는 것이 책의 핵심 주장입니다.
+
+  또한 피라미드가 단순히 노예의 희생으로 세워졌다는 기존 통념 대신, 홍수로 일자리를 잃은 백성을 위한 대규모 공공사업의 성격도 있었다는 해석도 담겼습니다.  이처럼 책이 관통하는 '공익'은 영웅 한 사람의 숭고한 희생이 아니라 공동체를 지탱하는 제도와 문화의 산물입니다. 그렇기에 저자들은 다수의 의견이 집단이기주의로 변질되거나 소수에 대한 배제로 이어지는 순간, 우리가 믿어 의심치 않던 민주주의의 기반마저 신기루처럼 흔들릴 수 있다고 경고합니다.
+
+  책에는 저자들이 수년간 직접 답사한 카라한 테페, 괴베클리 테페, 차탈회위크, 밀레토스, 에페수스, 이집트, 아테네 등 주요 유적의 사진도 함께 수록해 인류 문명의 흐름을 생생하고도 입체적으로 풀어냈습니다. 공익 지도력은 특별한 영웅의 자질이 아니라 지금 눈앞의 사람에게 필요한 것을 보고, 가진 것을 나누는 삶을 꾸준히 실천하는 것이라는 메시지를 전하는 책입니다.
+
+[심가현 기자 gohyun@mbn.co.kr]
+</a></span> <span class="date">2026-07-13 13:44</span> 
+                                    <span class="rightar"><span class="name_b">심가현</span></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205563" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839173356a546b17128b0_s161.png?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839173356a546b17128b0.png'"  width="90" height="50" alt="황후의 귀환…뮤지컬 '엘리자벳', 뜨거운 열기 속 상견례로 6번째 시즌 시동"/></a></dd>	<dt class="tit"><a href="5205563">황후의 귀환…뮤지컬 '엘리자벳', 뜨거운 열기 속 상견례로 6번째 시즌 시동</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+
+<!------------ PHOTO_POS_0 ------------>
+
+
+대한민국 뮤지컬 역사를 새로 쓴 마스터피스, 뮤지컬 '엘리자벳'이 여섯 번째 시즌의 개막을 앞두고 전 주역들이 한자리에 모인 상견례 현장을 공개하며 화려한 여정의 시작을 알렸습니다.
+
+제작사 EMK뮤지컬컴퍼니에 따르면, 최근 진행된 상견례에는 황후 엘리자벳 역의 린아, 이지혜, 이지수를 비롯해 초월적 존재 '죽음(Der Tod)'역의 카이, 서경수, 극의 안내자 루케니 역의 박은태, 강홍석, 노윤 등 이번 시즌을 이끌어갈 초호화 주역들과 창작진이 대거 참석해 자리를 빛냈습니다.
+
+■ 신구 캐스트의 완벽한 앙상블…첫 대본 리딩부터 스파크
+이날 상견례 현장은 작품을 향한 배우들의 진지한 태도와 뜨거운 열기로 가득 찼습니다. 본격적인 연습에 앞서 창작진과 배우들은 이번 여섯 번째 시즌이 나아갈 방향과 새로운 해석을 공유하며 작품의 완성도를 높이기 위한 뜻깊은 시간을 가졌습니다.
+
+이어진 첫 대본 리딩에서 배우들은 첫 만남이라는 게 믿기지 않을 정도로 각자의 캐릭터를 섬세하게 표현하였습니다. 기존 시즌을 든든하게 지켜온 베테랑 배우들과 이번 시즌에 새롭게 합류한 뉴 캐스트들은 밝고 화기애애한 분위기 속에서도 실전 못지않은 완벽한 호흡과 안정적인 티키타카를 선보여 무대 위에서 펼쳐질 폭발적인 시너지에 대한 기대감을 고조시켰습니다.
+
+■ 엄홍현 프로듀서 "14년간 이어진 사랑, 선물 같은 작품 될 것"
+이날 엄홍현 총괄 프로듀서는 "'엘리자벳'은 2012년 초연 당시 한국 뮤지컬 시장에 센세이션을 일으킨 이후, 14년이 흐른 지금까지도 과분한 사랑을 받는 작품"이라며 "지난 시즌이 끝난 후 창작진과 수많은 논의와 고민을 거치며 정교하게 작품을 다듬어온 만큼, 관객과 참여하는 모두에게 선물 같은 무대가 되기를 바란다"고 벅찬 소회를 밝혔습니다.
+
+뮤지컬 '엘리자벳'은 오스트리아 제국의 황후 엘리자벳의 드라마틱한 삶과 그녀를 평생 유혹하는 초월적 존재 '죽음'의 관계를 아름다운 넘버로 그려낸 세계적인 수작입니다.
+
+이번 시즌에서는 인물의 굴곡진 내면을 깊이 있게 표현할 린아·이지혜·이지수(엘리자벳 역)와, 치명적이고 신비로운 매력으로 무대를 압도할 카이·서경수·고은성(죽음 역)이 관객들을 만납니다. 여기에 박은태·강홍석·노윤(루케니 역)을 비롯해 민영기, 박민성, 서지영, 주아 등 국가대표급 실력파 배우들이 가세해 극의 무게감을 더할 예정입니다.
+
+한층 더 정교해진 무대 연출과 깊어진 해석으로 돌아올 뮤지컬 '엘리자벳'은 오는 8월 16일부터 11월 15일까지 서울 블루스퀘어 우리은행홀에서 대장정을 이어갑니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-13 13:35</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205528" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839076016a5445115ea9c_s161.png?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839076016a5445115ea9c.png'"  width="90" height="50" alt="[MBN이 본 신간] 리더를 벼랑 끝으로 미는 것은 언제나 '현금'이다…신간 '현금경영'"/></a></dd>	<dt class="tit"><a href="5205528">[MBN이 본 신간] 리더를 벼랑 끝으로 미는 것은 언제나 '현금'이다…신간 '현금경영'</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+
+<!------------ PHOTO_POS_0 ------------>
+
+
+장부상에는 분명 1억 원의 이익이 찍혀 있는데, 왜 회사의 통장은 비어갈까? 많은 경영자가 매출과 손익분기점이라는 화려한 숫자의 착시에 빠져 있을 때, 기업의 생사를 가르는 진짜 체력인 '현금'의 중요성을 일깨우는 실전 지침서가 나왔습니다.
+
+출판사 퍼블리온은 33년 동안 기업 현장을 누빈 CFO 출신의 CEO 김성호 저자의 신간 《현금경영: 33년 경영 현장의 CEO가 알려주는 현금 생존법》을 출간했다고 밝혔습니다.
+
+■ 장부의 1억은 약속, 통장의 1억은 현실이다
+저자는 책을 통해 "장부에 찍힌 이익은 의견일 뿐이고, 통장에 들어온 현금만이 사실"이라고 단언합니다. 사장이 회계를 잘 몰라도, 핵심 인재를 빼앗겨도 기업은 버틸 수 있지만, 오직 통장의 현금이 '제로(0)'가 되는 순간 기업은 예외 없이 망하기 때문입니다.
+
+특히 이 책은 최근 비즈니스 생태계에서 벌어진 굵직한 사건들을 예리하게 해부합니다. 2024년 티몬·위메프 사태부터 2025~2026년에 걸친 플랫폼 기업들의 회생과 파산, 그리고 컬리·무신사·토스 등 시장에서 직접 매출을 만들어내며 흑자 전환에 성공한 '생존자들'의 사례를 정밀하게 분석합니다.
+
+글로벌 기업들의 명암도 마주 세웠습니다. 길바닥에서 시리얼을 팔아 스스로 생명줄을 꼬아 만든 에어비앤비의 생존 방식과, 반대로 막대한 투자금 위에서 춤추다 허무하게 무너진 퀴비·패스트 등의 사례를 통해 '투자금 의존증'이 얼마나 위험한지를 적나라하게 보여줍니다.
+
+■ 책상 위 이론 아닌 14년 턴어라운드 전문가의 '야전 매뉴얼'
+책의 가장 큰 미덕은 단순히 "돈을 아껴라"라는 식의 절감 기술에 머무르지 않는다는 점입니다. 14년 넘게 위기 기업을 정상화하는 턴어라운드 최전선에 몸담았던 저자는 당장 내일 출근해서 실행할 수 있는 강력한 무기들을 건네줍니다.
+
+운전자본의 3대 축: 매출채권 회수 기간을 단축하고, 재고를 털어내며, 매입채무를 관리해 회사 안에 잠든 현금을 회전시키는 구체적인 실행 매뉴얼을 제시합니다.
+
+생존 기간 '런웨이' 계산법: 현재 보유한 현금으로 기업이 몇 달을 버틸 수 있는지 냉정하게 계산하고 직시하라고 권합니다.
+
+실전 부록 제공: 위기를 감지할 수 있는 '현금 위기의 20가지 징후 체크리스트'와 비상시 컨트롤 타워를 가동하는 '워룸(War Room) 매뉴얼'을 수록해 실용성을 극대화했습니다.
+
+■ "현금경영은 기법이 아니라 리더의 철학"
+"현금이 나의 나침반이었고, 현금이 나의 성적표였다. 평소에 현금을 챙긴 리더는 위기 앞에 선택지가 있고, 그렇지 않은 리더는 선택지가 없다. 그 차이가 회사의 운명을 가른다" (저자 김성호)
+
+추천사를 쓴 하성호 와이유파트너스 대표(홍익대 외래교수)는 "이 책은 현금이 어떻게 조직의 판단을 바꾸고 리더의 철학을 시험하는지 생생하게 보여주는 교범"이라며 일독을 권했습니다.
+
+단순한 재무 지식을 넘어, 위기 속에서 기업을 지키고 미래를 선택할 '자유'를 얻고자 하는 리더와 창업자들에게 이 책은 올바른 방향을 제시하는 친절한 나침반이 되어줄 것입니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-13 10:53</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205517" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839066766a544174ac5c0_s161.png?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839066766a544174ac5c0.png'"  width="90" height="50" alt="기습 폭염도 삼켰다…'흠뻑쇼' 싸이가 증명한 여름의 정의"/></a></dd>	<dt class="tit"><a href="5205517">기습 폭염도 삼켰다…'흠뻑쇼' 싸이가 증명한 여름의 정의</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+
+<!------------ PHOTO_POS_0 ------------>
+
+
+연일 기록적인 가마솥더위가 기승을 부리는 2026년 여름, 대중들이 폭염을 정면으로 돌파하는 자신들만의 방식을 찾았습니다. 바로 매년 대한민국을 푸른 물결로 적시는 여름의 상징, 가수 싸이(PSY)의 워터 페스티벌 '싸이흠뻑쇼 SUMMERSWAG'입니다.
+
+■ 폭염 경보 속 탈출구…거대한 '워터파크'가 된 공연장
+이번 투어는 시작과 동시에 전국적인 무더위 몰이의 중심에 섰습니다. 시원한 블루와 화이트로 드레스 코드를 맞춰 입은 수만 명의 관객들은 공연 시작 전부터 축제 분위기를 연출하며 여름을 즐길 준비를 마쳤습니다.
+
+특히 대규모 워터캐논에서 사방으로 쏟아지는 강력한 물줄기와 화려한 레이저, 불꽃놀이는 단순한 무대 연출을 넘어 도심 속 가장 완벽한 탈출구가 되어주었습니다. 숨 막히는 열기를 단숨에 날려버리는 시원한 물세례 속에서 관객들은 무더위를 잊은 채 거대한 워터 페스티벌의 주인공이 되었습니다.
+
+
+<!------------ PHOTO_POS_1 ------------>
+
+
+■ '왕과 사는 남자' 장항준·박지훈의 특급 지원사격
+무대의 열기를 더한 화제 요소도 가득했습니다. 박스오피스를 뒤흔든 영화 '왕과 사는 남자'의 장항준 감독과 배우 박지훈이 오프닝 영상에 깜짝 등장해 짜릿한 코믹 연기 대결을 선보이며 관객들을 열광시켰습니다.
+
+본 공연에서는 '나팔바지', 'That That', '강남스타일' 등 듣기만 해도 가슴이 뻥 뚫리는 메가 히트곡 퍼레이드가 이어졌습니다. 이에 관객들은 LED 너클밴드(PSYlight)를 흔들며 거대한 함성과 떼창으로 화답해, 아티스트와 관객이 하나 되는 장관을 연출했습니다.
+
+
+<!------------ PHOTO_POS_2 ------------>
+
+
+■ 성시경·화사부터 '기습 출격' (여자)아이들까지…역대급 게스트 라인업
+'흠뻑쇼'의 시그니처인 명품 게스트들의 활약은 축제의 온도를 한층 더 끌어올렸습니다.
+
+화사 & 성시경: 화사는 특유의 걸크러시 매력과 라이브 실력으로 무대를 완전히 장악했으며, 성시경은 싸이와의 감동적인 듀엣은 물론 스스로를 "흠뻑쇼의 안전장치"라 위트 있게 소개해 폭소를 유발한 뒤 감미로운 발라드로 관객들의 땀방울을 식혀주었습니다.
+
+(여자)아이들 (인천 공연): 11일 인천아시아드 주경기장 공연에는 미니 9집으로 컴백한 (여자)아이들이 깜짝 게스트로 등장해 현장을 발칵 뒤집어놓았습니다. 강렬한 '톰보이'와 '퀸카' 무대로 시원한 에너지를 발산한 이들은 신곡 '김미 댓 러브(Gimme That Love)' 무대까지 선보이며 '서머퀸'의 귀환을 알렸습니다. (여자)아이들은 컴백과 동시에 국내 벅스 실시간 1위는 물론 중국 QQ뮤직, 일본 아이튠즈 등 글로벌 차트 정상을 휩쓸며 막강한 음원 파워를 과시하고 있습니다.
+
+■ "올해 투어 기간 동안 온전히 행복할 것 같습니다 이 축제를 함께 열어주셔서 감사합니다"
+
+약 4시간 동안 이어진 폭발적인 앙코르 무대를 마친 싸이는 관객들에게 벅찬 감사를 전했습니다. 지치는 더위 속에서도 지칠 줄 모르는 에너지를 뿜어내는 싸이의 퍼포먼스는 왜 이 공연이 매년 대체 불가능한 '국민 브랜드 콘서트'인지를 다시금 증명해 보였습니다.
+
+한편 의정부를 시작으로 대구, 인천까지 뜨거운 인기를 입증하며 순항 중인 싸이는 서울대공원, 원주, 수원, 광주, 부산, 대전 등 전국 9개 도시를 돌며 올여름 최고의 피서지가 되어줄 예정입니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-13 10:38</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205509" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17839051056a543b51d4963_s161.png?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17839051056a543b51d4963.png'"  width="90" height="50" alt="냉면 집어삼킨 신곡 스포일러…존박이 가져올 '살랑이는 여름'"/></a></dd>	<dt class="tit"><a href="5205509">냉면 집어삼킨 신곡 스포일러…존박이 가져올 '살랑이는 여름'</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+
+<!------------ PHOTO_POS_0 ------------>
+
+
+평양냉면 마니아로 잘 알려진 가수 존박이 성시경의 유튜브 콘텐츠 '만날텐데'에 출연해 냉면 면치기 중 이달 중 기습 컴백한다고 깜짝 공개했습니다.
+
+■ "레트로 감성 한 스푼"…올여름 녹일 존박표 펑키 소울
+예고 없이 찾아온 컴백 소식에 음악팬들의 이목이 집중되고 있습니다. 존박이 직접 밝힌 이번 새 싱글의 키워드는 #레트로 #펑키 #노스텔지어입니다.
+
+그는 신곡을 두고 "살랑살랑하면서도 비트감이 있고, 소울풀한 매력이 가득한 여름 노래"라며 강한 자신감을 드러냈습니다. 특히 이번 곡은 단순히 가창에만 머무르지 않고 존박이 직접 작사·작곡·편곡의 전 과정을 진두지휘했습니다. 싱어송라이터로서 한층 깊어진 그의 음악적 정체성을 완벽하게 증명해낼 무대가 될 전망입니다.
+
+가요계 대선배인 성시경 역시 지원사격을 아끼지 않았습니다. 존박의 설명을 들은 성시경은 "음악 하는 사람들은 존박이 얼마나 노래를 기막히게 잘하는지 다 안다"며 든든한 극찬을 보냈습니다.
+
+■ '남남 케미' 폭발…성시경X존박, 명곡 '두 사람'으로 뭉친다
+이날 방송의 백미는 두 감성 보컬의 깜짝 듀엣 결성 모멘트였습니다. 존박이 운영 중인 유튜브 커버 콘텐츠 '기우제'에 성시경이 최초의 남성 게스트로 출격을 예고한 것입니다.
+
+"시경이 형 버전의 기우제를 지내고 싶습니다." (존박)
+"좋아, 같이 하자!" (성시경)
+
+두 사람은 성시경의 대표 발라드인 '두 사람'을 듀엣으로 재해석하기로 약속하며, 특급 컬래버레이션에 대한 기대감을 최고조로 끌어올렸습니다.
+
+지난해 말 8년 만의 단독 콘서트 '꿈처럼'을 초고속 매진시키며 명불허전의 티켓 파워를 입증했던 존박. 성시경의 채널을 핑계 삼아 기분 좋은 반란을 예고한 그가, 과연 어떤 '살랑이는 여름 감성'으로 리스너들의 귀를 사로잡을지 귀추가 주목됩니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-13 10:12</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205472" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/13/17838960926a54181c8e3c1_s161.png?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/13/17838960926a54181c8e3c1.png'"  width="90" height="50" alt=""검열 부활 안 돼"…'혐오 음원 방지법' 반대한 래퍼"/></a></dd>	<dt class="tit"><a href="5205472">"검열 부활 안 돼"…'혐오 음원 방지법' 반대한 래퍼</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><!------------ PHOTO_POS_0 ------------>
+래퍼 이센스(본명 강민호)가 정치권에서 발의된 이른바 '혐오·범죄 조장 음원 방지법'을 두고 "검열을 부활시키면 안 된다"고 주장했습니다.
+
+이센스는 최근 자신의 소셜미디어를 통해 규제 법안과 관련한 기사를 공유하며 "기준을 누가 정하고 누가 결정할 수 있느냐"며 이같이 밝혔습니다.
+
+이어 "어떤 노래가 듣기에 불편하면 그 불편한 개인이 소비를 안 하면 되는 것 아니냐"라며 "총 게임을 하면 총으로 사람을 쏘니까 총 쏘는 게임을 금지하자는 말과 같은 것 아니냐"라고 비판했습니다.
+
+<!------------ PHOTO_POS_1 ------------>
+최근 김현 더불어민주당 의원은 '음악산업진흥에 관한 법률(음악산업진흥법)'과 '정보통신망 이용촉진 및 정보보호 등에 관한 법률(정보통신망법)' 일부개정법률안을 대표발의했습니다.
+
+청소년 유해 음원의 유통을 막기 위해 음원 유통사의 자정 노력을 유도하고 심의 긴급 대응 체계를 마련하는 내용 등이 골자입니다.
+
+김 의원은 법안 발의 당시 "창작의 자유는 존중되어야 하지만, 혐오·범죄 조장 음원이 온라인상에 무방비로 유통되며 또래 공동체와 교육 현장, 나아가 사회 전체에 해악을 끼치는 상황을 방치해서는 안 된다"고 취지를 설명했습니다.
+
+[김나연 디지털뉴스 기자 kim.nayeon@mbn.co.kr]</a></span> <span class="date">2026-07-13 07:55</span> 
+                                    <span class="rightar"><span class="name_b">김나연</span></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205159" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/10/17836708146a50a81ea0a39_s161.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/10/17836708146a50a81ea0a39.jpg'"  width="90" height="50" alt="지리산의 별빛 아래서 뮤지컬 갈라를…대화엄사 '모기장영화음악회'"/></a></dd>	<dt class="tit"><a href="5205159">지리산의 별빛 아래서 뮤지컬 갈라를…대화엄사 '모기장영화음악회'</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">
+
+<!------------ PHOTO_POS_0 ------------>
+
+
+지리산의 시원한 여름밤, 별빛과 반딧불이가 어우러진 천년고찰에서 특별한 음악 축제가 펼쳐집니다.
+
+대한불교조계종 제19교구 본사 지리산 대화엄사(주지 우석스님)는 다음 달 8일 토요일 저녁 7시 40분, 화엄원 특설무대에서 '2026 제6회 지리산 대화엄사 모기장영화음악회'를 개최한다고 밝혔습니다.
+
+올해로 6회째를 맞이한 이번 음악회는 "별빛에 눕다, 바람에 스며들다"라는 슬로건 아래, 대화엄사만의 독특한 야간 문화 콘텐츠로 관객들을 찾아갑니다.
+
+■ '별빛·반딧불·바람·모기장'이 어우러진 낭만의 무대
+이번 행사는 단순한 공연 관람을 넘어 지리산의 청량한 밤기운과 고즈넉한 산사의 정취를 온몸으로 체험하는 참여형 프로그램입니다. 화엄사 홍보기획위원장 성기홍은 올해 행사의 핵심 키워드를 '별빛, 반딧불, 바람, 모기장'으로 꼽으며 "대한민국 어디에서도 쉽게 만날 수 없는 화엄사만의 상징적인 객석 문화를 선보일 것"이라고 전했습니다.
+
+
+<!------------ PHOTO_POS_1 ------------>
+
+
+객석은 이색적인 모기장 좌석(200명)을 비롯해 일반 의자석을 포함하여 총 450석 규모로 준비됩니다. 100분간 이어질 공연에서는 세대를 아우르는 명곡들이 연주됩니다. 디즈니 OST부터 영화 라이온 킹의 'Circle of Life', 포카혼타스의 '바람의 빛깔', 뮤지컬 캣츠의 'Memory', 영화 타이타닉의 'My Heart Will Go On' 등 친숙한 명곡들이 지리산의 신비로운 정취와 어우러져 깊은 감동을 선사할 예정입니다.
+
+■ 뮤지컬계 톱스타 총출동…메인 MC 이건명과 리사, 김신의 등 합류
+이번 음악회의 무대를 빛낼 라인업도 화려합니다. 지난해에 이어 '뮤지컬계의 신사'로 불리는 배우 이건명이 메인 MC로 마이크를 잡으며, 뮤지컬 무대에서 독보적인 가창력을 자랑하는 리사, 김신의, 백주연, 최지이가 출연을 확정 지었습니다. 여기에 김주연 음악감독이 가세해 완성도 높은 뮤지컬 갈라 무대를 책임집니다.
+
+■ 만 원의 행복, 구례 지역사회와 함께하는 '자비 나눔'회향
+올해 모기장영화음악회는 문화 공양과 자비 나눔을 결합한 '현장 참여형 행복나눔기금' 방식으로 운영되어 그 의미를 더합니다. 사전 예약을 통해 선정된 참가자들은 행사 당일 현장에서 1인당 1만 원의 행복나눔기금을 자율적으로 동참하고 좌석권을 교부받게 됩니다.
+
+조성된 기금은 당일 기부 회향식을 통해 구례 지역 내 가장 도움이 필요한 사회단체에 전액 전달될 예정입니다. 대화엄사 주지 우석스님은 "모기장영화음악회의 행복나눔기금은 공연 관람을 넘어 이웃과 사회에 공덕을 나누는 아름다운 실천"이라며 "참가자들의 따뜻한 정성이 구례 지역사회에 더 큰 행복으로 이어지길 바란다"고 말했습니다.
+
+■ 접수 및 유의사항 
+사전 신청: 2026년 7월 13일(월) 오후 1시부터 화엄사 홈페이지 접수
+
+참가자 발표: 2026년 7월 30일(목) 개별 통보
+
+입장 안내: 당일 원활한 입장을 위해 예약자는 오후 7시 10분까지 현장 등록을 완료해야 합니다. (이후 미등록 좌석은 현장 대기자에게 순차 배정)
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-10 17:07</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205133" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/10/272100060007_s161x90.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/10/272100060007x90.jpg'"  width="90" height="50" alt="[Tour List] 7월 여행의 두 얼굴…바다와 화산섬 사이의 풍경"/></a></dd>	<dt class="tit"><a href="5205133">[Tour List] 7월 여행의 두 얼굴…바다와 화산섬 사이의 풍경</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><div style="display:box;border-left:solid 4px rgb(228, 228, 228);padding-left: 20px; padding-right: 20px;">파도와 숲, 동굴과 돌리네…. 서로 다른 풍경이지만 7월의 여행지로 강원과 제주가 나란히 손짓하고 있다. 강원관광재단이 동해시와 정선군을 ‘2026 강원 방문의 해’ 7월 추천 여행지로 선정했다. 제주에서는 국가유산청과 제주도가 화산섬·용암동굴 등 세계유산을 배경으로 한 체험 프로그램을 7월 13일부터 운영한다.</div>
+<strong><div style="border-top: 4px solid #ed6d01;border-bottom: 1px solid #ed6d01;font-size: 18px;padding: 10px 0;margin:30px 0;">역동적인 동해와 신비로운 정선으로</div></strong><!------------ PHOTO_POS_0 ------------><span style="white-space: normal;">강원관광재단은 ‘2026 강원 방문의 해’ 7월 추천 여행지로 동해시와 정선군을 선정했다. 동해시에서는 바다와 해양레저 중심의 여름 여행을 경험할 수 있다. 과거 석회석 채광장에서 복합관광지로 탈바꿈한 ‘무릉별유천지’는 에메랄드빛 호수와 이국적인 풍경으로 인기를 끌고 있다. 1.4km 길이의 백사장을 갖춘 망상해수욕장을 비롯해 무릉계곡, 추암 촛대바위, 묵호 도째비골 스카이밸리 등도 대표적인 여름 명소다.</span>
+정선군의 대표 추천 여행지는 ‘한국의 알프스’라 불리는 ‘민둥산 돌리네’다. 석회암 지형이 만든 독특한 자연경관과 돌리네 연못은 SNS 인생사진 명소로 발길이 이어지고 있으며, 7월 주말에는 민둥산역과 돌리네를 잇는 셔틀버스도 운행된다. 연중 10도 안팎을 유지하는 화암동굴, 뮤지컬 ‘아리아라리’ 공연, 콧등치기국수와 메밀전병을 맛볼 수 있는 정선 5일장도 빼놓을 수 없는 코스다.
+재단은 강원 방문의 해를 맞아 여행객을 위한 실속 있는 혜택도 마련했다. ‘혜택 받GO 강원’ 7월 이벤트에 참여해 증빙을 완료하면 숙박 시 3만 원, 소비 시 1만 원을 강원상품권으로 돌려받을 수 있다.
+<strong><div style="border-top: 4px solid #ed6d01;border-bottom: 1px solid #ed6d01;font-size: 18px;padding: 10px 0;margin:30px 0;">제주 세계문화유산 체험 예약</div></strong><!------------ PHOTO_POS_1 ------------><span style="white-space: normal">국가유산청과 제주특별자치도가 7월 13일부터 10월 1일까지 ‘2026년 세계유산 활용프로그램’을 운영한다. 이 프로그램은 방문객들이 세계유산인 ‘제주 화산섬과 용암동굴’을 배경으로 제주의 자연과 문화, 지역공동체 등을 입체적으로 경험해 볼 수 있도록 기획한 것으로 △거문오름의 숨결: 검은 숲속 하룻밤 △어승생의 숲: 새벽을 깨우는 요가 △유산마을 순례: 일몰의 만찬 △성산일출봉 고라주켜: 우리가족 성산나들이 △페리파토스 제주: 세계유산 4PICKS 등 5개 프로그램으로 구성됐다. </span>
+<span style="white-space: normal">자세한 내용은 ‘2026 세계유산축전 제주’ 공식 홈페이지에서 확인할 수 있다. 각 프로그램은 사전 예약제로 진행되며 프로그램 예매는 티켓링크를 통해 할 수 있다. 이후에는 각 프로그램이 운영되는 달의 한 달 전 15일부터 순차적으로 예약이 진행된다.</span>
+[<b>글과 사진</b> 최갑수(여행작가)]
+[본 기사는 매일경제 Citylife 제1038호(26.07.13) 기사입니다]</a></span> <span class="date">2026-07-10 16:12</span> 
+                                    <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205118" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/10/010502025506_s161x90.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/10/010502025506x90.jpg'"  width="90" height="50" alt="[Culture] AI 시대에 마주한 사진 작가들의 정물 구본창 사진 기획전 《진동하는 사물들》"/></a></dd>	<dt class="tit"><a href="5205118">[Culture] AI 시대에 마주한 사진 작가들의 정물 구본창 사진 기획전 《진동하는 사물들》</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><div style="display:box;border-left:solid 4px rgb(228, 228, 228);padding-left: 20px; padding-right: 20px;">정지된 듯 고요하지만 저마다의 내밀한 울림으로 진동하고 있는 사진들. 구본창, 박찬우, 조선희 등 한국 사진계를 이끌어온 동시대 한국 사진작가 9인의 정물 사진을 한자리에 모은 《진동하는 사물들(Objects in Oscillation)》이 오는 7월 19일까지 국제갤러리에서 열린다. 시대를 풍미했던 사진작가들은 AI시대에 어떤 마음으로 카메라를 꺼내 들었을까.</div>
+유리컵 안에 담긴 지 오래된 붉은 컬러의 액체, 자연광 아래 빛 바랜 상자들, 크게 확대해 찍은 너트 사진. 전시장에 걸린 사진들은 과도한 디지털 후보정이나 AI 기반의 이미지 생성 및 교정을 거치지 않았다. 오로지 작가 자신의 눈과 감각, 그리고 카메라의 광학적 기술이라는 오래된 아날로그 작업으로 만들어진 사진이 오히려 생경하다.
+<!------------ PHOTO_POS_0 ------------><span style="white-space: normal">《진동하는 사물들》은 전설적 사진작가이자 기획자, 그리고 교육자로서 사진이 한국 현대미술의 주요 장르로 자리매김하는 데 핵심적인 역할을 해온 구본창 작가가 동료 사진가들을 한자리에 모아 기획한 전시다. 구본창 작가 역시 자신의 정물 작업을 함께 선보인다.</span>
+<!------------ PHOTO_POS_1 ------------><span style="white-space: normal">새틴 천 안감의 빈 상자들을 모아 기존의 내용물이 빠져나간 자리를 음각으로 촬영한 K1 뒤쪽 전시장의 ‘오브제’와, 우연히 마주한 사물들을 단순한 배경과 조명 아래에서 촬영한 ‘컬렉션’ 연작은 간과되는 존재를 따라가는 구본창 작가의 시선을 느낄 수 있다. 과한 배경과 조명이 없는 상태에서 각각의 사물은 오히려 스스로 고유한 이야기를 드러낸다.</span>
+구본창 작가의 연작이 전시된 공간에 정희승 작가의 사진이 같이 놓여 있다. 그는 새로운 연작 ‘병렬투영’(2026)에서 19세기 프랑스 시인 스테판 말라르메(Stéphane Mallarmé)의 시집 『주사위 던지기』(1897)를 사진으로 재해석해낸다.
+<!------------ PHOTO_POS_2 ------------><span style="white-space: normal">재해석이라고는 하지만, ‘사진이 문학을 설명한다’거나 ‘문학이 사진을 보충한다’는 개념은 없다. 그는 원본 텍스트의 개념과 사진 이미지가 어느 한 소실점에서도 만나지 않고 평행하게 나아가는 병렬의 관계에 놓기 위해, 소실점을 발생시키지 않는 투시도법인 *‘병렬 투영(parallel projection)’의 구도를 사용했다.</span>
+<div style="margin: 30px 0;padding: 20px;background: #f3f3f3;font-size: 17px;display:block;">*병렬 투영(parallel projection): 3차원의 대상을 2차원 평면에 표현할 때, 시선(투영선)을 한 점으로 모으지 않고 평행하게 연장하여 그리는 투시 기법으로, 소실점이 존재하지 않기 때문에 사물이 멀리 있어도 작아지지 않고 동일한 크기와 비례를 유지한다.
+</div>
+콘크리트 조각, 철근, 전선, 기계 부품, 식물의 잔해 등을 재조합한 조성연 작가의 ‘사라지지 않고 무언가의 일부가 된다’는 작가가 도시의 주변부에서 채집한 재료들로 구성돼 있다. 작품들은 <span style="white-space: normal">계산된 연출의 결과라기보다 작가가 사물과 함께한 시간과 인연이 빚어낸 산물에 가깝다. 그 일시적인 균형 속에서, 사물들은 숨겨졌던 새로운 가능성과 생명력을 발현한다.</span>
+<!------------ PHOTO_POS_3 ------------><span style="white-space: normal">김수강 작가는 돌, 병, 종이가방 등 주변에 무심히 존재하는, </span>일상의 모퉁이에 놓인 사물들에 시선을 돌린다. 물건들을<span style="white-space: normal"> 명상하듯 오래 들여다보며 그 안에 깃든 아우라를 담아내는 작가는 그 물건에 </span><span style="white-space: normal">회화적인 물성을 입힌다. 그의 사진이 마치 그림처럼 보이는 이유다. </span>종이에 물감을 넣은 용액을 바르고 빛을 쬐어 물 속에서 현상하는 과정을 여러 번 반복해 색조를 구현하는 ‘검프린트(gum print)’ 기법으로 <span style="white-space: normal">사물에 질감을 부여한다.</span><span style="white-space: normal"> </span><span style="white-space: normal">K2 1층으로 이어지는 전시장에서 발견할 수 있다. </span>
+김수강이 고전적인 유제 기법으로 사진 매체의 가능성을 다룬다면, 김경태 작가는 사진을 중첩하고 합성하며 렌즈 초점의 한계를 넘어서는 이미지를 구축한다.
+<!------------ PHOTO_POS_4 ------------><span style="white-space: normal">작가는 수백 장의 사진을 촬영한 후, 각 사진에서 초점이 가장 선명하게 맞는 부분들만 합성하는 ‘포커스 스태킹(focus stacking)’ 기법을 사용한다. 이 과정을 거치면 화면의 모든 지점에 고르게 초점이 맞는 선명한 이미지가 탄생한다. </span>
+<span style="white-space: normal">이렇게 완성된 연작 ‘Brass Hex Nut’(2016)는 너트 표면의 질감을 극대화한 작품으로, 전시장에서는 세 점을 나란히 배치하여 시선과 초점이 이동하는 과정을 보여준다.</span>
+<strong><div style="border-top: 4px solid #ed6d01;border-bottom: 1px solid #ed6d01;font-size: 18px;padding: 10px 0;margin:30px 0;">사물 그 자체보다 경험의 흔적에 집중하다</div></strong><!------------ PHOTO_POS_5 ------------><span style="white-space: normal">박찬우 작가 역시 중첩의 기법을 활용하지만, 그의 목적은 경험이 축적되며 남는 ‘기억의 흔적’을 드러내기 위함에 있다. 이번 전시에서 작가는 조선시대 ‘책거리’ 형식을 차용하고 있다. 책거리가 당대의 지식과 취향, 가치관을 진열하기 위해 가장 ‘좋은’ 물건들을 그려 넣은 회화의 한 장르였다면, 박찬우는 ‘좋음’의 기준을 책 자체의 특성이 아닌 경험의 축적에 둔다. </span>
+<span style="white-space: normal">책장에 사용 흔적이 묻은 일상 용품들을 병치, 다시점(多視點) 방식으로 중첩 촬영한다. 그의 작업은 경험과 기억이 덧대어지며 의미가 생성되는 과정을 되돌아보게 한다.</span>
+<!------------ PHOTO_POS_6 ------------><span style="white-space: normal">달콤하고 반짝이지만 이내 사라질 운명을 지닌 설탕 오브제. </span><span style="white-space: normal">구성연 작가의 ‘설탕’ 연작은 설탕으로 정교하게 조각한 보물과 장식을 정물화 구도로 배치해 촬영한 작품이다. 사진은 이 모사물을 마치 실제처럼 보이게 하면서도 동시에 그 간극을 드러낸다. 작가는 실제와 가상, 영원과 순간, 이상과 허상의 경계에서 인간의 욕망을 조명한다.</span>
+노끈에 묶여 공중에 떠 있는 흑백사진 속 한 남자의 모습. K2의 2층에서는 ‘사라짐’에 대한 성찰이 담긴 작품들이 전시된다. 정정호 작가는 한국전쟁 당시 노무자였던 할아버지의 삶을 추적하고 사진으로 기록한다.
+<!------------ PHOTO_POS_7 ------------><span style="white-space: normal">작업 중 조사 과정에서 부족한 자료와 접근이 제한된 장소들에 맞닥뜨린 작가는 사라진 역사를 외부의 정보로 메우기보다 현재 자신의 시선으로 재해석한다. 탄피, 철사, 끈, 아카이브 문서, 아버지의 군대 사진 등을 재구성해 촬영함으로써 전쟁 속 잊힌 개인의 작은 역사를 복원한다. </span><span style="white-space: normal;">조사, 수집, 조합을 거치는 긴 작업 과정은 지워진 모든 존재의 증표로 남는다.</span>
+<!------------ PHOTO_POS_8 ------------><span style="white-space: normal">조선희 작가의 사진은 부재와 소멸을 탐구한다. ‘Black Imago’(2024~2025) 연작은 시들어가는 꽃의 외피에 화장의 재를 연상시키는 검은 안료를 입혀 촬영한 작업이다. 검게 뒤덮인 꽃은 생명력과 기능이 휘발된 모습으로 사진은 이 마지막 모습을 물질적 기록으로 붙든다. </span>
+<span style="white-space: normal">작가는 생의 기능을 다한 이후에도 지속되는 물질의 상태를 조명하며, 죽음을 끝이 아닌 또 다른 미학적 상태로 전이되는 순간으로 기록한다.</span>
+구본창 작가가 기획한《진동하는 사물들》은 오는 7월 19일까지 국제갤러리에서 볼 수 있다.
+[<b>글</b> 박찬은 기자 <b>사진 </b>국제갤러리]
+[본 기사는 매일경제 Citylife 제1037호(26.07.07) 기사입니다]</a></span> <span class="date">2026-07-10 15:22</span> 
+                                    <span class="rightar"><span class="name_b">박찬은 시티라이프 기자(park.chaneun@mk.co.kr)</span></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205117" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/10/050110100606_s161x90.jpeg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/10/050110100606x90.jpeg'"  width="90" height="50" alt="[Book City] 일상의 작지만 의미 있는 인연들…도서『굿바이, 재버워크』 外"/></a></dd>	<dt class="tit"><a href="5205117">[Book City] 일상의 작지만 의미 있는 인연들…도서『굿바이, 재버워크』 外</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><div style="display:box;border-left:solid 4px rgb(228, 228, 228);padding-left: 20px; padding-right: 20px;">소설은 결국 우연과 필연의 경계에 대해 이야기한다. 삶은 계획대로 흘러가지 않지만, 지나온 시간을 돌아보면 모든 만남과 선택이 하나의 이야기처럼 이어져 있다는 것. 일상의 작은 인연을 다시 바라보게 만든다.</div>
+<!------------ PHOTO_POS_0 ------------><span style="white-space: normal">낯선 사람과 우연히 마주친 짧은 순간이 인생의 방향을 바꾸는 경우가 있다. 당시에는 별 의미 없어 보였던 대화 한마디가 시간이 지나 뜻밖의 연결고리가 되고, 서로 무관해 보였던 사건들이 어느 순간 하나의 이야기로 맞물린다. 현실에서는 좀처럼 일어나기 어려운 일 같지만, 이상하게도 우리는 그런 우연을 믿고 싶어 한다.</span>
+일본 소설가 이사카 고타로는 특유의 방식으로 그 우연을 직조한다. 평범해 보이는 인물들이 등장하지만, 각자의 선택과 행동은 예상치 못한 방향으로 연결되고, 독자는 흩어져 있던 조각들이 하나의 그림을 완성해 가는 과정을 지켜보게 된다. 이야기의 긴장감은 거대한 사건보다 사람과 사람 사이의 미묘한 인연에서 만들어진다.
+이 작품의 매력은 마지막 반전을 향해 달려가는 데만 있지 않다. 인물들이 주고받는 대화와 사소한 행동, 무심코 지나칠 법한 장면들까지 모두 의미를 품고 있기 때문이다. 작가는 익숙한 일상을 무대로 삼으면서도, 그 안에 유머와 긴장, 따뜻함을 자연스럽게 녹여낸다. 그래서 독자는 한 장면을 지나칠 때마다 ‘혹시 이것도 나중에 연결되지 않을까’ 하는 기대를 품게 된다.
+<strong><div style="border-top: 4px solid #ed6d01;border-bottom: 1px solid #ed6d01;font-size: 18px;padding: 10px 0;margin:30px 0;">일상을 지배하는 크고 작은 편향<br>『AI조차 편향에서 벗어나지 못한다』</div></strong><!------------ PHOTO_POS_1 ------------><span style="white-space: normal">채용 공고를 검토하던 AI가 남성 지원자를 여성 지원자보다 더 높게 평가하거나, 얼굴 인식 기술이 특정 인종을 다른 인종보다 더 자주 오인하는 사례는 이미 여러 차례 보고됐다. AI는 감정, 선입견이 없을 것이라 기대했지만, 학습 데이터에 담긴 인간 사회의 편견을 그대로 학습하면서 오히려 그것을 증폭시키기도 한다. ‘기계는 객관적이다’라는 믿음이 흔들리기 시작한 이유다. 이 책은 이런 사례를 출발점으로 삼아 편향의 본질을 설명한다.</span>
+저자는 문제를 AI 기술 자체에서만 찾지 않는다. AI가 인간의 데이터를 학습하는 이상, 사회에 존재하는 고정관념과 편견 역시 함께 반영될 수밖에 없다고 말한다. 그래서 AI의 편향을 이해하는 일은 결국 인간의 사고방식을 들여다보는 일과 다르지 않다. 인공지능뿐만 아니라 뉴스 소비, SNS 알고리즘, 확증편향, 첫인상 효과처럼 우리가 일상에서 반복하는 판단의 오류는 분명 존재한다. 이 책이 던지는 메시지는 단순하다. ‘편향은 완전히 없앨 수 있는 대상이 아니라, 끊임없이 의심하고 점검해야 하는 대상’이라는 것. AI 시대엔 어떤 정보가 어떤 과정을 거쳐 내 앞에 도착했는지 한 번 더 질문하는 태도, 그리고 자신의 판단 역시 틀릴 수 있음을 인정하는 자세가야말로 가장 중요한 리터러시임을 일깨워준다.
+[<b>글</b> 송경은 매일경제 기자] [<b>사진</b> 각 출판사]
+[본 기사는 매일경제 Citylife 제1038호(26.07.13) 기사입니다]</a></span> <span class="date">2026-07-10 15:16</span> 
+                                    <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205104" class="img"><img src="//img.mbn.co.kr/filewww/news/other/2026/07/10/702062411011_s161x90.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/other/2026/07/10/702062411011x90.jpg'"  width="90" height="50" alt="[Gallery] 전시 ‘어메이징 타일랜드: 태국미술명품전’…태국의 역사와 예술을 만나다"/></a></dd>	<dt class="tit"><a href="5205104">[Gallery] 전시 ‘어메이징 타일랜드: 태국미술명품전’…태국의 역사와 예술을 만나다</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><div style="display:box;border-left:solid 4px rgb(228, 228, 228);padding-left: 20px; padding-right: 20px;">국립중앙박물관이 태국 문화부 예술국과 함께 마련한 이번 전시는 국내에서 처음으로 선사시대부터 현재에 이르는 태국의 역사와 미술을 종합적으로 조명하는 자리이다. 방콕국립박물관을 비롯한 태국 전역의 국립박물관 21개 기관이 참여해 조각, 회화, 공예 등 태국을 대표하는 문화유산 239점을 선보인다.</div>
+<!------------ PHOTO_POS_0 ------------><span style="white-space: normal">동남아시아 대륙 한가운데 자리한 태국은 예로부터 다양한 사람과 물자가 오가고, 여러 문화가 들어오고 만나는 길목에 위치해 있다. 이 길을 따라 태국은 낯선 문화를 밀어내기보다 기꺼이 포용하고, 기존의 전통 위에 새것을 결합하여 새로운 문화를 창조해 왔다.</span>
+‘어메이징 타일랜드: 태국미술명품전’에서는 연대기적 순서를 따라 세 부분으로 구성했다. 1부 ‘태국 이전의 태국’에서는 오늘날 태국 인구의 대다수를 차지하는 타이족 왕국이 등장하기 전, 다양한 민족과 문화가 공존했던 시기의 모습을 조명한다. 정교하게 장식한 청동기와 붉은 기하학무늬 토기에서는 선사시대 사람들의 기술과 믿음을 엿볼 수 있다. 인도에서 온 장신구, 지중해에서 온 로마식 램프 등은 당시 이 지역이 동서 교류의 중심지였음을 잘 보여준다. 무엇보다 인도에서 들어온 불교와 힌두교를 비롯해 문자와 왕권 개념은 각 지역의 문화와 결합하며 독자적으로 발전했고, 이는 지역적 특색이 반영된 다양한 미술로 꽃피었다.
+<!------------ PHOTO_POS_1 ------------><span style="white-space: normal">2부 ‘타이 왕국의 영광’에서는 13세기 이후 타이족이 세운 수코타이Sukho-thai(1238~1348), 란나Lanna(1292~1775), 아유타야Ayutthaya(1351~1767) 왕국의 문화를 종교, 무역, 왕권 등 세 가지 주제로 살펴본다. 13세기부터 성장한 타이족은 스리랑카에서 전래된 상좌부불교를 국가 통치 이념으로 받아들이고, 타이 문자를 창제했다. 수코타이 시대 태국의 가장 독창적인 예술품이자, 태국 불교미술을 대표하는 ‘걷는 부처’는 기존에 우리가 알고 있던 부처의 모습과 매우 다른 우아한 자세로 걸어가는 자세를 취하고 있다. 타이 왕국은 더욱 넓은 세계와 교류했다. 수코타이를 대표하는 상칼록 도자기는 동남아시아는 물론 동아시아로 수출되었으며, 수도 아유타야는 17세기에 국제도시로 성장했다. 종교와 무역을 바탕으로 왕실은 절대적인 권력과 부를 축적했으며, 불탑에 봉헌된 왕의 상징물과 왕관, 장신구를 착용한 불상은 왕의 권위를 잘 보여준다.</span>
+3부 ‘왕실과 불교의 나라’에서는 1782년부터 현재까지 이어지는 라따나꼬신 왕조를 왕실과 불교라는 두 축으로 조명한다. 화려한 왕실 공예품과 태국인의 삶에 자리 잡은 불교문화를 통해 오늘날 태국의 모습을 이해할 수 있다. 왕실은 성물로 꼽히는 에메랄드 불상을 왕궁 내에 모시고, 불교 경전과 승단을 정비하는 등 불교에 대한 후원을 아끼지 않았다. 이를 통해 왕실은 왕권의 정통성과 권위를 강화했으며, 동시에 문화와 예술 부흥을 이끄는 중심 역할을 담당했다. 오는 9월까지 진행되는 이번 전시에서는 태국의 전통 가면극 콘(Khon)의 가면을 비롯해 화려한 금속 공예품과 면직물 등 왕실 문화의 정수를 보여주는 작품을 소개한다. 전시는 태국의 유연함과 포용력을 주목한다. 태국에서도 한자리에서 보기 어려운 대표 작품들이 대거 출품되어, 태국의 역사와 예술이 지닌 깊이와 다양성을 한눈에 살펴볼 수 있다.
+<!------------ PHOTO_POS_2 ------------><div style="margin: 30px 0;padding: 20px;background: #f3f3f3;font-size: 17px;display:block;">Info 
+장소: 국립중앙박물관 특별전시실1
+기간: ~2026년 9월 6일 
+시간: 월, 화, 목, 금, 일요일 09:30~17:30 / 수, 토요일 09:30~21:00
+</div>
+[<b>글</b> 김은정(칼럼니스트) <b>사진 </b>국립중앙박물관]
+[본 기사는 매일경제 Citylife 제1038호(26.07.13) 기사입니다]</a></span> <span class="date">2026-07-10 14:12</span> 
+                                    <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5205061" class="img"><img src="//img.mbn.co.kr/filewww/news/2026/07/10/17836497786a5055f21efd7_s161.jpg?v=2" onerror="this.src='http://img.mbn.co.kr/filewww/news/2026/07/10/17836497786a5055f21efd7.jpg'"  width="90" height="50" alt="천경자 유영국, 도라에몽까지, 미술관이야 경매장이야…케이옥션 7월 라인업"/></a></dd>	<dt class="tit"><a href="5205061">천경자 유영국, 도라에몽까지, 미술관이야 경매장이야…케이옥션 7월 라인업</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);"><!------------ PHOTO_POS_0 ------------>
+
+한국과 일본을 대표하는 거장의 아이코닉한 연작이 올여름 미술품 경매 시장을 뜨겁게 달굴 전망입니다.
+
+미술품 경매사 케이옥션은 오는 22일 오후 4시 서울 강남구 신사동 본사에서 7월 정기 경매를 개최한다고 밝혔습니다. 이번 경매에는 총 87점의 작품이 출품되며, 전체 시작가 및 추정가 총액은 약 65억 원 규모에 달합니다.
+
+<!------------ PHOTO_POS_1 ------------>
+
+■ 거장의 황혼기가 담긴 압축된 자연, 유영국의 '산'
+이번 경매에서 컬렉터들의 눈길을 가장 사로잡는 작품은 한국 추상미술의 선구자 유영국이 1991년에 그린 '산'입니다. 이번 경매에서 제시된 작품 추정가는 3억 7,000만 원에서 8억 원입니다.
+
+평생 '산'이라는 자연의 본질을 탐구해 온 작가가 만년에 이르러 완성한 이 작품은 복잡한 형태를 과감히 생략한 것이 특징입니다. 산의 능선과 하늘을 단순한 색면과 기하학적 구조로 압축하여 자연의 내밀한 리듬을 표현했으며, 작가 후기 특유의 강렬한 색채 대비와 완숙한 화면 구성이 돋보이는 수작입니다.
+
+<!------------ PHOTO_POS_2 ------------>
+
+■ 동심과 팝아트의 만남, 무라카미 다카시의 '도라에몽'
+해외 미술 부문에서는 일본의 세계적인 현대 미술가 무라카미 다카시가 2019년에 제작한 대작, '어 블루 스카이! 라이크 위 쿠드 고 온 포에버!'(A Blue Sky! Like We Could Go On Forever!)가 출품되어 화제를 모으고 있습니다. 추정가는 7억 2,000만 원에서 11억 원으로, 이번 경매 최고가 수준입니다.
+
+이 작품은 대중문화의 아이콘인 캐릭터 ‘도라에몽’을 순수미술의 영역으로 끌어들인 무라카미의 대표적인 작업 세계를 보여줍니다. 대나무 헬리콥터를 탄 도라에몽과 친구들이 푸른 하늘을 비행하는 역동적인 모습 아래로, 작가의 시그니처인 알록달록한 '스마일 플라워'가 가득 채워져 있어 시각적 즐거움을 선사합니다.
+
+■ 앤디 워홀부터 박서보까지…거장들의 라인업과 프리뷰 전시
+이 밖에도 이번 경매에는 국내외 거장들의 밀도 높은 작품들이 대거 포진했습니다. 한국 현대미술의 주역인 김환기, 박서보, 김창열, 천경자의 작품은 물론이고 앤디 워홀, 요시토모 나라, 줄리언 오피, 우고 론디노네, 아야코 록카쿠 등 글로벌 미술 시장에서 확고한 팬덤을 가진 해외 작가들의 개성 넘치는 출품작들이 경합을 벌입니다.
+
+한편, 경매에 부치는 모든 작품은 경매 당일인 22일까지 강남구 신사동 케이옥션 전시장 현장에서 직접 만나볼 수 있습니다. 전시는 별도의 예매나 비용 없이 누구나 무료로 관람할 수 있어, 여름철 미술 애호가들에게 좋은 문화적 기회가 될 것으로 보입니다.
+
+MBN 문화부 이상주기자</a></span> <span class="date">2026-07-10 11:18</span> 
+                                    <span class="rightar"></span></dd></dl><dl class="article_list"><dd class="thumb"><a href="5204972"><img src="//img.vod.mbn.co.kr/vod2/605/2026/07/10/20260710074324_20_605_1423698_1080_7_s1.jpg" alt="[굿모닝문화] '해프닝서울' 시간의 합주 / 109 세포의 맹활약 / 차단된 시각"><span class="im_boder"></span><span class="ic_play">플레이버튼</span></a></dd>	<dt class="tit"><a href="5204972">[굿모닝문화] '해프닝서울' 시간의 합주 / 109 세포의 맹활약 / 차단된 시각</a></dt>	<dd class="desc"><span class="desctxt"><a href="javascript:void(0);">【 앵커멘트 】
+  따뜻한 색채로 자연의 생명력을 노래해 온 원로 화가와, 날카로운 조각도로 시대를 파 내려가는 현대 작가가 한 공간에서 만났습니다.
+  누적 조회수 수십억 회를 기록한 웹툰 '유미의 세포들'이 뮤지컬로 흥행기록을 이어갑니다.
+  문화소식 이상주 기자입니다.
+  
+
+【 기자 】
+  전시장 한가운데를 강렬하게 물들이는 꽃과 자연의 에너지가 관람객들의 발길을 붙잡습니다.
+
+  평생 자연의 생명력을 화폭에 담아온 류민자 화백의 대표작 '생명의 노래'는 방금 붓질을 마친 신작이 아니라 수십 년 전 어느 벽면에서 수많은 이들을 위로했던 시간의 기록입니다.
+
+  날카로운 조각도로 나무를 끝없이 파 내려가는 수행 같은 노동을 이어온 성태진 작가는 현대 사회의 부조리와 인간 소외를 예리하게 꼬집으면서도 유쾌한 위트를 잃지 않습니다.
+
+  나무가 깎여 나간 흔적들은 시간의 지층이 되어, 다른 생명을 품어주는 깊은 그늘을 만들어냅니다.
+
+▶ 인터뷰 : 성태진 / 작가
+- "흑백시리즈를 처음으로 선보입니다. 무채색의 흔적들 앞에서 무엇이 그려졌는가보다 무엇이 깎여나갔는가를 바라봐주시면 좋겠습니다."
+
+----
+
+  웹툰을 원작으로 한 창작 뮤지컬 '유미의 세포들'은 유미와 구웅의 로맨스 초반부를 바탕으로, 유미의 생일을 뜻하는 오리지널 캐릭터 '109 세포'가 진정한 메인 세포로 거듭나는 여정을 그립니다.
+
+  유미 역의 티파니 영과 김예원은 서툴고 불안해도 자신만의 페이스로 나아가는 인물을 입체적으로 표현하며 관객들에게 깊은 공감과 위로를 건넵니다.
+
+  복합적인 감정을 노래하는 사랑세포 김소향·유리아와 하이텐션의 귀여움을 무기로 장착한 최재림·정택운의 활약을 더해 극의 깊이를 더합니다.
+
+---
+
+  영화 '눈동자'는 시력 상실이라는 독특한 소재와 탄탄한 원작을 바탕으로 시각 정보가 차단된 상황에서의 서스펜스를 흥미롭게 구축했습니다.
+
+  시력을 서서히 잃어가는 주인공이 핸디캡을 안고 단서를 찾아나가면서 점차 진실에 가까워지는데 결정적인 순간에 살인마에게 쫓기고, 시각 정보가 차단되면서 긴장감이 고조됩니다.
+
+  1인 2역의 동공 움직임까지 섬세하게 표현한 신민아와 폭발적인 에너지의 김남희 등 배우들의 열연이 공포감을 더합니다.
+
+  MBN 뉴스 이상주입니다.
+</a></span> <span class="date">2026-07-10 07:00</span> 
+                                    <span class="rightar"><a href="//www.mbn.co.kr/pages/news/newsReporter.mbn?author_id=a29j8g0jwlKp7BB9%2Fm6QZw%3D%3D"><span class="name_b">이상주</span></a></span></dd></dl>                        <div class="paging_2018">
+                            <!-- 페이징 처리 -->
+                            <a class="pre_end" href="javascript:goPage('1')"></a><a class='pre' href="javascript:void(0)" ></a> <a href="javascript:goPage('1')" >1</a><a href="javascript:goPage('2')" >2</a><a href="javascript:goPage('3')" >3</a><a href="javascript:goPage('4')" >4</a><a href="javascript:goPage('5')" >5</a><a href="javascript:goPage('6')" >6</a><a href='#'  class='on'>7</a><a href="javascript:goPage('8')" >8</a><a href="javascript:goPage('9')" >9</a><a href="javascript:goPage('10')" >10</a> <a href="javascript:goPage('11')" class="next"></a><a class="next_end" href="javascript:goPage('45066')"></a>                        </div>
+
+                    </div>
+                    <div class="bk40"></div>
+                </div>
+
+                <link rel="stylesheet" type="text/css" href="//www.mbn.co.kr/2026/milano/milano_2026.css">
+<!-- aside -->
+<div class="con_right_view">
+    <!-- 2026 밀라노 올림픽 -->
+<!--    <div class="milano2026_news">-->
+<!--        <img src="https://img.mbn.co.kr/2026/milano/img_banner.jpg" width="300px">-->
+<!--        <div class="p_btn">-->
+<!--            <a class="p_btn_news" href="/olympic/milano" target='_blank'>-->
+<!--                특집페이지-->
+<!--            </a>-->
+<!--            <a class="p_btn_public" href="https://www.olympics.com/ko/milano-cortina-2026" target='_blank'>-->
+<!--                공식 사이트-->
+<!--            </a>-->
+<!--        </div>-->
+<!--    </div>-->
+    <!-- //2026 밀라노 올림픽 -->
+
+        <!-- 화제의 프로그램 -->
+    <div id="right_program_2020">
+        <!-- <div class="h3">화제의 프로그램</div> -->
+        <!--260205 ai pick 영상으로 변경 -->
+        <span class="h3">
+        <span class = "ai_pick_icon" aria-label="AI pick">
+        <img src ="https://img.mbn.co.kr/2026/ai_sum/ai_pick_icon.svg" alt="AI pick">
+        </span>
+          영상
+        </span>
+
+        <div class="todayfocus-clip"><ul class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155305">          <img alt="압도적인 존재감을 가진 사자개 남매들의 좌충우돌 일상" src="//img.vod.mbn.co.kr/vod2/992/2026/08/07/20260807021937_21_992_1155305_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155305" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>일명 사자개로 알려진 견종, 티베탄 마...      </a>      <span class="date">2026. 08. 07</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155304">          <img alt="기분 좋은 매운맛, 원기 회복에 좋은 '산낙지철판볶음'" src="//img.vod.mbn.co.kr/vod2/992/2026/08/07/20260807021630_21_992_1155304_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155304" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>큼직한 산낙지로 만든 매콤한 산낙지 철...      </a>      <span class="date">2026. 08. 07</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155303">          <img alt="깊은 내공의 밥맛, 색다르고 맛있는 한식 '버섯비빔덮밥'" src="//img.vod.mbn.co.kr/vod2/992/2026/08/07/20260807021318_21_992_1155303_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155303" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>버섯비빔덮밥을 만드는 방법을 소개한다....      </a>      <span class="date">2026. 08. 07</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155302">          <img alt="함께해서 더 우아한 에어리얼 서커스 합동 공연" src="//img.vod.mbn.co.kr/vod2/992/2026/08/07/20260807021009_21_992_1155302_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155302" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>또 다른 에어리얼리스트와 함께 동작을 ...      </a>      <span class="date">2026. 08. 07</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155301">          <img alt="날개 없이 하늘을 나는 공중 묘기, 에어리얼 서커스" src="//img.vod.mbn.co.kr/vod2/992/2026/08/07/20260807020710_21_992_1155301_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155301" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>오늘의 출연자가 에어리얼 서커스를 선보...      </a>      <span class="date">2026. 08. 07</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155285">          <img alt="막말로 상처 준 가이드, 여행비 환불 가능할까?" src="//img.vod.mbn.co.kr/vod2/1007/2026/08/06/20260806210337_21_1007_1155285_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>팩트로 지킨다 <건강 히어로></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155285" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>사연을 들은 전문가는 단기간 무리한 감...      </a>      <span class="date">2026. 08. 06</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155284">          <img alt="여성에게 더 나쁘다는 굶는 다이어트?" src="//img.vod.mbn.co.kr/vod2/1007/2026/08/06/20260806205752_21_1007_1155284_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>팩트로 지킨다 <건강 히어로></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155284" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>출연자들이 굶는 다이어트가 남성보다 여...      </a>      <span class="date">2026. 08. 06</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155283">          <img alt="해외여행 한 번에 장내 미생물이 바뀐다?" src="//img.vod.mbn.co.kr/vod2/1007/2026/08/06/20260806205232_21_1007_1155283_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>팩트로 지킨다 <건강 히어로></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155283" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>출연자들이 해외여행 한 번으로 장내 미...      </a>      <span class="date">2026. 08. 06</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155276">          <img alt="행복 가득한 세자매! 충청남도 예산군의 저출산 대책은?" src="//img.vod.mbn.co.kr/vod2/992/2026/08/06/20260806005408_21_992_1155276_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155276" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>양초 만들기 체험에서 첫째와 둘째는 각...      </a>      <span class="date">2026. 08. 06</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155275">          <img alt="돈가스의 알싸한 변신, 칠리마늘돈가스의 비법은?" src="//img.vod.mbn.co.kr/vod2/992/2026/08/06/20260806004910_21_992_1155275_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155275" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>칠리마늘돈까스는 특제 칠리소스와 고기소...      </a>      <span class="date">2026. 08. 06</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155274">          <img alt="익숙한 듯 새로운 맛, 까르보돈가스의 비법은?" src="//img.vod.mbn.co.kr/vod2/992/2026/08/06/20260806004422_21_992_1155274_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155274" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>주용태 사장은 까르보돈까스를 만드는 과...      </a>      <span class="date">2026. 08. 06</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155273">          <img alt="안전한 삶을 만드는 혁신기술, 산사태 감지 시스템" src="//img.vod.mbn.co.kr/vod2/992/2026/08/06/20260806003920_21_992_1155273_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155273" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>산사태 감지기에 대한 설명이 첨가된 이...      </a>      <span class="date">2026. 08. 06</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155272">          <img alt="일상을 지키는 힘, 배터리 화재 잡는 신기술!" src="//img.vod.mbn.co.kr/vod2/992/2026/08/06/20260806003425_21_992_1155272_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155272" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>공사 현장에서 무더위로 인한 온열 질환...      </a>      <span class="date">2026. 08. 06</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155246">          <img alt="고소한 맛과 깊은 풍미, 박영순 주부의 두부볶음" src="//img.vod.mbn.co.kr/vod2/992/2026/08/05/20260805024224_21_992_1155246_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155246" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>박영순 주부가 고소한 맛과 깊은 풍미를...      </a>      <span class="date">2026. 08. 05</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155245">          <img alt="퇴직 후 찬밥 신세, 무시당한 남편의 이혼 요구" src="//img.vod.mbn.co.kr/vod2/992/2026/08/05/20260805023910_21_992_1155245_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155245" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>은퇴 후 이어진 아내의 갖은 구박과 무...      </a>      <span class="date">2026. 08. 05</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155244">          <img alt="오랜 침묵으로 남이 된 부부, 정서적 단절이 부른 이혼" src="//img.vod.mbn.co.kr/vod2/992/2026/08/05/20260805023609_21_992_1155244_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155244" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>오랜 기간 대화 없이 정서적으로 단절된...      </a>      <span class="date">2026. 08. 05</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155243">          <img alt="보는 재미 쏠쏠한 화랑대 철도공원과 짜릿한 실내 서핑장" src="//img.vod.mbn.co.kr/vod2/992/2026/08/05/20260805023308_21_992_1155243_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155243" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>리포터가 화랑대 철도공원과 실내 서핑장...      </a>      <span class="date">2026. 08. 05</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155242">          <img alt="도심 속 겨울 왕국, 오감만족 아이스 카페" src="//img.vod.mbn.co.kr/vod2/992/2026/08/05/20260805023014_21_992_1155242_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155242" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>리포터가 더운 여름철 피서 가지 않더라...      </a>      <span class="date">2026. 08. 05</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155241">          <img alt="'103세 만학도' 어르신의 멈출 수 없는 배움♨ 무려 '이것'까지도 정복했다?" src="//img.vod.mbn.co.kr/vod2/594/2026/08/04/20260804211216_21_594_1155241_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155241" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>103세 어르신의 일과를 보며 건강 습...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155240">          <img alt="'새벽 5시'부터 시작되는 103세 어르신의 하루! 1년 365일 공원&목욕탕에 가는 사연은?" src="//img.vod.mbn.co.kr/vod2/594/2026/08/04/20260804210622_21_594_1155240_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155240" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>103세임에도 꼭두새벽부터 운동하며 건...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155239">          <img alt="남들과 다른 '소식'을 하는 92세·90세 부부! 그들이 오일장에서 산 제철 재료는?" src="//img.vod.mbn.co.kr/vod2/594/2026/08/04/20260804210129_21_594_1155239_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155239" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>최고령 인플루언서 부부가 전통시장에서 ...      </a>      <span class="date">2026. 08. 04</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155238">          <img alt="30년 동안 매일 아침 '이것'을 먹었다? 92세·90세 부부의 사연은?" src="//img.vod.mbn.co.kr/vod2/594/2026/08/04/20260804205625_21_594_1155238_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155238" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>최고령 인플루언서 부부의 아침 식사에 ...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155237">          <img alt="'92세·90세 인플루언서' 부부의 건강 비결은 '○○○○' 덕분이다?" src="//img.vod.mbn.co.kr/vod2/594/2026/08/04/20260804205104_21_594_1155237_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155237" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>최고령 인플루언서 부부가 스튜디오를 찾...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155236">          <img alt="(닥터 출동!) 무려 100점 만점에 120점☆ 97세 어르신의 신체 나이는?" src="//img.vod.mbn.co.kr/vod2/594/2026/08/04/20260804204645_21_594_1155236_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155236" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>고도일 엄지 닥터가 97세 김순실 어르...      </a>      <span class="date">2026. 08. 04</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155229">          <img alt="툭하면 체하고 차던 이유? 나이 들면 급감하는 소화 효소" src="//img.vod.mbn.co.kr/vod2/1008/2026/08/04/20260804010754_21_1008_1155229_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155229" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>소화 효소의 역할과 중요성에 대해 설명...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155228">          <img alt="뱃살과의 전쟁을 선포한 박준규의 바디인사이트 공개" src="//img.vod.mbn.co.kr/vod2/1008/2026/08/04/20260804010226_21_1008_1155228_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155228" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>박진규 씨의 건강 상태 분석을 위해 바...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155227">          <img alt="중년의 행복이 별거냐 소화 잘되면 그만이지" src="//img.vod.mbn.co.kr/vod2/1008/2026/08/04/20260804005714_21_1008_1155227_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155227" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>속초의 한 장소로 인해 매혹된 사람들이...      </a>      <span class="date">2026. 08. 04</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155226">          <img alt="줄을 당겨야 맛볼 수 있다? 갯배 타고 먹는 특별한 점심" src="//img.vod.mbn.co.kr/vod2/1008/2026/08/04/20260804005337_21_1008_1155226_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155226" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>속초에 도착한 한 남성이 오랜만에 바다...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155225">          <img alt="37년차 부부 박준규♡진송아 첫 만남은 악연(?)으로 시작됐다?" src="//img.vod.mbn.co.kr/vod2/1008/2026/08/04/20260804004725_21_1008_1155225_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155225" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>박준규와 진송아는 만남의 순간을 회상하...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155224">          <img alt="클리너의 비밀, 배수구 클리너 효과 높이는 법은?" src="//img.vod.mbn.co.kr/vod2/992/2026/08/04/20260804002346_21_992_1155224_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155224" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>식용유에 배수국 클리너를 넣은 실험에서...      </a>      <span class="date">2026. 08. 04</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155223">          <img alt="배수구 막힘의 원인은? 여름철 배수구 관리법" src="//img.vod.mbn.co.kr/vod2/992/2026/08/04/20260804001813_21_992_1155223_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155223" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>싱크대 배수구가 막혀 집안일을 하는 주...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155222">          <img alt="표고버섯과 송이버섯의 장점을 쏙쏙, 송화고버섯" src="//img.vod.mbn.co.kr/vod2/992/2026/08/04/20260804001319_21_992_1155222_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155222" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>방문자가 맛있고 영양가 있는 식재료를 ...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155221">          <img alt="2천 원 소나기 마을과 3천 원 옛날 토스트" src="//img.vod.mbn.co.kr/vod2/992/2026/08/04/20260804000810_21_992_1155221_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155221" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>소설 속 주인공이 되어 자연을 경험하며...      </a>      <span class="date">2026. 08. 04</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155220">          <img alt="모습도 특징도 다양한 로봇의 세계, 전부 무료 로봇 박물관" src="//img.vod.mbn.co.kr/vod2/992/2026/08/04/20260804000327_21_992_1155220_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155220" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>박물관에 도착한 방문객들이 인사를 건네...      </a>      <span class="date">2026. 08. 04</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155191">          <img alt="비타민 C 가득! 박호영 한의사표 브로콜리사과주스" src="//img.vod.mbn.co.kr/vod2/671/2026/08/02/20260802203216_21_671_1155191_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155191" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>박호영 한의사가 브로콜리 사과주스의 제...      </a>      <span class="date">2026. 08. 02</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155190">          <img alt="고소함의 끝판왕! 이연주 셰프의 양배추잣국수" src="//img.vod.mbn.co.kr/vod2/671/2026/08/02/20260802202923_21_671_1155190_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155190" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>이연주 셰프가 양배추 잣국수 만드는 방...      </a>      <span class="date">2026. 08. 02</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155189">          <img alt="맛의 내공이 다르다! 배우 이경진표 김치찌개 & 오이무침" src="//img.vod.mbn.co.kr/vod2/671/2026/08/02/20260802202623_21_671_1155189_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155189" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>배우 이경진이 묵은지 김치찌개와 오이무...      </a>      <span class="date">2026. 08. 02</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155188">          <img alt="배우 이경진이 직접 밝힌 이상형?!" src="//img.vod.mbn.co.kr/vod2/671/2026/08/02/20260802202338_21_671_1155188_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155188" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>데니안과 배우 이경진이 식사를 하며 여...      </a>      <span class="date">2026. 08. 02</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155187">          <img alt="맛집인 줄 알았던 배우 이경진의 단골집 정체!" src="//img.vod.mbn.co.kr/vod2/671/2026/08/02/20260802202018_21_671_1155187_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155187" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>배우 이경진이 자신이 자주 가는 단골 ...      </a>      <span class="date">2026. 08. 02</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155186">          <img alt="한국인 사망 원인 1위 암! [이것] 이 부족하면 위험하다고?" src="//img.vod.mbn.co.kr/vod2/1024/2026/08/02/20260802095803_21_1024_1155186_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>극복스토리<당신이 아픈 사이></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155186" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>암은 면역력 저하, 잘못된 식습관, 유...      </a>      <span class="date">2026. 08. 02</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155185">          <img alt="건강 전도사가 된 개그우먼 배연정 부부의 일상 대공개!" src="//img.vod.mbn.co.kr/vod2/1024/2026/08/02/20260802095303_21_1024_1155185_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>극복스토리<당신이 아픈 사이></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155185" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>개그우먼 배연정은 남편과 함께 면역력 ...      </a>      <span class="date">2026. 08. 02</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155184">          <img alt="당아사 최초 공개! 故 배삼룡 선생님께 대형사고(?)를 친 배연정?" src="//img.vod.mbn.co.kr/vod2/1024/2026/08/02/20260802094802_21_1024_1155184_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>극복스토리<당신이 아픈 사이></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155184" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>방송인 배연정은 방청객으로 참석했다가 ...      </a>      <span class="date">2026. 08. 02</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155136">          <img alt="<뜨고잇슈> 반려견 맞춤 서비스의 진화?! 최근 뜨는 반려동물 트렌드" src="//img.vod.mbn.co.kr/vod2/992/2026/07/31/20260731005741_21_992_1155136_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155136" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>반려동물을 위한 센터에서 센트워크 훈련...      </a>      <span class="date">2026. 07. 31</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155135">          <img alt="반려견 힐링 스파 체험과 새로운 추모 문화 이동식 장례 서비스" src="//img.vod.mbn.co.kr/vod2/992/2026/07/31/20260731005249_21_992_1155135_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155135" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>반려견을 위한 마사지 단계에서는 허브볼...      </a>      <span class="date">2026. 07. 31</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155134">          <img alt="멍탐정 등장! 후각 놀이를 이용한 센트워크 훈련" src="//img.vod.mbn.co.kr/vod2/992/2026/07/31/20260731004720_21_992_1155134_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155134" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>반려인과 반려견이 모인 행사에서 강아지...      </a>      <span class="date">2026. 07. 31</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155133">          <img alt="강력 추천받아 도착한 계곡 민박 맛집, 숙성삼겸삽&오리불고기" src="//img.vod.mbn.co.kr/vod2/992/2026/07/31/20260731004214_21_992_1155133_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155133" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>민박집 식당에서 숙성삼겹살과 오리불고기...      </a>      <span class="date">2026. 07. 31</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155132">          <img alt="보령 바다를 한 상에 담았다?! 바다 민박 맛집, 활어회 한 상" src="//img.vod.mbn.co.kr/vod2/992/2026/07/31/20260731003739_21_992_1155132_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155132" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>그날 그날 잡힌 신선한 해산물들을 사용...      </a>      <span class="date">2026. 07. 31</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155131">          <img alt="면역력 지킴이, 제철 토마토 200% 활용하는 법" src="//img.vod.mbn.co.kr/vod2/992/2026/07/31/20260731003220_21_992_1155131_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155131" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>토마토 농장에서 토마토가 잘 익은 것을...      </a>      <span class="date">2026. 07. 31</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155119">          <img alt="<건강한 참견> 민간요법 맹신하는 시어머니의 엽기 행각" src="//img.vod.mbn.co.kr/vod2/1007/2026/07/30/20260730210007_21_1007_1155119_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>팩트로 지킨다 <건강 히어로></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155119" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>60대 중반 주부가 시어머니의 민간요법...      </a>      <span class="date">2026. 07. 30</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155118">          <img alt="식후 바로 드러눕는 사람 주목" src="//img.vod.mbn.co.kr/vod2/1007/2026/07/30/20260730205529_21_1007_1155118_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>팩트로 지킨다 <건강 히어로></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155118" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>여행 중 많이 먹은 후 소파나 침대에 ...      </a>      <span class="date">2026. 07. 30</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155117">          <img alt="대장암 환자가 커피를 마시면 생기는 일" src="//img.vod.mbn.co.kr/vod2/1007/2026/07/30/20260730205010_21_1007_1155117_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>팩트로 지킨다 <건강 히어로></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1007/6472/1155117" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>대장암 환자에게 흔히 금기시되던 커피에...      </a>      <span class="date">2026. 07. 30</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155110">          <img alt="웃음 가득한 겹쌍둥이 형제! 경기도 가평군의 저출산 대책은?" src="//img.vod.mbn.co.kr/vod2/992/2026/07/30/20260730022511_21_992_1155110_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155110" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>겹쌍둥이 형제를 육아하고 있는 부부를 ...      </a>      <span class="date">2026. 07. 30</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155109">          <img alt="쫄깃한 꼬막과 비법 양념의 만남! 전라도 집밥, 꼬막비빔밥" src="//img.vod.mbn.co.kr/vod2/992/2026/07/30/20260730022206_21_992_1155109_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155109" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>꼬막 비빔밥을 만드는 과정을 설명한다....      </a>      <span class="date">2026. 07. 30</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155108">          <img alt="바다를 통째로 담은 깊은 풍미! 경상도 집밥, 가자미 미역국" src="//img.vod.mbn.co.kr/vod2/992/2026/07/30/20260730021924_21_992_1155108_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155108" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>대박집의 가자미 미역국을 만드는 과정을...      </a>      <span class="date">2026. 07. 30</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155107">          <img alt="메기·향어의 맛있는 변신! 메기·향어 한상차림" src="//img.vod.mbn.co.kr/vod2/992/2026/07/30/20260730021533_21_992_1155107_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155107" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>메기와 향어를 이용한 한상차림을 준비하...      </a>      <span class="date">2026. 07. 30</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155106">          <img alt="민물의 숨은 강자! 메기·향어 양식장의 하루" src="//img.vod.mbn.co.kr/vod2/992/2026/07/30/20260730021220_21_992_1155106_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155106" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>민물고기 양식장을 운영하는 양영옥 사장...      </a>      <span class="date">2026. 07. 30</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155077">          <img alt="탱글한 묵과 아삭한 채소의 만남, 박복순 주부의 도토리묵 무침" src="//img.vod.mbn.co.kr/vod2/992/2026/07/29/20260729002612_21_992_1155077_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155077" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>묵은 식감에 주의하며 한 입 크기로 썰...      </a>      <span class="date">2026. 07. 29</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155076">          <img alt="시원하고 깊은 감칠맛, 박영순 주부의 도토리 묵사발" src="//img.vod.mbn.co.kr/vod2/992/2026/07/29/20260729002021_21_992_1155076_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155076" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>도토리묵을 뜨겁게 데쳐서
+새로운 것처...      </a>      <span class="date">2026. 07. 29</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155075">          <img alt="방심하면 폭삭 늙는 피부! 열 노화 습관 바로잡기" src="//img.vod.mbn.co.kr/vod2/992/2026/07/29/20260729001529_21_992_1155075_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155075" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>아침에 마스크팩을 사용하여 뜨거워진 피...      </a>      <span class="date">2026. 07. 29</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155074">          <img alt="피부를 늙게 하는 주범! 한여름의 적, 열 노화" src="//img.vod.mbn.co.kr/vod2/992/2026/07/29/20260729001121_21_992_1155074_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155074" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>더운 날씨에 피부 온도가 올라가는 것이...      </a>      <span class="date">2026. 07. 29</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155073">          <img alt="여름마다 찾아오는 코디 고민, 옷만 잘 입어도 -5kg!" src="//img.vod.mbn.co.kr/vod2/992/2026/07/29/20260729000554_21_992_1155073_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155073" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>상체가 볼륨감 있고 하체가 비교적 슬림...      </a>      <span class="date">2026. 07. 29</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155072">          <img alt="갱년기 5년 차 아내가 자꾸만 찾게 되는 영양 가득 '간식'의 정체는?" src="//img.vod.mbn.co.kr/vod2/594/2026/07/28/20260728211010_21_594_1155072_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155072" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>방송에서 한 부부가 등산 후 집에서 먹...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155071">          <img alt="갱년기 혈관 건강 지키는 '제철 건강 식탁' <참치쌈장&청국장찌개>" src="//img.vod.mbn.co.kr/vod2/594/2026/07/28/20260728210539_21_594_1155071_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155071" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>장모님은 직접 키운 야채를 가득 가져와...      </a>      <span class="date">2026. 07. 28</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155070">          <img alt="○○○ 5년 차 아내 VS '평온한' 남편, 말 못 했던 속사정은 과연?" src="//img.vod.mbn.co.kr/vod2/594/2026/07/28/20260728210006_21_594_1155070_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155070" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>집안일 분담 문제로 어머니가 가족에게 ...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155069">          <img alt="갱년기 5년 차 아내의 혈관 회춘법, 한 잔의 비밀 '○○○'?" src="//img.vod.mbn.co.kr/vod2/594/2026/07/28/20260728205717_21_594_1155069_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155069" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>어느 날, 일행은 운동을 함께 하며 힘...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155068">          <img alt="시작은 있어도 끝은 없는 ○○○? 어떻게 '나'와 공생할 것인가" src="//img.vod.mbn.co.kr/vod2/594/2026/07/28/20260728205200_21_594_1155068_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>엄지의 제왕</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/594/3193/1155068" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>여성이 자신과 동갑인 남편이 자주 집을...      </a>      <span class="date">2026. 07. 28</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155060">          <img alt="주방 위생 사각지대, 고무장갑과 수세미 관리법" src="//img.vod.mbn.co.kr/vod2/992/2026/07/28/20260728014313_21_992_1155060_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155060" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>식중독 위험을 낮추기 위한 주방 위생 ...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155059">          <img alt="무심코 먹었다간 식중독?! 음식 안전 상식 점검" src="//img.vod.mbn.co.kr/vod2/992/2026/07/28/20260728014006_21_992_1155059_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155059" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>식중독에 걸리지 않기 위한 음식 안전 ...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155058">          <img alt="여름 보양식의 황제! 세계 5대 갯벌에서 자란 갯벌장어" src="//img.vod.mbn.co.kr/vod2/992/2026/07/28/20260728013713_21_992_1155058_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155058" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>출연자가 세계 5대 갯벌 중 하나인 강...      </a>      <span class="date">2026. 07. 28</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155057">          <img alt="도심 속 5천 원 워터파크와 여름의 맛, 천 원 옥수수" src="//img.vod.mbn.co.kr/vod2/992/2026/07/28/20260728013411_21_992_1155057_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155057" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>리포터가 도심에서 만날 수 있는 오천 ...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155056">          <img alt="한강의 상징들이 한 곳에 모인 무료 복합문화공간" src="//img.vod.mbn.co.kr/vod2/992/2026/07/28/20260728013108_21_992_1155056_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>매일아침</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/992/6378/1155056" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>리포터가 한강 변에 있는 무료 복합문화...      </a>      <span class="date">2026. 07. 28</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155049">          <img alt="암세포 막는 우리 몸의 비밀 병기는?" src="//img.vod.mbn.co.kr/vod2/1008/2026/07/27/20260727212439_21_1008_1155049_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155049" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>전문가가 면역력 저하의 위험성에 관해 ...      </a>      <span class="date">2026. 07. 27</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155048">          <img alt="내 몸을 지키는 방어막 '면역력'의 진짜 의미" src="//img.vod.mbn.co.kr/vod2/1008/2026/07/27/20260727211946_21_1008_1155048_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155048" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>전문가가 면역력에 관해 설명한다.
+면...      </a>      <span class="date">2026. 07. 27</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155047">          <img alt="행사의 여왕 김혜연 이번엔 노래 교실까지 접수" src="//img.vod.mbn.co.kr/vod2/1008/2026/07/27/20260727211351_21_1008_1155047_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155047" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>가수 김혜연이 노래 교실에 등장해 노래...      </a>      <span class="date">2026. 07. 27</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155046">          <img alt="흥도 올리고 체력도 올리는 김혜연의 아침 습관" src="//img.vod.mbn.co.kr/vod2/1008/2026/07/27/20260727210754_21_1008_1155046_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155046" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>가수 김혜연이 운동과 식단을 어떻게 하...      </a>      <span class="date">2026. 07. 27</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155045">          <img alt="자연보호 송으로 빚더미 청산? 김혜연을 살려준 효자곡은?" src="//img.vod.mbn.co.kr/vod2/1008/2026/07/27/20260727210046_21_1008_1155045_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155045" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>김혜연이 자신의 히트곡 <뱀이다>에 얽...      </a>      <span class="date">2026. 07. 27</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155044">          <img alt="오늘의 주인공 영원한 트로트 퀸 김혜연" src="//img.vod.mbn.co.kr/vod2/1008/2026/07/27/20260727205157_21_1008_1155044_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>바디인사이트</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1008/6479/1155044" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>가수 김혜연이 자신의 대표곡을 부르며 ...      </a>      <span class="date">2026. 07. 27</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155021">          <img alt="눈 감고도 만드는 정미경 요리 연구가의 브로콜리장아찌 & 김짜글이" src="//img.vod.mbn.co.kr/vod2/671/2026/07/26/20260726193407_21_671_1155021_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155021" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>브로콜리 장아찌 만드는 방법을 설명한다...      </a>      <span class="date">2026. 07. 26</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155020">          <img alt="한 그릇에 입맛 회복! 안성훈의 멸치비빔국수" src="//img.vod.mbn.co.kr/vod2/671/2026/07/26/20260726192920_21_671_1155020_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155020" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>멸치볶음을 활용하여 멸치 비빔국수를 만...      </a>      <span class="date">2026. 07. 26</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155019">          <img alt="이 가격에 25첩?! 대횡간도 역대급 밥상" src="//img.vod.mbn.co.kr/vod2/671/2026/07/26/20260726192406_21_671_1155019_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155019" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>방문객들이 어느 집을 방문하여 텃밭에서...      </a>      <span class="date">2026. 07. 26</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155018">          <img alt="안성훈도 놀란 대횡간도 '이것'의 정체는?!" src="//img.vod.mbn.co.kr/vod2/671/2026/07/26/20260726191913_21_671_1155018_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155018" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>섬의 유일한 카페에서 정우 씨와 안성훈...      </a>      <span class="date">2026. 07. 26</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155017">          <img alt="안성훈·영기, 대횡간도에서 만난 해산물 힐링 밥상" src="//img.vod.mbn.co.kr/vod2/671/2026/07/26/20260726191501_21_671_1155017_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>알토란</strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/671/4217/1155017" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>성훈과 친구는 함께 여수를 방문하여 횡...      </a>      <span class="date">2026. 07. 26</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155016">          <img alt="배우 이창훈 보안관이 되다?! 일상 대 공 개!" src="//img.vod.mbn.co.kr/vod2/1024/2026/07/26/20260726095728_21_1024_1155016_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>극복스토리<당신이 아픈 사이></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155016" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>배우 이창훈은 딸이 초등학생 시절 아파...      </a>      <span class="date">2026. 07. 26</span>  </span></li><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155015">          <img alt="1억 5천만 원을 지갑에 가지고 다니던 배우 이창훈?" src="//img.vod.mbn.co.kr/vod2/1024/2026/07/26/20260726095222_21_1024_1155015_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>극복스토리<당신이 아픈 사이></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155015" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>배우 이창훈은 과거 K 본부와 11년간...      </a>      <span class="date">2026. 07. 26</span>  </span></li></ul><ul style="display:none;" class='sec02'><li>  <span class="thumb_h">      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155014">          <img alt="방송 최초 공개! 이창훈 유명 여배우와 갈등이 생긴 사연은?" src="//img.vod.mbn.co.kr/vod2/1024/2026/07/26/20260726094800_21_1024_1155014_1080_7_s1.jpg">            <span style="display: block; width: 38px; height: 38px; position: absolute; top: 16px; left: 60px; margin-left: -16px; background: url(//img.mbn.co.kr/etc/images/onair/ic_play.png);"></span>      </a>  </span>  <span class="tit">      <strong>극복스토리<당신이 아픈 사이></strong>      <a href="//www.mbn.co.kr/vod/programContents/previewlist/1024/6604/1155014" target="_self">          <span class="ai_icon" aria-label="AI 요약">              <img src="https://img.mbn.co.kr/2026/ai_sum/ai_icon.svg" alt="AI 요약">          </span>배우 이창훈은 과거 K 본부의 인기 드...      </a>      <span class="date">2026. 07. 26</span>  </span></li></ul></div>
+        <a title="이전 배너" class="btn_prev todayfocus-prev" href="#n" alt="이전 배너">
+            <img alt="이전" style="cursor:pointer" src="//img.mbn.co.kr/newmbn/news_2016/2018/bn_prev.gif"/>
+        </a>
+        <a title="다음 배너" class="btn_next todayfocus-next" href="#n" alt="다음 배너">
+            <img alt="다음" style="cursor:pointer" src="//img.mbn.co.kr/newmbn/news_2016/2018/bn_next.gif"/>
+        </a>
+    </div>
+
+    <!-- 구글 광고 300*250 STR -->
+    <div id="google_dfp_MR_300x250,300x450,300x600" style="width: 300px; float: left; margin-top: 15%;">
+        <script type='text/javascript'>googletag.display('google_dfp_MR_300x250,300x450,300x600');</script>
+    </div>
+    <!--구글 광고 300*250 ETX -->
+
+    <!-- 화제 영상 -->
+    <div id="right_hot_movie2020">
+        <div class="h3">화제영상</div>
+
+        <script type="text/javascript">
+            if (typeof(aside_newsview_hotvod) != "undefined") {
+
+                html = "<div id=\"content_hot_movie\"><ul class='sec01'>";
+                for (var i = 0; i < aside_newsview_hotvod.data.length-2; i++) {
+                    html += "<li class='txt'>";
+                    //html += "	<img alt=\"\" src=\"http://img.mbn.co.kr/newmbn/news/main/arrow_1.png\" />";
+                    html += "	<a target=\"" + aside_newsview_hotvod.data[i].target + "\" href=\"" + aside_newsview_hotvod.data[i].url + "\">";
+                    html += (i == 0) ? "<strong>" : "";
+                    html += aside_newsview_hotvod.data[i].title.replace(/(<([^>]+)>)/ig,"");
+                    html += (i == 0) ? "</strong>" : "";
+                    html += "	</a>";
+                    html += "</li>\n";
+                }
+                html += "</ul></div>";
+
+                html += "<div id=\"right_movie_list\"><ul class='sec02'>";
+                for (var i = aside_newsview_hotvod.data.length-2; i < aside_newsview_hotvod.data.length; i++) {
+
+                    html += "<li>";
+                    html += "	<a target=\"" + aside_newsview_hotvod.data[i].target + "\" href=\"" + aside_newsview_hotvod.data[i].url + "\">";
+                    html += "		<img alt=\"" + aside_newsview_hotvod.data[i].title.replace(/(<([^>]+)>)/ig,"") + "\" src=\"" + aside_newsview_hotvod.data[i].img + "\" />";
+                    html += "		<span class=\"ic_play\">플레이버튼</span>";
+                    html += "	</a>";
+                    /* html += "	<a target=\"" + aside_newsview_hotvod.data[i].target + "\" href=\"" + aside_newsview_hotvod.data[i].url + "\">";
+                    html += "		<span class=\"ic_play\">플레이버튼</span>";
+                    html += "	</a>"; */
+                    html += "	<span class='txt'>";
+                    html += "		<a target=\"" + aside_newsview_hotvod.data[i].target + "\" href=\"" + aside_newsview_hotvod.data[i].url + "\">";
+                    html += "			" + aside_newsview_hotvod.data[i].title;
+                    html += "		</a>";
+                    html += "	</span>";
+                    html += "</li>";
+                    html += (i == aside_newsview_hotvod.data.length-2) ? "<li class=\"listblank\"></li>" : "";
+                }
+                html += "</ul></div>";
+
+                if(aside_newsview_hotvod.data.length > 0) {
+                    document.write(html);
+                }
+                /* console.log('화제영상');
+                console.log(html); */
+            }else{
+                console.log("없음");
+            }
+        </script>
+
+        <span class="more">
+			<a href="//www.mbn.co.kr/vod" target="_blank">더보기</a>
+			<span class="ic"></span>
+		</span>
+    </div>
+    <!--// 화제 영상 -->
+
+    <!-- 이시각 베스트 -->
+    <div id="todaybest_2020">
+        <div class="h3">이시각 BEST</div>
+
+        <div class="tab" style="cursor: pointer;">
+            <div class="tabon" id="tabNews">뉴스</div>
+            <div class="taboff" id="tabVod">동영상</div>
+        </div>
+        <ul id="ulNews" style="display: block;">
+            <script type="text/javascript">
+                //이시각 베스트 뉴스
+                if (typeof(newsmain_bestNews ) != 'undefined') {
+                    var bestNewsList ="";
+                    for(var i=0; i<(newsmain_bestNews.data.length -5); i++) {
+                        var cnt = i+1;
+                        if(i == 0) {
+                            bestNewsList += "<li><span class='num"+cnt+"'>"+cnt+"</span>";
+                            //bestNewsList += "<img src='http://img.mbn.co.kr/newmbn/news/main/best01.gif'>";
+                            bestNewsList += "<a href='"+ newsmain_bestNews.data[i].url + "'><strong>"+ newsmain_bestNews.data[i].title + "</strong>";
+                            bestNewsList += "</a>";
+                            bestNewsList += "</li>";
+                        } else {
+                            bestNewsList += "<li><span class='num"+cnt+"'>"+cnt+"</span>";
+                            //bestNewsList += "<img src='http://img.mbn.co.kr/newmbn/news/main/best0"+ cnt +".gif'>";
+                            bestNewsList += "<a href='"+ newsmain_bestNews.data[i].url + "'>"+ newsmain_bestNews.data[i].title + "";
+                            bestNewsList += "</a>";
+                            bestNewsList += "</li>";
+                        }
+                    }
+                    document.write(bestNewsList);
+                }
+            </script>
+        </ul>
+        <ul id="ulbVod" style="display: none;">
+            <script type="text/javascript">
+                //이시각 베스트 VOD
+                if (typeof(newsmain_bestVod ) != 'undefined') {
+                    var bestVodList ="";
+                    for(var i=0; i<(newsmain_bestVod.data.length -5); i++) {
+                        var cnt = i+1;
+                        if(i == 0) {
+                            bestVodList += "<li><span class='num"+cnt+"'>"+cnt+"</span>";
+                            //bestVodList += "<img src='http://img.mbn.co.kr/newmbn/news/main/best01.gif'>";
+                            bestVodList += "<a href='"+ newsmain_bestVod.data[i].url + "'><strong>"+ newsmain_bestVod.data[i].title + "</strong>";
+                            bestVodList += "</a>";
+                            bestVodList += "</li>";
+                        } else {
+                            bestVodList += "<li><span class='num"+cnt+"'>"+cnt+"</span>";
+                            //bestVodList += "<img src='http://img.mbn.co.kr/newmbn/news/main/best0"+ cnt +".gif'>";
+                            bestVodList += "<a href='"+ newsmain_bestVod.data[i].url + "'>"+ newsmain_bestVod.data[i].title + "";
+                            bestVodList += "</a>";
+                            bestVodList += "</li>";
+                        }
+                    }
+                    document.write(bestVodList);
+                }
+            </script>
+        </ul>
+    </div>
+    <!--// 이시각 베스트 -->
+
+    <!-- 구글 광고 300*250 STR -->
+    <div id="right_info_2020">
+        <div class="ad1">
+            <div id='google_dfp_BR_300x250,300x265' style='float:left'>
+                <script type='text/javascript'>googletag.display('google_dfp_BR_300x250,300x265');</script>
+            </div>
+        </div>
+    </div>
+    <!-- 구글 광고 300*250 ETX -->
+
+    <!-- 주요뉴스 -->
+    <div id="right_news_2020">
+    <div class="h3">최신뉴스</div>
+    <ul class="sec01">
+        <li class="txt"><a href="//www.mbn.co.kr/news/politics/5211067">"기존 사고에 매달리지 말라"…이 대통령,...</a></li><li class="txt"><a href="//www.mbn.co.kr/news/society/5211071">폭염 속 전국 아파트 곳곳 정전 잇따라…주...</a></li><li class="txt"><a href="//www.mbn.co.kr/news/economy/5211060">'운명의 4주' 영업 중단 25일 만에 다...</a></li><li class="txt"><a href="//www.mbn.co.kr/news/world/5211069">7월 미국 일자리 예상 밖 감소…실업률은 ...</a></li><li class="txt"><a href="//www.mbn.co.kr/news/culture/5211001">경험형 ‘타슈켄트’·가성비 ‘대련’·멘탈 ...</a></li>    </ul>
+    <span class="more"><a href="//www.mbn.co.kr/news/" target="_blank">더보기</a><span class="ic"></span></span>
+</div>    <!-- //주요뉴스 -->
+
+    <!-- 인기포토 240321=> 삭제 처리 -->
+    <!--<div id="s_photo_2020">
+        <div class="h3">MBN 인기포토</div>
+        <iframe name="photo_iframe" width="290" height="225" title="포토 뉴스"
+                src="//photo.mbn.co.kr/inc_popPhoto.php" frameborder="0"
+                marginwidth="0" marginheight="0" scrolling="no"
+                allowtransparency="true">아이프레임 미지원 장치에서는 내용을 확인할 수 없습니다.</iframe>
+    </div>-->
+
+    <!-- //인기포토 -->
+
+    <!-- sns 라이브 톡톡 -->
+    <div id="right_sns_2020">
+<!--        <div class="h3">SNS LIVE 톡톡</div>-->
+<!--        <div class="list" id="livetok">-->
+<!--            <ul></ul>-->
+<!--        </div>-->
+        <div class="h4">SNS 관심기사</h4>
+            <ul class="sns_news" id="recommrank" style="margin-left: -10px; margin-top:5px;"></ul>
+<!--            <p class="sns_btnset">-->
+<!--                <a id="resumeArea2" href="javascript:resumeBtn2();"><img-->
+<!--                        id="snsPlayImg" alt="SNS 보기 버튼"-->
+<!--                        src="//img.mbn.co.kr/newmbn/main2014/img_snslive_btnp_ov.jpg"></a>-->
+<!--                <a id="pauseArea2" href="javascript:pauseBtn2();"><img-->
+<!--                        id="snsStopImg" alt="SNS 정지 버튼"-->
+<!--                        src="//img.mbn.co.kr/newmbn/main2014/img_snslive_btns.jpg"></a>-->
+<!--            </p>-->
+        </div>
+        <script type="text/javascript">
+            $.ajax({
+                type: "POST",
+                url: "/lib/module/getNewsSnsRank.php",
+                dataType: "json",
+                success: function (data) {
+                    if(data == null) {
+                        $('#right_sns_2020').hide();
+                    }else {
+                        for (var i = 0; i < data.length; i++) {
+                            var sns_title = data[i].title;
+                            var sns_link = data[i].link;
+
+                            $('#recommrank').append("<li><a href='//" + sns_link + "'>" + sns_title + "</a></li>");
+                        }
+                    }
+                }
+            });
+
+            // if (typeof (aside_liveTokTokList) != "undefined") {
+            //     for (var i = 0; i < aside_liveTokTokList.totalCount; i++) {
+            //         $('#livetok ul').append("<li><a class=\"img\" href=\"" + aside_liveTokTokList.data[i].member_url + "\" target=\"_blank\"><img width=\"40\" height=\"40\" src=\"" + aside_liveTokTokList.data[i].member_icon.replace('http://','//') + "\"></a><p><a href=\"" + aside_liveTokTokList.data[i].link + "\">" + aside_liveTokTokList.data[i].title + "</a>" + aside_liveTokTokList.data[i].content + "<span>date " + aside_liveTokTokList.data[i].date + " hours " + aside_liveTokTokList.data[i].hours + " sec " + aside_liveTokTokList.data[i].sec + "  </span><span class=\"" + aside_liveTokTokList.data[i].domain + "\"></span></p>");
+            //     }
+            //     $('#livetok ul').cycle({
+            //         fx: 'scrollUp',
+            //         prev: '.snsLivePrev',
+            //         next: '.snsLiveNext',
+            //         speedIn: 2000,
+            //         speedOut: 2000,
+            //         speed: 3000,
+            //         timeout: 1000
+            //     });
+            // }
+            //
+            //
+            // var sns_title;
+            // if (typeof (aside_liveTokTokRank) != "undefined") {
+            //     for (var i = 0; i < aside_liveTokTokRank.totalCount - 1; i++) {
+            //         sns_title = aside_liveTokTokRank.data[i].title;
+            //         if(sns_title.length > 21){
+            //             sns_title = sns_title.substring(0, 20) + "..";
+            //         }
+            //         $('#recommrank').append("<li><a href=http://" + aside_liveTokTokRank.data[i].link + ">" + sns_title + "</a></li>");
+            //     }
+            // }
+        </script>
+        <!-- //sns 라이브 톡톡 -->
+
+        <!-- 광고 : 인기정보[아이엠애드] STR -->
+        <div id="right_today_info2018">
+            <div class="ad1">
+                <!-------------------------------------구글 광고 300*250 STR ------------------------------------->
+                <div id='google_dfp_BR_300x250,300x266' style='float:left; margin-top: 15%;'>
+                    <script type='text/javascript'>googletag.display('google_dfp_BR_300x250,300x266');</script>
+                </div>
+                <!-------------------------------------구글 광고 300*250 ETX ------------------------------------->
+            </div>
+        </div>
+        <!-- 광고 : 인기정보[아이엠애드] ETX -->
+
+        <!-------------------------------------  MBN PLUS ------------------------------------->
+        <!--
+        <div id="right_plus">
+            <h4>
+                MBN <span class="bluetit">PLUS+</span>
+                <div class="tab" style="cursor:pointer">
+                    <div id="tabUnse" class="tabon">운세</div>
+                    <div id="tabCartoon" class="taboff">미디어</div>
+                </div>
+            </h4>
+
+            <ul id="ulUnse">
+                <div class="morebtn">
+                    <a href="http://unse.mbn.co.kr/" class="btn">전체보기</a>
+                </div>
+                <li><a href="http://unse.mbn.co.kr/unse/life/1213yearluck/main.asp"><img src="http://img.mbn.co.kr/newmbn/news/view/fortune1.jpg" alt="" />2013년 2014년<em>토정비결</em></a></li>
+                <li><a href="http://unse.mbn.co.kr/unse/life/lifeluck/main.asp"><img src="http://img.mbn.co.kr/newmbn/news/view/fortune2.jpg" alt="" />최고 역술인 풀이<em>나의 평생운세</em></a></li>
+                <li><a href="http://unse.mbn.co.kr/unse/love/wedluck/main.asp"><img src="http://img.mbn.co.kr/newmbn/news/view/fortune3.jpg" alt="" />연애? 결혼?<em>찰떡궁합풀이</em></a></li>
+            </ul>
+            <ul id="ulCartoon" style="display:none">
+                <div class="morebtn">
+                    <a href="http://mbn.co.kr/pages/newmedia/dmbTV.php?menuCode=dmb" class="btn">전체보기</a>
+                </div>
+                <li><a href="http://tvpot.daum.net/mypot/Top.do?ownerid=Ibk5fvE8Uiw0"><img src="http://img.mbn.co.kr/newmbn/news/view/daumtv.jpg" alt="" />다음TV팟 <br> 추천 동영상</a></li>
+                <li><a href="http://www.youtube.com/user/mbn"><img src="http://img.mbn.co.kr/newmbn/news/view/youtube.jpg" alt="" />유튜브 <br> 화제영상 보기</a></li>
+                <li><a href="hhttp://www.mbn.co.kr/pages/festival/main.mbn"><img src="http://img.mbn.co.kr/newmbn/news/view/mbnfestival.jpg" alt="" />축제•행사 정보를 <br> 한눈에 확인하세요</em></a></li>
+            </ul>
+        </div>
+        -->
+        <!------------------------------------- //MBN PLUS ------------------------------------->
+
+    </div>
+    <!-- //aside -->            </div>
+        </div>
+        <!-- //container -->
+
+        <!--footer -->
+        <!--footer -->
+<div id="footer">
+    <!-- //////////////// 모바일로 돌아가기 /////////////// -->
+    <div id="mbnPcVer"></div>
+    <!-- //////////////// 모바일로 돌아가기 /////////////// -->
+    <!--푸터-->
+    <div class="footerbox">
+        <!--MBN메뉴-->
+        <div class="menu">
+            <h3><img src="//img.mbn.co.kr/newmbn/main2018/logo_f.gif" alt="mbn로고"></h3>
+            <ul>
+                <li><a href="http://company.mbn.co.kr/" target="_blank">MBN 소개</a></li>
+                <li><a href="http://company.mbn.co.kr/pages/redir/online.php" target="_blank">제휴 안내</a></li>
+                <li><a href="http://mbnrep.co.kr/" target="_blank" rel="noopener noreferrer">TV 광고</a></li>
+                <li><a href="http://member.mbn.co.kr/pages/mypage/MypageUsersAgreementPolicy.php">이용약관</a></li>
+                <li><a href="http://member.mbn.co.kr/pages/mypage/MypagePersonalInfotmationPolicy.php"><span>개인정보처리방침</span></a>
+                </li>
+                <li><a href="http://member.mbn.co.kr/pages/mypage/MypageOtherPolicy.php">기타운영정책</a></li>
+                <li><a href="//mbn.mk.co.kr/pages/customer/customerMain.php">고객센터</a></li>
+                <li><a href="//mbn.mk.co.kr/pages/customer/customerReport.php">뉴스제보</a></li>
+                <li><a href="//mbn.mk.co.kr/pages/sitemap/years.php" target="_blank">사이트맵</a></li>
+            </ul>
+
+            <fieldset>
+                <legend>Family Site</legend>
+                <select title="사이트선택" class="selectbox" onchange="chageFamily(this.value)">
+                    <option selected="selected" value="">Family Site</option>
+                    <option value="http://www.mk.co.kr/">매일경제</option>
+                    <option value="http://channel.mk.co.kr/mk_intro/html/main.htm">매경에이엑스</option>
+                    <option value="http://economy.mk.co.kr/">매경이코노미</option>
+                    <option value="http://news.mk.co.kr/newsList.php?sc=60000007">시티라이프</option>
+                    <option value="http://m-print.co.kr/">M-print</option>
+                    <option value="http://mbnmoney.mbn.co.kr/">매일경제TV</option>
+                    <option value="http://mbnrep.co.kr/">MBN 미디어렙</option>
+                </select>
+            </fieldset>
+        </div>
+        <!--//MBN메뉴-->
+
+        <!--copyright-->
+        <ul class="copy">
+
+            <li>
+                <p style="margin-right: 54px">매일방송</p>
+                <span>대표이사 : 이동원</span>
+                <span>서울시 중구 퇴계로 190 (주)매일방송</span>
+                <span>사업자 등록번호 203-81-53328</span>
+                <span>통신판매업신고번호 2010-서울중구-0253</span>
+            </li>
+
+            <li>
+                <p>매경에이엑스</p>
+                <span>대표이사 : 김명수 </span>
+                <span>인터넷신문등록번호 서울 아01043</span>
+                <span><a href="http://company.mbn.co.kr/pages/company/coantactus.php"
+                         target="_blank">오시는길</a></span>
+                <span>대표전화 02-2000-3114</span>
+            </li>
+            <br>
+            <li>
+                <!-- 230915_수정 : 해당 텍스트 전체 footer 반영 부탁드립니다. -->
+                <span>MBN의 모든 기사 및 영상(콘텐츠)은 저작권법의 보호를 받으며, 무단 전재, 복사, 배포 및 AI학습 이용을 금합니다.</span>
+                <!--// 230915_수정 : 해당 텍스트 전체 footer 반영 부탁드립니다. -->
+                <span>© MBN & 매경에이엑스. All rights reserved. </span>
+
+            </li>
+			
+            <li class="etc">
+                <p style="float:right;">
+                    <a href="https://www.copyrightok.kr/ " target="blank">
+<!--                        <img title="저작권OK" alt="저작권OK" src="//img.mbn.co.kr/newmbn/main2018/img_copyright.gif">-->
+                    </a>
+                </p>
+
+                <!-- 30주년이벤트추가 -->
+<!--                <p style="float:right;">-->
+<!--                    <a href="https://www.mbn.co.kr/30thanniversary" target="blank">-->
+<!--                        <img title="30주년mbn" alt="30주년mbn" src="https://img.mbn.co.kr/2025/30th_event/30th_mbn_logo1.png">-->
+<!--                    </a>-->
+<!--                </p>-->
+                <!--// 30주년이벤트추가 -->
+                <!-- <form name="certiFormView" method="post">
+                     <input name="certiNo" type="hidden" value="2012-08-0004">
+                     <input name="checkCode" type="hidden" value="KRMEY49O7Z88EH0OHIJO">
+                     <a title="콘텐츠제공서비스 품질인증" href="javascript:certiPopup();"><img alt="콘텐츠제공서비스 품질인증"
+                                                                                   src="//img.mbn.co.kr/newmbn/main2018/img_kocca.gif"></a>
+                 </form> -->
+            </li>
+        </ul>
+        <!--copyright-->
+    </div>
+    <!--푸터-->
+
+    <script type="text/javascript">
+
+        function chageFamily(arg) {
+            if (arg) {
+                window.open(arg);
+            }
+        }
+
+        function mbnFavor() {
+            window.external.AddFavorite('http://www.mbn.co.kr/', 'MBN :: 매일방송');
+        }
+
+        function certiPopup() {
+
+            var sURL = "http://www.mbn.co.kr/pages/event/award.mbn";
+
+            var sFeatures = "width=460,height=610,status=no,menubar=no,toolbar=no";
+
+            var win = window.open("", "certiFormView", sFeatures);
+
+
+            document.certiFormView.action = sURL;
+
+            document.certiFormView.target = "certiFormView";
+
+            document.certiFormView.submit();
+
+            win.focus();
+
+        }
+
+    </script>
+
+
+    <script type="text/javascript">
+
+        function chageFamily(arg) {
+            if (arg) {
+                window.open(arg);
+            }
+        }
+
+        function mbnFavor() {
+            window.external.AddFavorite('http://www.mbn.co.kr/', 'MBN :: 매일방송');
+        }
+
+        function certiPopup() {
+
+            var sURL = "http://www.mbn.co.kr/pages/event/award.mbn";
+
+            var sFeatures = "width=460,height=610,status=no,menubar=no,toolbar=no";
+
+            var win = window.open("", "certiFormView", sFeatures);
+
+
+            document.certiFormView.action = sURL;
+
+            document.certiFormView.target = "certiFormView";
+
+            document.certiFormView.submit();
+
+            win.focus();
+
+        }
+
+    </script>
+</div>
+<!--//footer -->
+
+        <!--//footer -->
+    </div>
+
+    <!-- 댓글스크립트 -->
+    <script>
+        function getParams(uri) {
+            // 파라미터가 담길 배열
+            var param = new Array();
+            var url = decodeURIComponent(uri);
+            var params;
+            // url에서 '?' 문자 이후의 파라미터 문자열까지 자르기
+            params = url.substring(url.indexOf('?') + 1, url.length);
+            // 파라미터 구분자("&") 로 분리
+            params = params.split("&");
+
+            // params 배열을 다시 "=" 구분자로 분리하여 param 배열에 key = value 로 담는다.
+            var size = params.length;
+            var key, value;
+            for (var i = 0; i < size; i++) {
+                key = params[i].split("=")[0];
+                value = params[i].split("=")[1];
+                param[key] = value;
+            }
+            return param;
+        }
+
+                var replyNoArr = [5205755,5205742,5205650,5205649,5205646,5205614,5205590,5205578,5205563,5205528,5205517,5205509,5205472,5205159,5205133,5205118,5205117,5205104,5205061,5204972];
+        var reArrCnt = parseInt('20');
+        for (var z = 0; z < reArrCnt; z++) {
+            var referUrl = 'www.mbn.co.kr/pages/news/newsReply.php?news_seq_no=';        }
+    </script>
+    <!-- 댓글스크립트 -->
+
+    </body>
+    </html>

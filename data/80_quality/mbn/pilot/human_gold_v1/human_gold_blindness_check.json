@@ -1,0 +1,21 @@
+{
+  "verdict": "BLIND_REVIEW_PACKET_PASS",
+  "forbiddenTerms": [
+    "cultureKeyScore",
+    "confidenceBand",
+    "spanBoundaryValid",
+    "contextGatePassed",
+    "silverExpectedMention",
+    "silverExpectedType",
+    "v2_baseline_replay",
+    "v3_area_lexicon_span_boundary",
+    "v4_context_gate_score_rebalance"
+  ],
+  "contamination": {
+    "data/80_quality/mbn/pilot/human_gold_v1/human_review_packet.md": [],
+    "data/80_quality/mbn/pilot/human_gold_v1/human_gold_article_review.csv": [],
+    "data/80_quality/mbn/pilot/human_gold_v1/human_gold_mentions.csv": []
+  },
+  "detectorOutputsExposed": false,
+  "aiSilverExposed": false
+}

@@ -1,0 +1,37 @@
+﻿fixtureId,ruleVersion,inputText,expectedKeyType,expectedEntitySpan,actualCandidateSpan,actualKeyType,actualNormalizedMention,spanStart,spanEnd,boundaryValid,contextGatePassed,score,confidenceBand,passOrFail,failureReason
+F01,v2_baseline_replay,카페&베이커리페어,EVENT,카페&베이커리페어,베이커리페어,EVENT,베이커리페어,3.0,9.0,NOT_CHECKED,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F01,v3_area_lexicon_span_boundary,카페&베이커리페어,EVENT,카페&베이커리페어,베이커리페어,EVENT,베이커리페어,3.0,9.0,True,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F01,v4_context_gate_score_rebalance,카페&베이커리페어,EVENT,카페&베이커리페어,베이커리페어,EVENT,베이커리페어,3.0,9.0,True,True,0.3225,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F02,v2_baseline_replay,2026 카페&베이커리페어,EVENT,2026 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,8.0,14.0,NOT_CHECKED,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F02,v3_area_lexicon_span_boundary,2026 카페&베이커리페어,EVENT,2026 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,8.0,14.0,True,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F02,v4_context_gate_score_rebalance,2026 카페&베이커리페어,EVENT,2026 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,8.0,14.0,True,True,0.3225,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F03,v2_baseline_replay,정선 카페&베이커리페어,EVENT,정선 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,6.0,12.0,NOT_CHECKED,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F03,v3_area_lexicon_span_boundary,정선 카페&베이커리페어,EVENT,정선 카페&베이커리페어,정선,AREA,정선,0.0,2.0,True,NOT_CHECKED,0.265,LOW,FAIL,wrong key type
+F03,v3_area_lexicon_span_boundary,정선 카페&베이커리페어,EVENT,정선 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,6.0,12.0,True,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F03,v4_context_gate_score_rebalance,정선 카페&베이커리페어,EVENT,정선 카페&베이커리페어,정선,AREA,정선,0.0,2.0,True,True,0.32,LOW,FAIL,wrong key type
+F03,v4_context_gate_score_rebalance,정선 카페&베이커리페어,EVENT,정선 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,6.0,12.0,True,True,0.3225,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F04,v2_baseline_replay,대전 카페&베이커리페어,EVENT,대전 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,6.0,12.0,NOT_CHECKED,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F04,v3_area_lexicon_span_boundary,대전 카페&베이커리페어,EVENT,대전 카페&베이커리페어,대전,AREA,대전,0.0,2.0,True,NOT_CHECKED,0.265,LOW,FAIL,wrong key type
+F04,v3_area_lexicon_span_boundary,대전 카페&베이커리페어,EVENT,대전 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,6.0,12.0,True,NOT_CHECKED,0.265,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F04,v4_context_gate_score_rebalance,대전 카페&베이커리페어,EVENT,대전 카페&베이커리페어,대전,AREA,대전,0.0,2.0,True,True,0.32,LOW,FAIL,wrong key type
+F04,v4_context_gate_score_rebalance,대전 카페&베이커리페어,EVENT,대전 카페&베이커리페어,베이커리페어,EVENT,베이커리페어,6.0,12.0,True,True,0.3225,LOW,FAIL,partial entity span / prefix or delimiter clipping
+F05,v2_baseline_replay,대전빵축제,EVENT,대전빵축제,대전빵축제,EVENT,대전빵축제,0.0,5.0,NOT_CHECKED,NOT_CHECKED,0.265,LOW,PASS,exact expected event span
+F05,v3_area_lexicon_span_boundary,대전빵축제,EVENT,대전빵축제,대전,AREA,대전,0.0,2.0,False,NOT_CHECKED,0.265,LOW,FAIL,wrong key type
+F05,v3_area_lexicon_span_boundary,대전빵축제,EVENT,대전빵축제,대전빵축제,EVENT,대전빵축제,0.0,5.0,True,NOT_CHECKED,0.265,LOW,PASS,exact expected event span
+F05,v4_context_gate_score_rebalance,대전빵축제,EVENT,대전빵축제,대전,AREA,대전,0.0,2.0,False,True,0.32,LOW,FAIL,wrong key type
+F05,v4_context_gate_score_rebalance,대전빵축제,EVENT,대전빵축제,대전빵축제,EVENT,대전빵축제,0.0,5.0,True,True,0.3225,LOW,PASS,exact expected event span
+F06,v2_baseline_replay,빵트레일런,EVENT,빵트레일런,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,FAIL,no candidate emitted
+F06,v3_area_lexicon_span_boundary,빵트레일런,EVENT,빵트레일런,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,FAIL,no candidate emitted
+F06,v4_context_gate_score_rebalance,빵트레일런,EVENT,빵트레일런,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,FAIL,no candidate emitted
+F07,v2_baseline_replay,서울국제도서전,EVENT,서울국제도서전,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,FAIL,no candidate emitted
+F07,v3_area_lexicon_span_boundary,서울국제도서전,EVENT,서울국제도서전,서울,AREA,서울,0.0,2.0,False,NOT_CHECKED,0.265,LOW,FAIL,wrong key type
+F07,v4_context_gate_score_rebalance,서울국제도서전,EVENT,서울국제도서전,서울,AREA,서울,0.0,2.0,False,True,0.32,LOW,FAIL,wrong key type
+F08,v2_baseline_replay,영화 아바타: 불과 재,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F08,v3_area_lexicon_span_boundary,영화 아바타: 불과 재,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F08,v4_context_gate_score_rebalance,영화 아바타: 불과 재,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F09,v2_baseline_replay,카페에서 빵을 먹어,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F09,v3_area_lexicon_span_boundary,카페에서 빵을 먹어,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F09,v4_context_gate_score_rebalance,카페에서 빵을 먹어,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F10,v2_baseline_replay,점점 늘어나는 관객,NONE,,점점,VENUE,점점,0.0,2.0,NOT_CHECKED,NOT_CHECKED,0.275,LOW,FAIL,unexpected candidate for negative fixture
+F10,v3_area_lexicon_span_boundary,점점 늘어나는 관객,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected
+F10,v4_context_gate_score_rebalance,점점 늘어나는 관객,NONE,,,NONE,,,,NOT_CHECKED,NOT_CHECKED,,NONE,PASS,no candidate as expected

@@ -1,0 +1,156 @@
+{
+  "auditRunId": "audit_provider_promotion_20260808_01",
+  "generatedAt": "2026-08-07T17:19:40.158954+00:00",
+  "files": [
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/adjudication_routing_audit.csv",
+      "bytes": 95,
+      "sha256": "f0a518a93094aa74106f2d362a65f181bda65d81059f06f364efc0a55b8a9a98",
+      "rows": 1
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/article_entity_relation_integrity.csv",
+      "bytes": 21582,
+      "sha256": "f365ae6d01ea4db09b2a3335da26417515ecd0e6044b3550b5d6f9b0e9529739",
+      "rows": 398
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/audit_summary.md",
+      "bytes": 3122,
+      "sha256": "7a45975dd698ca492fcd6948238baa72ce3732354b068b084e91d294e443108c",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/benchmark_isolation_audit.json",
+      "bytes": 414,
+      "sha256": "8428206ee31b7771e367e22b0a477f6d3017631aac299d599e437f653bdd72b5",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/candidate_state_conservation.csv",
+      "bytes": 313,
+      "sha256": "8bb21fcedc919b3c0b2fc3bb4889850f84b1ad56a0cd3b868c38b5a7a84ea2a8",
+      "rows": 11
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/claim_verdicts.csv",
+      "bytes": 1774,
+      "sha256": "f452f926bf61c6b53ce765c269095ec4617461813c0c00633b1875293118919d",
+      "rows": 15
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/correction_literal_span_audit.csv",
+      "bytes": 23626,
+      "sha256": "20428c5d8e13f8020d30868eb5b0855104003f175a91ef34aeac8fda8d10f839",
+      "rows": 356
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/embedding_preservation_audit.json",
+      "bytes": 674,
+      "sha256": "ff84b5397e1d2f10c8191b7dabba476dcbeb38c890b53b8ffce0129cb3a29644",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/entity_grouping_integrity_audit.csv",
+      "bytes": 67962,
+      "sha256": "5501fbc36eff849576bf420a6563dfd98d21f6722b42e0295b3f839c8bf0f834",
+      "rows": 795
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/entity_membership_conservation_audit.csv",
+      "bytes": 54266,
+      "sha256": "9ffb0df0bf842deabffb513e51355ab4b6fb5db287be6318b16ba67e71b03f68",
+      "rows": 1023
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/full_corpus_cardinality_audit.csv",
+      "bytes": 270,
+      "sha256": "99186d74b90e04352e47f45942339e50370b1a752131812afec0efe37baf6364",
+      "rows": 1
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/gold_agreement_integrity_audit.csv",
+      "bytes": 11678,
+      "sha256": "3e3f65b6541a66dd986edd1ee1248c86a81ee10af216150b7334d5d8c32e0bb2",
+      "rows": 137
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/input_inventory.csv",
+      "bytes": 13785,
+      "sha256": "2a3c3cedb677de2c8e410bc10c16cea6ea4c0b096ff1d1842bfa25436bcdb0dd",
+      "rows": 27
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/manifest_integrity_audit.csv",
+      "bytes": 5111,
+      "sha256": "33c2c445e159ac6516e8b6394504ead6f91aa41cee6f3b03a0c3261b8dcb111a",
+      "rows": 47
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/mention_evidence_integrity_audit.csv",
+      "bytes": 57815,
+      "sha256": "4859087d90d56ad3a626d3b6858edf7509befb615f98a371159270b73e741d82",
+      "rows": 1023
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/metric_semantics_audit.csv",
+      "bytes": 1175,
+      "sha256": "ef1a7ac9f5c7ce3f70600dd7a9e057d2d06996a10b2da1329cfce604163fe113",
+      "rows": 11
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/pre_provider_integrity_verdict.json",
+      "bytes": 475,
+      "sha256": "1ed3b0a8e11c24a19bd3b5de7d2d27a46c40bd303569c461c97e76629c59144a",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/provider_promotion_recompute.csv",
+      "bytes": 29203,
+      "sha256": "3b8ecb109230f61384736dc1e40f5410d0f09f6075f6bd30d014151fb39a60a8",
+      "rows": 270
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/provider_query_evidence_audit.csv",
+      "bytes": 31946,
+      "sha256": "e7e1160c087b9ac4413b9c6412b3d1d018535e120f690879e36c99d6dd019195",
+      "rows": 270
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/query_priority_audit.csv",
+      "bytes": 14592,
+      "sha256": "d48083b2b032a7e40a7c67ed07109437e53969cbd0b5a8a486a03796c99c3725",
+      "rows": 270
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/repository_snapshot.json",
+      "bytes": 7714,
+      "sha256": "b9097caa43d11d4cf1866cf939983d4d34e753a27be365014e324fddc6fe0894",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/request_draft_parity_audit.csv",
+      "bytes": 137,
+      "sha256": "a7ce9bdde6e24669342476084d0186cf705bee2f969e4aee128ab7ff7543e294",
+      "rows": 1
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/run_audit.py",
+      "bytes": 28230,
+      "sha256": "6d2cc47b5a362b420e4dee9548b30fec5ff6aef62af55d51781dbda84bd75d01",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/split_integrity_audit.csv",
+      "bytes": 201,
+      "sha256": "8ff40899989764052c5019898de12e05d57977a6431000aa9ff8195db2ae20a9",
+      "rows": 3
+    },
+    {
+      "path": "data/80_quality/mbn/autopilot/audit_provider_promotion_20260808_01/verifier_coverage_audit.csv",
+      "bytes": 191,
+      "sha256": "27d3e8f97db1bff51cda6087acc27484686744aaad8c54cf083975343a200496",
+      "rows": 2
+    }
+  ]
+}

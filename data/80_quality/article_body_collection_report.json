@@ -1,6 +1,6 @@
 {
   "notebook": "03CollectArticleBodies.ipynb",
-  "executionTimestamp": "2026-08-07T11:36:23.845093+00:00",
+  "executionTimestamp": "2026-08-07T12:57:25.753777+00:00",
   "checks": {
     "cohort_size": 101,
     "row_count_article_body": 101,
@@ -38,9 +38,9 @@
     "article_body": {
       "row_count": 101,
       "parquet_path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/life/article_body.parquet",
-      "parquet_sha256": "e35dc7d954b5d28450a569e697446cbf6d555313dc6844da17a3e121e319d358",
+      "parquet_sha256": "fd0e715076dd5a87c4c343d070c4877fc808493bb369147608a89302367211f5",
       "csv_path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/life/article_body.csv",
-      "csv_sha256": "708cd57f731e52fd3f510c37a0fe11dc17d25faec586c43750cd7839563d66a8"
+      "csv_sha256": "2e3131c59851799db0ce38cf3128dc8355b7b344cf22ce146fc3a66b6cb4a505"
     },
     "article_body_block": {
       "row_count": 1619,
@@ -59,9 +59,9 @@
     "fetch_attempts": {
       "row_count": 101,
       "parquet_path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/10_interim/mbn/life/fetch_attempts.parquet",
-      "parquet_sha256": "58c202a3dd919224d8e52f0d45bf826655a08317ac96836cedd041816f39b82d",
+      "parquet_sha256": "1b55d2d2b4dbb9504a301cd9afaca8ebb252601f47b49d5333440d8f2e6b60cc",
       "csv_path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/10_interim/mbn/life/fetch_attempts.csv",
-      "csv_sha256": "01b61a14ebee5ef03ce31d1c2833514af6f40413bf2c01d6a0e41dffeddc58ab"
+      "csv_sha256": "be94ab4a22a826730a09abed276922c17361063e61c3d3ec4c7fd385089af743"
     }
   }
 }

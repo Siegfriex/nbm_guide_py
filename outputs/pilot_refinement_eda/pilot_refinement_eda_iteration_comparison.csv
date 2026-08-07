@@ -1,0 +1,4 @@
+﻿ruleVersion,candidateCount,mappableCandidatePrecision,mappableCandidateRecall,areaPrecision,venuePrecision,eventPrecision,negativeControlPassRate,falseMappableCandidateCount,highConfidenceFalsePositiveCount,evidenceCoverage,spanBoundaryFailureCount
+v2_baseline_replay,462,0.2692307692307692,0.208955223880597,0.030716723549488,0.2692307692307692,0.0,1.0,38,1,1.0,0
+v3_area_lexicon_span_boundary,266,0.28,0.208955223880597,0.7258064516129032,0.28,0.0,1.0,36,2,1.0,32
+v4_context_gate_score_rebalance,266,0.28,0.208955223880597,0.7258064516129032,0.28,0.0,1.0,36,1,1.0,32

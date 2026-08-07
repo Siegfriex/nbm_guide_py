@@ -1,0 +1,4 @@
+parentEntityCandidateId,declaredChildren,actualChildren,lostMentions,duplicatedChildMembership,brokenSplitProvenance
+entity_000014,3,3,0,0,False
+entity_000017,3,3,0,0,False
+entity_000039,3,3,0,0,False

@@ -1,0 +1,6 @@
+{
+  "runId": "run_20260808_m15_backfill_1y",
+  "stage": "PRE_LLM_COMPLETE",
+  "generatedAt": "2026-08-07T21:49:05.617742+00:00",
+  "qualityReport": "data/80_quality/mbn/m15/run_20260808_m15_backfill_1y/m15_quality_report.json"
+}

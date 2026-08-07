@@ -1,0 +1,40 @@
+{
+  "runId": "pilot_20260807T121211917544+0000",
+  "executionTimestamp": "2026-08-07T12:12:11.917544+00:00",
+  "goldReviewed": false,
+  "candidatePrecision": null,
+  "candidateRecall": null,
+  "mappableCandidatePrecision": null,
+  "mappableCandidateRecall": null,
+  "placeFalsePositiveRate": null,
+  "evaluationStatus": "PENDING_HUMAN_GOLD_REVIEW",
+  "evidenceCoverage": 1.0,
+  "negativeControlPassRate": 1.0,
+  "negativeControlViolationArticleIds": [],
+  "errorTaxonomyCodes": [
+    "E01_SAME_NAME_ENTITY",
+    "E02_AREA_PLACE_CONFUSION",
+    "E03_PRODUCT_PLACE_CONFUSION",
+    "E04_WORK_EVENT_CONFUSION",
+    "E05_BRAND_PLACE_CONFUSION",
+    "E06_QUOTED_EXTERNAL_LOCATION",
+    "E07_ADDRESS_CONTEXT_MISS",
+    "E08_STRUCTURE_PARSE_ERROR",
+    "E09_NORMALIZATION_ERROR"
+  ],
+  "errorTaxonomyDistribution": "not computed — requires reviewed Gold (see evaluationStatus)",
+  "candidateCountByKeyType": {
+    "AREA": 337,
+    "VENUE": 61,
+    "CULTURE_TOPIC": 36,
+    "PRODUCT": 14,
+    "BRAND": 7,
+    "EVENT": 6,
+    "OUTBOUND_LINK": 1
+  },
+  "candidateCountByConfidenceBand": {
+    "LOW": 367,
+    "REVIEW": 94,
+    "HIGH": 1
+  }
+}

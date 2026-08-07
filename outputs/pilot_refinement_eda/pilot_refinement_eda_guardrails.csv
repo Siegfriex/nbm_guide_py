@@ -1,0 +1,4 @@
+﻿ruleVersion,candidateCount,falseMappableCandidateCount,highConfidenceFalsePositiveCount,spanBoundaryFailureCount,negativeControlPassRate,evidenceCoverage
+v2_baseline_replay,462,38,1,0,1.0,1.0
+v3_area_lexicon_span_boundary,266,36,2,32,1.0,1.0
+v4_context_gate_score_rebalance,266,36,1,32,1.0,1.0

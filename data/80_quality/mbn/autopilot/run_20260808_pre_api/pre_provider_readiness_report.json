@@ -1,0 +1,20 @@
+{
+  "runId": "run_20260808_pre_api",
+  "verdict": "PRE_PROVIDER_READY_WITH_FINDINGS",
+  "checks": {
+    "corpusProvenanceValid": true,
+    "confirmedHallucinatedMentionZero": true,
+    "negativeControlSafetyPass": true,
+    "queryEvidenceComplete": true,
+    "queryArticleRelationExists": true,
+    "areaStandaloneMapTargetZero": true,
+    "providerExecutedZero": true,
+    "inventedCoordinatesZero": true,
+    "inventedProviderIdsZero": true,
+    "fullCorpusLlmPromotionAvailable": false
+  },
+  "finding": "Full-corpus rows are rule-v4 candidates only; no rule-only candidate is query-ready until an independent local LLM confirmation stage is executed.",
+  "providerCalls": 0,
+  "geocodingCalls": 0,
+  "latLngGenerated": 0
+}

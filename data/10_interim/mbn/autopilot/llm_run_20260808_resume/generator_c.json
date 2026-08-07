@@ -1,0 +1,144 @@
+{
+  "runId": "llm_run_20260808_resume",
+  "role": "Generator-C",
+  "modelId": "codex-generator-c",
+  "promptVersion": "generator@2",
+  "generatedAt": "2026-08-07T15:31:51Z",
+  "inputManifestSha256": "cdbe6c921a202c54eccc40500bc69433cfd17289593062d9c5efc38535513614",
+  "articles": [
+    {"articleId":"5168194","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"온6.5","normalizedMention":"온6.5","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":6,"mentionText":"낭가","normalizedMention":"낭가","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":10,"mentionText":"파스티피쵸","normalizedMention":"파스티피쵸","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"}]},
+    {"articleId":"5180085","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"명정루 선릉본점","normalizedMention":"명정루 선릉본점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":5,"mentionText":"북경반점","normalizedMention":"북경반점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":8,"mentionText":"팔향","normalizedMention":"팔향","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"}]},
+    {"articleId":"5187792","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"벨라비타 청담점","normalizedMention":"벨라비타 청담점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":6,"mentionText":"에피세리 콜라쥬","normalizedMention":"에피세리 콜라쥬","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":10,"mentionText":"닥터로빈 한남","normalizedMention":"닥터로빈 한남","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"}]},
+    {"articleId":"5194018","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"별천지","normalizedMention":"별천지","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":6,"mentionText":"먼치스치즈스테이크","normalizedMention":"먼치스치즈스테이크","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":10,"mentionText":"조양방직","normalizedMention":"조양방직","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"}]},
+    {"articleId":"5202639","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"오뎅식당 의정부 본점","normalizedMention":"오뎅식당 의정부 본점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":5,"mentionText":"목향원","normalizedMention":"목향원","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":8,"mentionText":"태양 수지동천점","normalizedMention":"태양 수지동천점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"}]},
+    {"articleId":"5209482","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"바당 블루스","normalizedMention":"바당 블루스","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":5,"mentionText":"단소 제주 애월본점","normalizedMention":"단소 제주 애월본점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"},
+      {"blockIndex":8,"mentionText":"모아시","normalizedMention":"모아시","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE_HEADING"}]},
+    {"articleId":"5207975","abstain":false,"mentions":[
+      {"blockIndex":8,"mentionText":"2026 카페&베이커리페어","normalizedMention":"2026 카페&베이커리페어","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":15,"mentionText":"대전 빵택시: 빵티칸 순례","normalizedMention":"대전 빵택시: 빵티칸 순례","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.95,"reasonCode":"SOURCE_EXPLICIT_TOUR_PRODUCT"},
+      {"blockIndex":20,"mentionText":"대전 빵빵런 2026","normalizedMention":"대전 빵빵런 2026","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":20,"mentionText":"2026 대전빵축제","normalizedMention":"2026 대전빵축제","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":23,"mentionText":"빵트레일런 2026","normalizedMention":"빵트레일런 2026","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":26,"mentionText":"코리아 커피&디저트 페스티벌","normalizedMention":"코리아 커피&디저트 페스티벌","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":37,"mentionText":"성심당 본점","normalizedMention":"성심당 본점","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_VENUE"}]},
+    {"articleId":"5200560","abstain":false,"mentions":[
+      {"blockIndex":5,"mentionText":"니하오 차이나","normalizedMention":"니하오 차이나","keyType":"PRODUCT","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_APP"},
+      {"blockIndex":3,"mentionText":"유니온페이 인터내셔날","normalizedMention":"유니온페이 인터내셔날","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_ORGANIZATION"},
+      {"blockIndex":11,"mentionText":"알리페이(Alipay)","normalizedMention":"알리페이","keyType":"PRODUCT","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_APP"},
+      {"blockIndex":11,"mentionText":"위챗페이(WeChat Pay)","normalizedMention":"위챗페이","keyType":"PRODUCT","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_APP"}]},
+    {"articleId":"5166117","abstain":false,"mentions":[
+      {"blockIndex":0,"mentionText":"흑백요리사: 요리 계급 전쟁2","normalizedMention":"흑백요리사: 요리 계급 전쟁2","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_PROGRAM"},
+      {"blockIndex":1,"mentionText":"GS25","normalizedMention":"GS25","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":2,"mentionText":"CU","normalizedMention":"CU","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":4,"mentionText":"세븐일레븐","normalizedMention":"세븐일레븐","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":4,"mentionText":"이마트24","normalizedMention":"이마트24","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":5,"mentionText":"맘스터치","normalizedMention":"맘스터치","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":5,"mentionText":"푸라닭 치킨","normalizedMention":"푸라닭 치킨","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BRAND"}]},
+    {"articleId":"5208065","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"롯데백화점 본점","normalizedMention":"롯데백화점 본점","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":4,"mentionText":"신세계백화점 본점","normalizedMention":"신세계백화점 본점","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":6,"mentionText":"더 현대","normalizedMention":"더 현대","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.86,"reasonCode":"SOURCE_EXPLICIT_POI"}]},
+    {"articleId":"5179259","abstain":true,"mentions":[]},
+    {"articleId":"5190776","abstain":true,"mentions":[]},
+    {"articleId":"5187832","abstain":false,"mentions":[
+      {"blockIndex":8,"mentionText":"더케이부산병원","normalizedMention":"더케이부산병원","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_INSTITUTION"}]},
+    {"articleId":"5187391","abstain":false,"mentions":[
+      {"blockIndex":4,"mentionText":"ICU, 희망의 기록","normalizedMention":"ICU, 희망의 기록","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BOOK"}]},
+    {"articleId":"5210752","abstain":false,"mentions":[
+      {"blockIndex":4,"mentionText":"명월관","normalizedMention":"명월관","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.94,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":4,"mentionText":"금룡","normalizedMention":"금룡","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.91,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":6,"mentionText":"더 그레이트 홍연","normalizedMention":"더 그레이트 홍연","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":8,"mentionText":"온:테이블(ON:TABLE)","normalizedMention":"온:테이블","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":10,"mentionText":"조각보 키친","normalizedMention":"조각보 키친","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":13,"mentionText":"더 라운지","normalizedMention":"더 라운지","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.90,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":15,"mentionText":"호라이즌 라운지","normalizedMention":"호라이즌 라운지","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.94,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":17,"mentionText":"더 로그","normalizedMention":"더 로그","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.91,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":21,"mentionText":"오이라세 계류 호텔 by 호시노 리조트","normalizedMention":"오이라세 계류 호텔 by 호시노 리조트","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":24,"mentionText":"회수다옥","normalizedMention":"회수다옥","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_VENUE"}]},
+    {"articleId":"5193172","abstain":false,"mentions":[
+      {"blockIndex":4,"mentionText":"JW 메리어트 동대문 스퀘어 서울","normalizedMention":"JW 메리어트 동대문 스퀘어 서울","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":4,"mentionText":"아망떼 델 망고(Amante del Mango)","normalizedMention":"아망떼 델 망고","keyType":"PRODUCT","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_PRODUCT"},
+      {"blockIndex":5,"mentionText":"TWG","normalizedMention":"TWG","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.94,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":7,"mentionText":"더 라운지","normalizedMention":"더 라운지","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.91,"reasonCode":"SOURCE_EXPLICIT_VENUE"}]},
+    {"articleId":"5184969","abstain":false,"mentions":[
+      {"blockIndex":3,"mentionText":"골든듀","normalizedMention":"골든듀","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":6,"mentionText":"반클리프 아펠","normalizedMention":"반클리프 아펠","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":9,"mentionText":"불가리","normalizedMention":"불가리","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_BRAND"},
+      {"blockIndex":12,"mentionText":"쇼메","normalizedMention":"쇼메","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_BRAND"}]},
+    {"articleId":"5170666","abstain":true,"mentions":[]},
+    {"articleId":"5210310","abstain":true,"mentions":[]},
+    {"articleId":"5203626","abstain":false,"mentions":[
+      {"blockIndex":5,"mentionText":"제주","normalizedMention":"제주","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"},
+      {"blockIndex":8,"mentionText":"대전","normalizedMention":"대전","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"},
+      {"blockIndex":8,"mentionText":"세종","normalizedMention":"세종","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"},
+      {"blockIndex":9,"mentionText":"전주","normalizedMention":"전주","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"},
+      {"blockIndex":9,"mentionText":"대구","normalizedMention":"대구","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"},
+      {"blockIndex":10,"mentionText":"속초","normalizedMention":"속초","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"},
+      {"blockIndex":10,"mentionText":"강릉","normalizedMention":"강릉","keyType":"AREA","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_AREA"}]},
+    {"articleId":"5167628","abstain":false,"mentions":[
+      {"blockIndex":0,"mentionText":"여행과 나날","normalizedMention":"여행과 나날","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.95,"reasonCode":"SOURCE_EXPLICIT_FILM"},
+      {"blockIndex":0,"mentionText":"로카르노 국제영화제","normalizedMention":"로카르노 국제영화제","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":8,"mentionText":"굿 포 낫씽","normalizedMention":"굿 포 낫씽","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_FILM"}]},
+    {"articleId":"5184287","abstain":false,"mentions":[
+      {"blockIndex":2,"mentionText":"Like I Do","normalizedMention":"Like I Do","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_SONG"}]},
+    {"articleId":"5206928","abstain":false,"mentions":[
+      {"blockIndex":3,"mentionText":"와룡자연휴양림","normalizedMention":"와룡자연휴양림","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":4,"mentionText":"의암사","normalizedMention":"의암사","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":4,"mentionText":"렛츠런팜","normalizedMention":"렛츠런팜","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.94,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":7,"mentionText":"용연동굴","normalizedMention":"용연동굴","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":7,"mentionText":"비와야폭포","normalizedMention":"비와야폭포","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":7,"mentionText":"고원힐링캠핑장","normalizedMention":"고원힐링캠핑장","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":9,"mentionText":"쿨시네마 페스티벌","normalizedMention":"쿨시네마 페스티벌","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_EVENT"},
+      {"blockIndex":9,"mentionText":"제11회 한강·낙동강 발원지 축제","normalizedMention":"제11회 한강·낙동강 발원지 축제","keyType":"EVENT","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_EVENT"}]},
+    {"articleId":"5194024","abstain":false,"mentions":[
+      {"blockIndex":5,"mentionText":"스윙 데이즈_암호명A","normalizedMention":"스윙 데이즈_암호명 A","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_MUSICAL"},
+      {"blockIndex":12,"mentionText":"충무아트센터","normalizedMention":"충무아트센터","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE"}]},
+    {"articleId":"5193266","abstain":true,"mentions":[]},
+    {"articleId":"5167948","abstain":false,"mentions":[
+      {"blockIndex":12,"mentionText":"컨딩국립공원","normalizedMention":"컨딩국립공원","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":12,"mentionText":"어롼비(鵝鑾鼻, 거위 부리 모양의 곶) 등대","normalizedMention":"어롼비 등대","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.94,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":14,"mentionText":"롱판공원(龍磐公園)","normalizedMention":"롱판공원","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":14,"mentionText":"풍취사((風吹沙)","normalizedMention":"풍취사","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.91,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":15,"mentionText":"대만원주민문화공원","normalizedMention":"대만원주민문화공원","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":25,"mentionText":"승리성촌((勝利星村, Victory Star Village) 창의생활원구","normalizedMention":"승리성촌 창의생활원구","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.95,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":29,"mentionText":"화전 조찬(華珍早餐)","normalizedMention":"화전 조찬","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":37,"mentionText":"아다지오 다펑베이(日和灣居) 호텔","normalizedMention":"아다지오 다펑베이 호텔","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":39,"mentionText":"칸하이 미술관","normalizedMention":"칸하이 미술관","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":41,"mentionText":"푸리마 비스트로","normalizedMention":"푸리마 비스트로","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_VENUE"},
+      {"blockIndex":43,"mentionText":"두아 켄팅 호텔","normalizedMention":"두아 켄팅 호텔","keyType":"VENUE","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_VENUE"}]},
+    {"articleId":"5191853","abstain":false,"mentions":[
+      {"blockIndex":2,"mentionText":"룸 포 원더: 상상의 문을 열다","normalizedMention":"룸 포 원더: 상상의 문을 열다","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_EXHIBITION"},
+      {"blockIndex":11,"mentionText":"그라운드시소 이스트","normalizedMention":"그라운드시소 이스트","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_VENUE"}]},
+    {"articleId":"5176810","abstain":false,"mentions":[
+      {"blockIndex":0,"mentionText":"얼굴 만들기","normalizedMention":"얼굴 만들기","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BOOK"},
+      {"blockIndex":7,"mentionText":"우주 농업","normalizedMention":"우주 농업","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_BOOK"}]},
+    {"articleId":"5184387","abstain":false,"mentions":[
+      {"blockIndex":1,"mentionText":"작별하지 않는다","normalizedMention":"작별하지 않는다","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_BOOK"},
+      {"blockIndex":1,"mentionText":"전미도서비평가협회상","normalizedMention":"전미도서비평가협회상","keyType":"CULTURE_TOPIC","shouldResolve":true,"shouldMap":false,"confidence":0.95,"reasonCode":"SOURCE_EXPLICIT_AWARD"}]},
+    {"articleId":"5183296","abstain":false,"mentions":[
+      {"blockIndex":7,"mentionText":"경복궁","normalizedMention":"경복궁","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.99,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":7,"mentionText":"왕의 길","normalizedMention":"왕의 길","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.88,"reasonCode":"SOURCE_EXPLICIT_ROUTE"},
+      {"blockIndex":10,"mentionText":"근정문","normalizedMention":"근정문","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":10,"mentionText":"흥례문","normalizedMention":"흥례문","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":22,"mentionText":"광화문 광장","normalizedMention":"광화문 광장","keyType":"PLACE_POI","shouldResolve":true,"shouldMap":true,"confidence":0.98,"reasonCode":"SOURCE_EXPLICIT_POI"},
+      {"blockIndex":7,"mentionText":"BTS","normalizedMention":"BTS","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.96,"reasonCode":"SOURCE_EXPLICIT_ARTIST_BRAND"},
+      {"blockIndex":15,"mentionText":"하이브","normalizedMention":"하이브","keyType":"BRAND","shouldResolve":true,"shouldMap":false,"confidence":0.97,"reasonCode":"SOURCE_EXPLICIT_ORGANIZATION"}]}
+  ]
+}

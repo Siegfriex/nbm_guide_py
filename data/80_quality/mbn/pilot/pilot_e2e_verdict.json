@@ -1,0 +1,40 @@
+{
+  "runId": "pilot_20260807T121211917544+0000",
+  "verdict": "PASS_LOCAL_READY",
+  "gateA": {
+    "bodySuccessCount": 20,
+    "bodySuccessRatioOk": true,
+    "indexBodyMissing": 0,
+    "blockOrderingViolations": 0,
+    "missingRawHashOnSuccess": 0,
+    "pass": true
+  },
+  "gateB": {
+    "evidenceCoverage": 1.0,
+    "highMissingBlockIndex": 0,
+    "highMissingEvidenceText": 0,
+    "pass": true
+  },
+  "gateC": {
+    "negativeControlFalseMappableDraftCount": 0,
+    "areaStandalonePoiCount": 0,
+    "nonQueryableTypesInQueue": 0,
+    "fabricatedCoordinatesCount": 0,
+    "providerCallsMade": 0,
+    "pass": true
+  },
+  "gateD": {
+    "missingSourceArticleIds": 0,
+    "missingCultureKeyId": 0,
+    "missingEvidenceBlockIndexes": 0,
+    "allPending": true,
+    "pass": true
+  },
+  "gateE": {
+    "missingCandidateName": 0,
+    "missingWhyItMatters": 0,
+    "notMapRenderableOk": true,
+    "pass": true
+  },
+  "canonicalPromotion": false
+}

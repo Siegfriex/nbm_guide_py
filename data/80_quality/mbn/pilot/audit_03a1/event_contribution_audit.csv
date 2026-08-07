@@ -1,0 +1,9 @@
+﻿factor,count,denominator,meaning
+A_TRUE_EXTRACTION_FAILURE,16.0,24,AI Silver EVENT row has no EVENT candidate in the same block
+B_PARTIAL_ENTITY_DETECTION,8.0,24,same-block EVENT candidate exists but canonical span differs
+B_AMPERSAND_SUBSET,5.0,24,partial same-block rows whose Silver mention contains &
+C_STRICT_EXACT_EVALUATION_REJECTION,8.0,24,partial rows scored false by current exact normalized-string metric
+D_AI_SILVER_ANNOTATION_MISMATCH,,24,not measurable without Human Gold
+E_KEY_TYPE_CONFUSION_CONTEXT,13.0,24,no EVENT candidate but another candidate type exists in same block; not proof of causal confusion
+F_ARTICLEID_JOIN_BUG_AFTER_NORMALIZATION,0.0,24,normalized article IDs are compared as strings; no residual ID-type mismatch explains the recomputation
+EXACT_EVENT_MATCH,0.0,24,same-block exact normalized EVENT match

@@ -1,0 +1,795 @@
+{"queryId": "provider_dry_000001", "queryText": "강진청자축제 대구", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000002", "queryText": "곰취축제 세종", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000003", "queryText": "공룡세계엑스포 전남", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000004", "queryText": "꽁꽁축제 서울", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000005", "queryText": "담양대나무축제 전남", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000006", "queryText": "대구국제뮤지컬페스티벌 니스", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000007", "queryText": "대나무축제 전남", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000008", "queryText": "대전빵축제 경기도 고양", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000009", "queryText": "대한민국와인축제 강릉", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000010", "queryText": "독립출판엑스포 고양", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000011", "queryText": "럭키페스티벌 서울", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000012", "queryText": "맨발축제 경기", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000013", "queryText": "뮤직페스티벌 경기", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000014", "queryText": "베이커리페어 경기도 고양", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000015", "queryText": "삼양검은모래축제 제주", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000016", "queryText": "생태축제 제주", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000017", "queryText": "서울재즈페스티벌 서울", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000018", "queryText": "선양계족산맨발축제 경기", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000019", "queryText": "선양마사이마라톤 경기", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000020", "queryText": "아시아월드엑스포 일본", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000021", "queryText": "아트북페어 고양", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000022", "queryText": "영덕대게축제", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000023", "queryText": "울산옹기축제", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000024", "queryText": "월드디제이페스티벌 경기", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000025", "queryText": "임실N장미축제 세종", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000026", "queryText": "장미축제 세종", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000027", "queryText": "토크콘서트 서울", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000028", "queryText": "평창송어축제 서울", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000029", "queryText": "한국고미술페어", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000030", "queryText": "화성뱃놀이축제 강화", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000031", "queryText": "후지록페스티벌 경기", "entityType": "EVENT", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000032", "queryText": "CJ토월극장 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000033", "queryText": "경상남도수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000034", "queryText": "고려청자박물관 대구", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000035", "queryText": "관아공원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000036", "queryText": "관악수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000037", "queryText": "구례수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000038", "queryText": "국립공원 대전", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000039", "queryText": "국립극장 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000040", "queryText": "국립도서관 대전", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000041", "queryText": "국립등대박물관", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000042", "queryText": "국립민속박물관 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000043", "queryText": "국립박물관 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000044", "queryText": "국립세종수목원 세종", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000045", "queryText": "국립수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000046", "queryText": "국립중앙박물관 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000047", "queryText": "국립현대미술관 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000048", "queryText": "군립공원 전주", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000049", "queryText": "궁정극장 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000050", "queryText": "놀이공원 고양", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000051", "queryText": "달아공원 충청", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000052", "queryText": "대극장 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000053", "queryText": "대만원주민문화공원 일본", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000054", "queryText": "도산공원 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000055", "queryText": "도쿄타워 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000056", "queryText": "동아시아박물관 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000057", "queryText": "동양박물관 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000058", "queryText": "롱판공원 일본", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000059", "queryText": "리치오디현대미술관 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000060", "queryText": "립중앙박물관 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000061", "queryText": "몽돌해수욕장", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000062", "queryText": "미동산수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000063", "queryText": "박수근미술관 세종", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000064", "queryText": "밤밤여행도서관 강릉", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000065", "queryText": "벽초지수목원 고양", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000066", "queryText": "빙하미술관", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000067", "queryText": "뿌리깊은나무박물관 전남", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000068", "queryText": "삼사해상공원 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000069", "queryText": "상설전시관 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000070", "queryText": "생태공원 전주", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000071", "queryText": "서딩자연공원 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000072", "queryText": "서울미술관 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000073", "queryText": "속초해수욕장 강릉", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000074", "queryText": "송도달빛축제공원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000075", "queryText": "수원미술관 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000076", "queryText": "시로야마공원 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000077", "queryText": "시립극장", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000078", "queryText": "아들바위공원 강릉", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000079", "queryText": "아리리박물관 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000080", "queryText": "야외공연장 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000081", "queryText": "양구군립박수근미술관 세종", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000082", "queryText": "역사공원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000083", "queryText": "영흥수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000084", "queryText": "오페라극장", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000085", "queryText": "올림픽공원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000086", "queryText": "완도수목원 세종", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000087", "queryText": "원문공원 전남", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000088", "queryText": "월드타워 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000089", "queryText": "월악산국립공원", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000090", "queryText": "의병박물관 전남", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000091", "queryText": "이슬람예술박물관 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000092", "queryText": "일민미술관 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000093", "queryText": "일월수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000094", "queryText": "임진각평화누리공원 고양", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000095", "queryText": "장미공원 세종", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000096", "queryText": "전혁림미술관 충청", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000097", "queryText": "조각공원 강릉", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000098", "queryText": "진해해양공원 전주", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000099", "queryText": "천리포수목원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000100", "queryText": "컨딩국가공원 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000101", "queryText": "컨딩국립공원 일본", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000102", "queryText": "태백산도립공원 경기", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000103", "queryText": "토월극장", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000104", "queryText": "판교타워 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000105", "queryText": "평화기념공원 고양", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000106", "queryText": "평화누리공원 고양", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000107", "queryText": "포로수용소유적공원 전남", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000108", "queryText": "하늘극장 니스", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000109", "queryText": "한가람미술관 강화", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000110", "queryText": "한강공원 제주", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000111", "queryText": "해남포레스트수목원 세종", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000112", "queryText": "해맞이공원 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000113", "queryText": "해맞이전망대 서울", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000114", "queryText": "해양생물박물관", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000115", "queryText": "화공원", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000116", "queryText": "황매산군립공원", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000117", "queryText": "흔적전시관 전남", "entityType": "PLACE_POI", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000118", "queryText": "1,000만 영화 조건? 보편적 서사 & 장르적 쾌감 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000119", "queryText": "100시간 지속 스타일링과 손상 개선", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000120", "queryText": "1,060억 원 수면 보조제 시장...졸피뎀 멜라토닌이 76% 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000121", "queryText": "1930년대 신파의 모던한 재탄생 박하선·예지원·최하윤이 선보인 3인3색 ‘홍 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000122", "queryText": "200년 돌담 길을 걷다, 인흥마 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000123", "queryText": "200년 전 사람을 현재로 데려온다면 시간관리국 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000124", "queryText": "2026 그래미 2관왕 R&B 슈퍼스타 … 카디 비·어셔 등 참여", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000125", "queryText": "2026년 새해 특집① ‘새해’ 기념 아이템 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000126", "queryText": "2026년 새해 특집② 2026년의 컬러 ‘클라우드 댄서Cloud Dancer 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000127", "queryText": "2026년 새해 특집③ 2026년 유통家 종합 키워드 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000128", "queryText": "2026년 새해 특집④ 새해 첫 책…『괴테는 모든 것을 말했다』 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000129", "queryText": "2026년 새해 특집⑤ IT 보안 안전 키워드 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000130", "queryText": "2026년 새해 특집⑥ 2026년 여행업계 키워드 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000131", "queryText": "2026년에 바뀌는 생활보장 제 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000132", "queryText": "2026년에 새롭게 시행되는 제도들 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000133", "queryText": "2026년의 기일 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000134", "queryText": "2026년의 스포츠 일정 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000135", "queryText": "2026 서울국제도서전, AI 시대의 문학과 인간다움 탐구 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000136", "queryText": "21세기 후반엔 여름이 4월 25일~10월까지 이어질 예정 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000137", "queryText": "30대 55% “부모 세대보다 내 경제 상황 나빠질 것 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000138", "queryText": "3월 27~29일 서울 티켓링크 라이브 아레나에서 진행 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000139", "queryText": "3월 가볼 만한 어촌 여행지", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000140", "queryText": "3호선 버터플라이·모임 별 드러머 서현정, SØHJ로 솔로 데뷔 새 싱글 ‘Deep Blue Dive’ 발매 … 6월 첫 정규 앨범 발매 예정 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000141", "queryText": "40대에 임원 승진해 40대 후반에 은퇴? 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000142", "queryText": "40여 년 디올의 사이언스 안티-에이징", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000143", "queryText": "43점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000144", "queryText": "500년의 침묵이 빚어낸 단아함, 선교장 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000145", "queryText": "50일간 ‘숙박할인권’ 30만장 쏟아진다 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000146", "queryText": "5월 12~13일 GS아트센터서 공연 개최 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000147", "queryText": "5월엔 삼척·양구 여행 어때요? 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000148", "queryText": "5월 황금 연휴, 패밀리 체험형 호캉스 인기 ‘함께 하는 즐거움, 홀로 즐기는 여유’ 투숙에 ‘경험’ 더해 취향 따라 선택…1일 1객실 풀(pool)캉스 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000149", "queryText": "5점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000150", "queryText": "60주년 맞은 창비·민음사, 10주년 맞은 밀리의서재 등 부스 발걸음 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000151", "queryText": "684점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000152", "queryText": "6월 갈 만한 여행지…경남 호국보훈관광지 5선 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000153", "queryText": "6점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000154", "queryText": "70년 동안 한 자리를 지켜온 ‘파주 덕성원 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000155", "queryText": "7월 24일 현대카드 언더스테이지서 내한공연 개최 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000156", "queryText": "9가지 피부톤 고민과 8가지 광채 케어를 돕는 앰플", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000157", "queryText": "AI가 수집한 따뜻한 말들, 내 옆 사람들이 직접 해줄 수 있다면?", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000158", "queryText": "BTS 공연 장소인 대만 가오슝 숙소 검색량 1,000% 급증 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000159", "queryText": "BTS 효과’ 콘서트 개최지 여행 수요 증가세 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000160", "queryText": "HYNN(박혜원), 넘어진 모두를 일으킬 힐링송 발매 폭발적 고음+긍정 메시지로 카타르시스 선사 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000161", "queryText": "Interview ‘나 혼자만 레벨업 on ICE’ 창작진, 출연진 인터뷰 차준환 “아이스 쇼 참여 영광…원작 속 진우 성장담 담을 것 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000162", "queryText": "Interview ‘바람만으로 모래만으로는 소리가 나지 않는다’ 해미 클레멘세비츠·김예지·올리비에 마랭 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000163", "queryText": "SNS ‘이제는 ‘이용률’보다 ‘이용시간’이 더 중요 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000164", "queryText": "SNS 콘텐츠의 확산이 ‘기다림’을 촉발하다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000165", "queryText": "SNS 하루 이용시간···Z세대 62분 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000166", "queryText": "Step 1 두피부터 보디까지…자극 없는 클렌징으로 활력", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000167", "queryText": "Step 2 일상의 샤워를 우아한 휴식으로, 럭셔리 배쓰 타임", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000168", "queryText": "Step 3 보송함과 싱그러움 사이, 매너를 더하는 썸머 리추얼", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000169", "queryText": "Step 4 정돈된 피부 위에 빛을 입히는 톤업", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000170", "queryText": "Tip 여행 정보", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000171", "queryText": "UV 메이크업 톤업 베이스로 화사하고 섬세하게", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000172", "queryText": "Z세대에게 웨이팅은? 일종의 놀 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000173", "queryText": "◇ 공기업은 어떤 조직일까…입사 준비 취준생 필독서", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000174", "queryText": "◇ 수노(Suno) 이후의 음악 산업의 변화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000175", "queryText": "◇인공지능의 그림이 5억 원에 낙찰되다 파리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000176", "queryText": "◇ 초등 교사 부부가 알려주는 AI의 모든 것", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000177", "queryText": "◇ 프롤로그 ⓪ 연재를 시작하며 파리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000178", "queryText": "《렘브란트에서 고야까지: 톨레도 미술관 명작》展 한국에서 만나는 美 톨레도 미술관의 작품들 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000179", "queryText": "《스페인의 거장 고야:이성이 잠들 때, 괴물이 깨어난다》展 근대 미술의 선구자, 고야의 궤적을 따라가다 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000180", "queryText": "日 밴드 ‘뮤크(muque)’ ‘대니 메이(Dannie May)’ 한일 MZ 사로잡은 日 차세대 밴드들, 7~8월 내한 공연 개최 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000181", "queryText": "가로수길점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000182", "queryText": "가볍고 부드러운 송아지 가죽 더플 백", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000183", "queryText": "가볍고 투명한 수분광과 자외선 차단 기능", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000184", "queryText": "가산점 파리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000185", "queryText": "가야금 선율이 흐르는 사랑의 성지, 춘향테마파크와 만복사지 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000186", "queryText": "가장 긴 밤을 건너, 가장 먼저 아침을 마주한 곳 ‘남태령 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000187", "queryText": "가족 동반 관람 가능해야 천만 영화 조건 충족 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000188", "queryText": "가토스 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000189", "queryText": "가평 쁘띠프랑스, 한불 수교 140주년 기념 봄꽃 페스타 개최 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000190", "queryText": "간결하고 고급스러운 카디건", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000191", "queryText": "간접 햇빛으로 안전한 비타민 D 흡수", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000192", "queryText": "갓성비 3위 일본 다카마쓰, 사누키 우동과 ‘앙모치조니’ 추천” 제시카 민 “한국인 여행자들, 새로운 여행지 탐험·로컬 맛집 중시 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000193", "queryText": "강남점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000194", "queryText": "강렬한 ‘레드’ 공간과 부드러운 ‘그린’ 공간의 조화 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000195", "queryText": "강릉 여행 정보 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000196", "queryText": "강서면옥 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000197", "queryText": "강원도 정선 만항재 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000198", "queryText": "강원 속초 척산온천 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000199", "queryText": "강원이 선보이는 6월의 빛깔, 강릉과 화천 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000200", "queryText": "강점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000201", "queryText": "강진 여행하면 절반 돌려준다 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000202", "queryText": "같은 경험, 저마다 다른 시선 『각자의 우주』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000203", "queryText": "개성손만두 용인", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000204", "queryText": "개에게 산책은 생존 위한 필수 활동 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000205", "queryText": "거대한 나무 기둥들의 숲 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000206", "queryText": "거시기꼬막식당 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000207", "queryText": "거점 경기도 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000208", "queryText": "건대점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000209", "queryText": "경계만 분명히 해도 안전하다 『무례한 세상에서 나를 지키는 법』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000210", "queryText": "경기도 포천 허브아일랜드 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000211", "queryText": "경남 남해안이 열린다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000212", "queryText": "경보 발령되면 활동 ‘즉각 중단 한반", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000213", "queryText": "경험으로 생성되는 ‘감정’ 소비의 핵심 가치 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000214", "queryText": "고마움, 미안함 … 올바른 표현 방법은?", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000215", "queryText": "고물가와 경기 침체…새로운 소비 대안으로 ‘듀프 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000216", "queryText": "고소한 빵 냄새로 하루를 여는 곳 ‘김포 쉐프부랑제 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000217", "queryText": "고양 DMZ 평화의 길 개방 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000218", "queryText": "고양이는 왜 물을 싫어할까? 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000219", "queryText": "고양이 붐이 불러온 경제 효과 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000220", "queryText": "고즈넉한 한옥에서 맛보는 스키야끼 ‘양평 사각하늘 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000221", "queryText": "고질적인 저출산, 사회 공정성부터 들여다 봐야 『인구는 거짓말하지 않는다』 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000222", "queryText": "골동품점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000223", "queryText": "골든듀의 섬세한 젠더리스 디자인 ‘NEW 커플링 컬렉션", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000224", "queryText": "공연 완판시킨 아일릿, ‘PRESS START♥’ 앙코르 공연 개최 10월 17~18일 인천 & 12월 23~24일, 26~27일 치바서 진행 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000225", "queryText": "공연장 따라 호텔 호핑…K-팝 스타 많이 찾은 자카르타 급부상 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000226", "queryText": "과천점 용인", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000227", "queryText": "과학적 리버스에이징 솔루션으로 두피에 활력", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000228", "queryText": "관계에서도 만트라 명상이 필요해", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000229", "queryText": "관점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000230", "queryText": "관훈갤러리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000231", "queryText": "광덕식당 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000232", "queryText": "광주시, 숙박·미식·레저 역대급 할인", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000233", "queryText": "구내식당 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000234", "queryText": "구미점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000235", "queryText": "구쟁기가 김밥속에 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000236", "queryText": "구찌 오스테리아 서울 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000237", "queryText": "국가는 국민을 위해 존재한다’, 이곳에선 어떨까 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000238", "queryText": "국내 밴드 신(Scene)의 다채로운 스펙트럼 제시", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000239", "queryText": "국제갤러리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000240", "queryText": "국제 정세 속 한국의 선택은 『다시 만난 세계』 중국", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000241", "queryText": "귓불 주름은 뇌혈관 질환 사인 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000242", "queryText": "그래서, 이 영화의 개봉관은 더 확대되어야 한다 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000243", "queryText": "그럼에도 가볼 만한 곳...캄보디아 시엠립", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000244", "queryText": "그 외 가볼 만한 핑동의 여행 스폿 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000245", "queryText": "근친 교배, 인위적 개량이 문제 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000246", "queryText": "글로벌 여행자들 “K-컬처 보고 한국 찾는다 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000247", "queryText": "기능과 미니멀 디자인, 유행을 타지 않는 호보백", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000248", "queryText": "기도 근육 약하면 코골이 심해져 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000249", "queryText": "기록을 넘어 ‘증언’과 ‘참여’를 말하다 ‘힌드의 목소리 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000250", "queryText": "기본 소양과 책임감 갖추도록", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000251", "queryText": "기자롯데면세점 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000252", "queryText": "기차가 강을 따라 달리다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000253", "queryText": "기혼자의 삶의 만족도, 돌고 돌아 부부의 관계 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000254", "queryText": "김상유 100주년 전시 《쉽게 닳지 않는 사람》展 자극의 시대, 무해함의 미학을 전하다 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000255", "queryText": "나를 위로해주는 수단 … 손쉬운 행위에서 시작", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000256", "queryText": "나만의 ‘핵심 친밀’ 존재를 찾다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000257", "queryText": "나쁜 일 후엔 좋은 일이 온다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000258", "queryText": "나에게 필요한가’, ‘가성비는 있는가’라는 ‘합리성 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000259", "queryText": "나이, 지역 넘나드는 참가자들…균형 발전의 토대 기대 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000260", "queryText": "남녘들회국수보쌈", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000261", "queryText": "남의 집 개 산책 나선 ‘선량한 오지라퍼’들 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000262", "queryText": "낭가 북촌", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000263", "queryText": "낯선 예술 ‘바레’가 대중화된 ‘발레’ 공연 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000264", "queryText": "내란을 진압한 시민에게 보내는 이명세 감독의 러브레터 ‘란 12.3 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000265", "queryText": "네 발을 동시에 굴러 도약 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000266", "queryText": "네이버카페 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000267", "queryText": "넷플릭스 예능, ‘유퀴즈’·유튜브 재패한 편집자 엄숙함 벗어던지고 전복적 재미로 독자에게 다가 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000268", "queryText": "노력의 결과물인 도파민이 오래간다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000269", "queryText": "노화 뒤에 숨은 '다발성 용종 체질'의 실체", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000270", "queryText": "노화 속도, 선택할 수 있다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000271", "queryText": "노화와 비만 부르는 당 독소", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000272", "queryText": "노화의 시작부터 잡는 안티에이징", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000273", "queryText": "녹는 듯 부드럽게 발리는 광채 텍스처", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000274", "queryText": "녹차밭 이랑 사이로 매화가 피다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000275", "queryText": "녹트", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000276", "queryText": "높은 커버력과 투명한 윤광을 더한 쿠션", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000277", "queryText": "눈물과 절망 대신 유쾌한 연대로 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000278", "queryText": "뉴욕특파원이 꼽은 유망 기업 『뉴요커가 돈을 쓰는 기업에 투자하라』 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000279", "queryText": "다시점", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000280", "queryText": "다원에서 차 한 잔", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000281", "queryText": "다크서클까지 개선하는 정밀 표적 케어", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000282", "queryText": "닥터로빈 한남 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000283", "queryText": "단기 사용 후 자본을 다시 회수하다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000284", "queryText": "단상 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000285", "queryText": "단일 기술 경쟁 시대는 끝났다 『슈퍼컨버전스, 초융합 시대가 온다』 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000286", "queryText": "단정한 레트로 무드의 롱 코트", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000287", "queryText": "달나라 정원에서 오후를 보내다 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000288", "queryText": "달동네에서 썰매 타 봤니? 놀이로 풍성한 '순천드라마촬영장 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000289", "queryText": "담배를 끊고 비녀를 내놓은 도시, 국채보상운동의 시작 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000290", "queryText": "당 독소 줄이려면 조리법 바꿔야", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000291", "queryText": "대기 시간을 활용하는 ‘0차 문화 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000292", "queryText": "대박물갈비 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000293", "queryText": "대진항 ‘이달의 등대’에서 보는 동해바다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000294", "queryText": "대통령 별장’ 거제 저도, 2월 2일부터 입 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000295", "queryText": "대통령이 임명하지만 해임할 수 없는 ‘경제 대통령’ 연준 의장 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000296", "queryText": "대한민국 대표 와인 축제 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000297", "queryText": "대형카페 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000298", "queryText": "더 엄중한 ‘펫티켓’ 요구돼 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000299", "queryText": "더페이지갤러리 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000300", "queryText": "독립서점 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000301", "queryText": "독서의 목적은 인생을 스스로 설계하는 힘 『독서의 기술』 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000302", "queryText": "돈으로 화폐 그 이상의 가치를 누리려면 『돈의 방정식』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000303", "queryText": "돈을 주고 산 것은 호텔 객실이 아니라 가족의 기억 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000304", "queryText": "동래점 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000305", "queryText": "동명 타이틀곡 직접 작사 작곡…8월엔 2PM 완전체 공연 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000306", "queryText": "동물 없는 동물원 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000307", "queryText": "동물원 밖으로 간 동물들의 말로 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000308", "queryText": "동아식당 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000309", "queryText": "두 가지 텍스처로 자유롭게 연출", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000310", "queryText": "두 번째 ‘말’ 전시 공간 크라잉넛 30주년 기획 전시 ‘말달리자 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000311", "queryText": "두에꼬제 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000312", "queryText": "두피가 건강해야 머리카락이 건강하다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000313", "queryText": "두피 진정부터 탄력까지 3중 고효능", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000314", "queryText": "듀프 소비=‘새롭고 즐거운 경험 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000315", "queryText": "등과 허리 곧게 펴 숨길 터 줘야 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000316", "queryText": "등산 초보자 대환영, 아차산 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000317", "queryText": "디저트카페", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000318", "queryText": "디지털과 아날로그의 공존과 양극화 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000319", "queryText": "때로는 어중간함이 필요한 이유", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000320", "queryText": "똑똑하고 즐겁게 마시면 된다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000321", "queryText": "뜨겁게 타오르는 멕시코시티 도심 속 수원", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000322", "queryText": "뜻밖에 마주하는 삶의 순간들 『아코디언』 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000323", "queryText": "라오스 시판돈에서 | 숨 가쁘게 살아가는 여인의 인생 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000324", "queryText": "러시아 문학 거장 체호프의 『바냐 아저씨』를 재해석한 두 작품 이서진·고아성 첫 연극 호흡, ‘바냐 삼촌 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000325", "queryText": "로블록스 메타 콘서트에 전 세계 1270만 명 동시 접속", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000326", "queryText": "록의 근본이 온다…밴드 ‘딥 퍼플’ 역사적 내한 4월 18일 파라다이스시티 컬처파크서 개최", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000327", "queryText": "롯데면세점 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000328", "queryText": "롯데백화점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000329", "queryText": "루이 비통, 새로운 앰버의 해석", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000330", "queryText": "르다 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000331", "queryText": "리커머스 자체가 ‘투자형 소비 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000332", "queryText": "릴리언 한남동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000333", "queryText": "마돈나, 새 앨범 [Confessions II] 7월 발매 2005년 [Confessions on a Dance Floor] 앨범 후속작", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000334", "queryText": "마음을 지키기 위한 일상 속 작은 장치", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000335", "queryText": "마지막 치킨 버스를 타고 현대적인 국가로 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000336", "queryText": "마케도니아 광장을 따라 스코페 여행 첫걸음 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000337", "queryText": "마하 한남 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000338", "queryText": "만가타 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000339", "queryText": "만물상점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000340", "queryText": "만에서 어항까지, 둥강의 가장 신선한 바다 맛을 즐기다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000341", "queryText": "만천리상회 청담동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000342", "queryText": "말솜씨를 넘어선 외교술의 비밀 『외교 천재 고려』 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000343", "queryText": "말의 슬픈 전설이 깃든 벽화마 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000344", "queryText": "매기 강 “K-팝의 오랜 팬…안도감 들어” 이재 “공연 도입부 판소리, 특히 자랑스러워", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000345", "queryText": "매끈하게 밀착되고 오랜 시간 깔끔한 파운데이션", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000346", "queryText": "매일매일 보습과 광채 … 탄력 집중 케어", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000347", "queryText": "매일매일 수시로 산뜻하게, 핸드워시 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000348", "queryText": "매일매일 트러블 진정과 애프터케어 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000349", "queryText": "먼치스치즈스테이크 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000350", "queryText": "메이필드호텔 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000351", "queryText": "멜트 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000352", "queryText": "면세점 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000353", "queryText": "명당의 툇마루에서 비우는 욕망의 크기 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000354", "queryText": "명동점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000355", "queryText": "명화를 명화로 만들어준 것 『명화는 당신을 속이고 있다』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000356", "queryText": "모래사장에서 동심을 찾다...베트남 무이네", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000357", "queryText": "모아시 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000358", "queryText": "목향원 남양주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000359", "queryText": "몸의 위험 신호…대부분 ‘젊다고 무시 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000360", "queryText": "무려 21회째를 맞은 락페의 자존심, 인천 펜타포트 락 페스티벌 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000361", "queryText": "문게야 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000362", "queryText": "물건 들 때 허리만 굽히기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000363", "queryText": "물건을 통해 기억을 만들고 이후 취향으로 안착하다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000364", "queryText": "물리학이 설명하지 못한 우주의 상수, 137과 교감하는 관객들 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000365", "queryText": "뮤지컬 드라큘라 (Dracula：The Musical 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000366", "queryText": "미국 국방부의 UAP 관련 유의미한 자료 공개 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000367", "queryText": "미래는 와있고 우린 연결돼 있다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000368", "queryText": "미륵산과 60리 해안길의 위로 충청", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000369", "queryText": "미아식당 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000370", "queryText": "미지의 땅 그리고 치킨 버스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000371", "queryText": "믿고 보는 양말복·박완규 연기에 당사자성 담은 배우들의 연기 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000372", "queryText": "바다를 담은 한 그릇 충청", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000373", "queryText": "바다, 발라드 신곡 ‘소란스런 이별’ 발매 격정적인 발라드 … 히트메이커 ‘로코베리’ 참여", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000374", "queryText": "바닥에 앉아 양반다리하기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000375", "queryText": "바닷바람과 석양 사이에 만나는 칭저우 해안 풍경", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000376", "queryText": "바당 블루스 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000377", "queryText": "바이포엠스튜디오 정선", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000378", "queryText": "바참 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000379", "queryText": "박재범·비비·지코·디플로 출격! 올해 워터밤, 주인공은? 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000380", "queryText": "박준우 셰프 “제철 미식 여행을 통해 현지인들이 계절마다 어떻게 일상을 채우는지 경험 가능해 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000381", "queryText": "박진영(J.Y. Park), 새 싱글 ‘WET’ 및 동명 타이틀곡 발매 13년 만에 발매하는 피지컬 앨범…레게톤 라틴팝 신곡 ‘WET’ 소개 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000382", "queryText": "반려견 11살, 반려묘 13살부터 노년 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000383", "queryText": "반려동물 아플 때 유급 휴가 쓰세요 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000384", "queryText": "반려동물 안고 있으면 고정 장치 없어도 가능", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000385", "queryText": "반려동물에게 유산 상속한다고? 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000386", "queryText": "반려동물이 가족이 되기까지 『수의사 설채현의 강아지 성장수업』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000387", "queryText": "반려동물 전용 식당에 초대합니다! 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000388", "queryText": "반클리프 아펠 ‘럭키 스프링’의 옐로우 골드와 버터플라", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000389", "queryText": "발뒤꿈치 들고 무릎 구부린 자세로 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000390", "queryText": "밤-크림-폼’ 3단계로 변화하는 수분 밤 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000391", "queryText": "백화점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000392", "queryText": "밴드 소란, 신곡 ‘딜리버리(Delivery)’ 발매 시티팝 장르 신곡···10CM 권정열 공동 작사 참여 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000393", "queryText": "버터처럼 녹아드는 맑은 컬러와 광택", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000394", "queryText": "번거로운 사고 과정은 생략 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000395", "queryText": "번주가 머물던 집에서 즐기는 온천마을 산책 ‘현대 탕치’로 얻는 온전한 휴식, 카이 나가토 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000396", "queryText": "별천지 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000397", "queryText": "보광본점 용산구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000398", "queryText": "보시기 좋았더라’는 이제 out! 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000399", "queryText": "복합리조트 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000400", "queryText": "본점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000401", "queryText": "봄에 떠나는 푸른 수목원 여행 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000402", "queryText": "봄을 풍성하게 만드는 별미들", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000403", "queryText": "봉화식당 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000404", "queryText": "봉황칼국수 용산구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000405", "queryText": "부드러운 각질 제거로 건강한 두피 컨디션", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000406", "queryText": "부드바(Budva)에서는 24시간이 모자라다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000407", "queryText": "부활하는 국가, 이제 ‘안전’을 싣고 달린다 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000408", "queryText": "북경반점 경리단길", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000409", "queryText": "북유럽 휴식 문화 ‘효율보다 삶의 질을 우선 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000410", "queryText": "분기점 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000411", "queryText": "불가능을 넘어선 우정 『피델 & 체』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000412", "queryText": "불가리, 2026 신제품 세르펜티 세두토리 오토매틱 워치", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000413", "queryText": "불경기엔 그래도 ‘월급쟁이’가 낫다? 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000414", "queryText": "불란서 금고’ 제작발표회 현장 속 한 마디", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000415", "queryText": "불안 속에서도 앞으로 나아가는 법 『나는 왜 결정이 두려운가』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000416", "queryText": "붉은 육류 섭취, 고지방식·운동 부족 모두 원인 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000417", "queryText": "브라체", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000418", "queryText": "블룸비스타호텔 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000419", "queryText": "비극을 넘어선 희망...히로시마 원자폭탄의 비극 그리고 평화의 도시 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000420", "queryText": "비타민C와 항산화 성분의 고기능 브라이트닝 세럼 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000421", "queryText": "빈호 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000422", "queryText": "빌즈 강남 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000423", "queryText": "빛의 속도로 매진되는 여름의 상징, 싸이 흠뻑쇼 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000424", "queryText": "빵 축제 여는 고양, 숙소 검색 증가율 1위 소진시간 따라 동선 짠 ‘빵택시’ 개발한 대전 2위 경기도 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000425", "queryText": "빼앗긴 들에 봄이 오는 골목 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000426", "queryText": "뽀송하게 밀착되는 수채화 발색", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000427", "queryText": "뿌리부터 차오르는 볼륨 만들기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000428", "queryText": "사고의 틀을 만드는 언어 『언어는 어떻게 인간을 바꾸는가』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000429", "queryText": "사극이지만 ‘감정’을 내세운 드라마 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000430", "queryText": "사람 말고 동물이 편안한 공간 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000431", "queryText": "사물 그 자체보다 경험의 흔적에 집중하다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000432", "queryText": "사소한 습관이 얼굴 나이를 바꾼다 나이 들어 보여서 미치겠어요 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000433", "queryText": "사슴과 신사의 섬_이쓰쿠시마 섬 물 위에 떠 있는 도리이…일본 3대 절경 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000434", "queryText": "사우스시티점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000435", "queryText": "사흘 사용 후 확인 가능한 피부 컨디션 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000436", "queryText": "산방식당 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000437", "queryText": "산 속 러닝하며 빵 먹는 정선 빵트레일런 3위 빵지순례지 4위 수원·5위 서울 베이커리 페어 개최 경기도 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000438", "queryText": "산속 호수를 걷다 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000439", "queryText": "산호세에서 치안 대신 물가를 걱정하다 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000440", "queryText": "살맛 나는 가장 아름다운 자치구, 코요아칸 지구 수원", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000441", "queryText": "삼성점 청담동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000442", "queryText": "삼청한옥점 한남동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000443", "queryText": "상점 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000444", "queryText": "상주식당 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000445", "queryText": "새로운 세대의 ‘콘텐츠 요약 소비 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000446", "queryText": "색깔 짙을수록 항산화 효과 높아 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000447", "queryText": "생물 다양성 보전의 산실 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000448", "queryText": "생애 주기별 질환 통해 맞춤 관리법 제시해 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000449", "queryText": "서류 절차 생략으로 편의성 높여 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000450", "queryText": "서울식물원에서 만나는 수국의 향연 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000451", "queryText": "서점 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000452", "queryText": "서현점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000453", "queryText": "선릉본점 경리단길", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000454", "queryText": "선점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000455", "queryText": "설마(馬), 이래도 안올쿠?\" 오천그린광장 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000456", "queryText": "설 연휴 관광시설 정상 운영 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000457", "queryText": "섬진강이 내려다보이는 산성", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000458", "queryText": "섬진강호텔 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000459", "queryText": "성수직영점 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000460", "queryText": "세계 예술인들의 네트워크, 베니스비엔날레 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000461", "queryText": "세균 먹이인 각질 없애야", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000462", "queryText": "세병(洗兵), 은하수를 끌어와 병기를 씻다 충청", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000463", "queryText": "세포가 녹슬지 않게 막는 항산화 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000464", "queryText": "세포의 배고픔과 스트레스 자극해야", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000465", "queryText": "셋업, 스타일과 기능의 만능 치트키", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000466", "queryText": "셰익스피어의 대표 희극 ‘베니스의 상인’ 배우 신구·박근형 필두로 이승주, 카이, 이상윤, 최수영 등 눈길 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000467", "queryText": "소실점 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000468", "queryText": "소파에 기대 반쯤 드러눕기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000469", "queryText": "솜씨 한남동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000470", "queryText": "쇼츠와 틱톡만 보고 책은 안 읽는다고? 오해 받은 텍스트힙과 북인플루언서들 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000471", "queryText": "숏폼 알고리즘이 유발하는 ‘디지털 피로감Digital Fatigue 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000472", "queryText": "숏폼에 지친 사람들, 김애란의 말로 위로받다 ‘질문들’ 출연 후 책 역주행...조회수도 수백 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000473", "queryText": "수면 무호흡증 환자, 18세 미만 소아는 수면 보조제 피해야 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000474", "queryText": "수목원과 정원에서 즐기는 봄의 신록 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000475", "queryText": "수영하는 고양이’도 있다 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000476", "queryText": "수제양갱전문점", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000477", "queryText": "수지동천점 남양주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000478", "queryText": "술의 고장_히가시히로시마 사케 저장고와, 붉은 굴뚝이 있는 양조장 마 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000479", "queryText": "숲속에서 즐기는 웰니스 캠핑과 라이브 홍이삭·최유리·터치드 그린캠프 무대 선다 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000480", "queryText": "스마트 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000481", "queryText": "스스로를 제대로 이해하는 힘 『셀프리터러시』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000482", "queryText": "스스로의 삶을 구성하는 과정…떠오르는 경험 커뮤니티 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000483", "queryText": "스킨케어 효과가 있는 프라이머", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000484", "queryText": "스트레스가 쌓이면, 매운맛", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000485", "queryText": "스트레스에 몸살 앓는 대한민국 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000486", "queryText": "습기 차단해 세균 증식 막아야", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000487", "queryText": "승진 < 일과 삶의 균형, 자기 계발과 성장, 그리고 커리어 완성 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000488", "queryText": "승진=업무 과중, 책임 증대, 성과 압박 그리고 조기 퇴진 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000489", "queryText": "시간이 지날수록 피부 건강을 개선하는 파운데이션", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000490", "queryText": "시간 할애=사치스런 콘텐츠 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000491", "queryText": "시도하지 않으면 아무것도 얻을 수 없다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000492", "queryText": "시민들이 지켜 낸 늑구의 내일 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000493", "queryText": "시사점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000494", "queryText": "시인과 화가가 남긴 골목과 달동네가 그림이 된 곳 충청", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000495", "queryText": "시장식당 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000496", "queryText": "시점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000497", "queryText": "신곡 ‘밤이 되었습니다’ 혼돈과 반전 담은 뮤비도 공개", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000498", "queryText": "신세계백화점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000499", "queryText": "신영복이 남긴 글과 말 『당신이 나의 숲입니다』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000500", "queryText": "실루엣이 돋보이는 카디건과 스커트", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000501", "queryText": "실제적 경험에 비용 지불하는 새로운 세대 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000502", "queryText": "심은경 첫 연극 도전, ‘반야 아재 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000503", "queryText": "쏜애플 EP [서울병] 10주년 기념 전곡 리마스터링 조이트로프 바이닐부터 감상용 블랙반 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000504", "queryText": "쏟아져 들어오는 블루라이트가 문제", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000505", "queryText": "아그라 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000506", "queryText": "아는 맛이지만 더 강렬하다…브로드웨이도 놀란 변주 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000507", "queryText": "아메리카 대륙의 가장 큰 피라미드를 찾아서 수원", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000508", "queryText": "아무나 마개를 뽑아 쌀을 가져가라", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000509", "queryText": "아미고와 함께 온두라스 국경을 넘어 니카라과로 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000510", "queryText": "아월 신보, [I]-[can’t]-[Answer.]로 이어지는 OurR 3부작의 대단원 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000511", "queryText": "아이브, NCT DREAM 작업한 글로벌 프로듀서진 합류", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000512", "queryText": "아이스링크의 속도감과 화려한 군무로 표현된 장르적 특성 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000513", "queryText": "아티틀란 호수에서 특별한 커피 한잔", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000514", "queryText": "알고리즘의 확고한 목표-수익 창출 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000515", "queryText": "알파파 자극해 즉각적인 리프레시 효과", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000516", "queryText": "알프스 허브의 플랜트 파워 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000517", "queryText": "애월본점 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000518", "queryText": "어둡고 칙칙한 다크 모공을 즉각적으로 개선하는 세럼", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000519", "queryText": "어려운 벽돌책? 그냥 읽어봐도 괜찮다 『살면서 한번은 벽돌책』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000520", "queryText": "어린 왕자’의 영감이 된 곳, 산타아나 화산 트레킹 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000521", "queryText": "에너지가 부족할 때, 단맛", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000522", "queryText": "에덴파라다이스호텔 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000523", "queryText": "에스토니아 사아레마에서 | 북유럽 가족의 소박하고 단출한 삶 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000524", "queryText": "에피세리 콜라쥬 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000525", "queryText": "엘살바도르 국경을 넘을 수 있을까", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000526", "queryText": "여름 제주’를 즐기는 방법 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000527", "queryText": "여성스럽고 슬림하게 … 하이라이즈 데님", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000528", "queryText": "여행객을 위한 풍성한 할인 혜택", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000529", "queryText": "역동적인 동해와 신비로운 정선 정선", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000530", "queryText": "역삼점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000531", "queryText": "연민’의 감정, 심리적 안녕감이 긍정적 관계를 만든다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000532", "queryText": "연방준비제도 & 지역 12개 연방준비은행’ 이중 시스템 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000533", "queryText": "열대야 식히는 속초의 밤바다 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000534", "queryText": "엿듣기만으로도 단어 학습 가능해", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000535", "queryText": "영덕 여행 정보 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000536", "queryText": "영양소의 균형이 깨지면, 짠맛", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000537", "queryText": "영업장은 위생·안전 확보에 만전 기해야 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000538", "queryText": "영업장의 동물등록 의무화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000539", "queryText": "영월로 떠나는 인문학 여행 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000540", "queryText": "영험한 산의 기운을 받으려면, 관악산 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000541", "queryText": "영혼까지 치유되는 다랑논과 반딧불이의 낭만 쿠마 켄고 작품 속에서의 하룻밤, 카이 유후인 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000542", "queryText": "영화가 된 탈레반 탈출기 ‘카불: 13일의 밤 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000543", "queryText": "영화 ‘도쿄이야기’의 그 곳...오노미치 사찰과 문학의 고장...유서 깊은 항구 마 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000544", "queryText": "영화로 일깨우는 일상의 감각 『영화에 관하여』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000545", "queryText": "예술과 신앙이 깃든 공간들 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000546", "queryText": "옛 절터에서 느끼는 감흥 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000547", "queryText": "오뎅식당 남양주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000548", "queryText": "오스만 제국 시대의 흔적이 그대로, 올드바자르 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000549", "queryText": "오스카 휩쓴 ‘케데헌’…외신들 “글로벌 ‘케데헌’ 현상” BBC “K-팝 넘어 K-에브리싱 시대", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000550", "queryText": "오야짬뽕 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000551", "queryText": "오이너구리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000552", "queryText": "오프라인 공간에서 소비한 뒤, 온라인으로 경험을 확산시키다 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000553", "queryText": "오해 줄이고 편의 알리는 홍보 필요", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000554", "queryText": "옥돔식당 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000555", "queryText": "옥동식 용산구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000556", "queryText": "옥수점 한남동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000557", "queryText": "온6.5 북촌", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000558", "queryText": "옹기마을에서 즐기는 전통 축제", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000559", "queryText": "와이낫 한남동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000560", "queryText": "왕릉 거닐며 만끽하는 6월 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000561", "queryText": "외계인, 외계 문명은 분명히 있다? 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000562", "queryText": "외계 존재를 확인할 수 없는 이유? 우주는 너무 넓다! 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000563", "queryText": "요새와 둥지로 표현되는 해방공간 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000564", "queryText": "욕심이 하나 생겼슈. 이 마을서 외로운 사람 없는 거 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000565", "queryText": "우리 모두가 아주 조금씩 달라지고 있다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000566", "queryText": "우아한 플로럴 향의 핸드 & 보디 케어 리추얼 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000567", "queryText": "우주에서 인류가 식량을 자급자족하려면 『우주 농업』 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000568", "queryText": "울진 여행 정보 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000569", "queryText": "원주: 겨울 사찰의 아늑함과 고요", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000570", "queryText": "웨이팅은 욕망의 또 다른 표현 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000571", "queryText": "웰니스 여행지로 떠오르는 대만 핑둥 뚜벅 뚜벅 걸으며 즐기는 웰니스 트레킹 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000572", "queryText": "유럽 Z세대 ‘혼밥’이 늘고 있다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000573", "queryText": "육개옥 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000574", "queryText": "은퇴 봉사견 입양 혜택 확대", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000575", "queryText": "음식점 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000576", "queryText": "의도치 않은, 예상 못한 콘텐츠의 발견이 더 즐겁다 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000577", "queryText": "이건 꼭 맛봐야 해” • 현지인이 추천하는 가고시마 도심 맛집 • 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000578", "queryText": "이그니 용산구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000579", "queryText": "이른 아침의 주문진항 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000580", "queryText": "이번엔 록(ROCK)이다!” 얼터너티브에 펑크까지 시", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000581", "queryText": "이점 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000582", "queryText": "이탈리아 향수의 우아함을 현대적", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000583", "queryText": "인구 구조와 생활 환경에 적합한 나라, 일본 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000584", "queryText": "인도 타르 사막에서 | 황무지에 핀 꽃을 보게 될 줄이야 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000585", "queryText": "인지기능 검사로 조기 발견 가능해 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000586", "queryText": "일본의 활기 찬 온천 축제 문화를 원한다면? 온천 요양 밴드의 공연을 직관하다, 카이 벳푸 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000587", "queryText": "일상을 지배하는 크고 작은 편향 『AI조차 편향에서 벗어나지 못한다』 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000588", "queryText": "일식당 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000589", "queryText": "일죽점 용인", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000590", "queryText": "읽는다’는 행위 자체가 콘텐츠가 되다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000591", "queryText": "입가 주름은 골다공증 영향일 수 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000592", "queryText": "입술 선을 자연스럽게, 누디 오버립", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000593", "queryText": "자연스러운 광채를 유지하는 프라이머", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000594", "queryText": "자연스럽고 은은하게 빛나는 생기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000595", "queryText": "자유자재로 입고 연출하는 크롭 & 쇼트 재킷", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000596", "queryText": "잔잔하게 마음을 어루만지는 편지 『악수도 없이 헤어졌다』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000597", "queryText": "잠든 사이 피부의 빛을 깨우는 오버나이트 마스크", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000598", "queryText": "장난감 이름 1,022개 외우는 개도 있어", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000599", "queryText": "장미가 수놓는 5월 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000600", "queryText": "장수에서 논개를 다시 읽다 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000601", "queryText": "장수 여행 정보 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000602", "queryText": "장장 18시간의 이동 끝에 닿은 파나마시티 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000603", "queryText": "장점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000604", "queryText": "장진 “신구 선생님의 깊이가 더해져 좋은 코미디가 되지 않을까 기대", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000605", "queryText": "장항준, 최대한 배우들을 잘 살려주게 찍어 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000606", "queryText": "재즈 장르 최초 머큐리상 수상 10월 8일 예스24 라이브홀 공연 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000607", "queryText": "전국 10개 도시 ‘대한민국 밤밤 페스타 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000608", "queryText": "전남 여행 정보 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000609", "queryText": "전문점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000610", "queryText": "전쟁은 어떻게 시스템이 됐나 『미국은 왜 전쟁을 멈추지 못하는가』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000611", "queryText": "전쟁터에서 탄생한 성형외과 『얼굴 만들기』 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000612", "queryText": "전환점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000613", "queryText": "젊음과 광채의 근본을 다각도로 케어하는 제품", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000614", "queryText": "점심값을 아껴라! ‘거지맵’ 돌풍 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000615", "queryText": "점프, 혈류 촉진하고 골밀도 높인다 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000616", "queryText": "접었다 폈다 자유롭게! 유니크한 디자인의 폴더블 백", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000617", "queryText": "정원이 놀이터가 되다! 순천만국가정원 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000618", "queryText": "정육식당 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000619", "queryText": "정점 중국", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000620", "queryText": "제주도 녹차잎의 진정과 영양, 말차 샴푸 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000621", "queryText": "제주 말차와 병풀로 깨끗하고 매끈하게 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000622", "queryText": "제주산 말차의 산뜻한 사용감과 수딩광 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000623", "queryText": "제주 세계문화유산 체험 예약 정선", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000624", "queryText": "제주 여행 정보 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000625", "queryText": "제주올레, 4월 ‘길 위의 리더십’ 참가자 모집 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000626", "queryText": "제주·일본 근거리 여행에서 맛보는 스토리텔링 미식 체험 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000627", "queryText": "젠지미(Gen Z美) 장착한 걸그룹 키키, 미니 앨범 발매 망상도 계획이 되면 돼! [Delulu Pack", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000628", "queryText": "조계산 보리밥 원조집", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000629", "queryText": "조금 사용하다 중고로 팔아도 손해 보지 않는다! 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000630", "queryText": "조명을 받은 듯 환하고 선명한 눈매 완성", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000631", "queryText": "조선시대 명절로 떠나는 타임머신, 순천 낙안읍성 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000632", "queryText": "조선의 빛이 되어라, 조양회관 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000633", "queryText": "조선팰리스 이타닉 가든 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000634", "queryText": "조선호텔 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000635", "queryText": "조선호텔앤리조트 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000636", "queryText": "조양방직 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000637", "queryText": "조지아 메스티아에서 | 추위를 잊게 해준 노부부의 너른 품 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000638", "queryText": "좋은 것이 늘 좋지만은 않은 이유", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000639", "queryText": "죠난점 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000640", "queryText": "주식시장으로 몰리는 20대 여성 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000641", "queryText": "중국 태평천국의 거대 서사 『천국의 가을』 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000642", "queryText": "중세의 보석이라 불리는 해안 도시, 코토르(Kotor", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000643", "queryText": "중식당 경리단길", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000644", "queryText": "중점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000645", "queryText": "쥬에 한남 용산구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000646", "queryText": "즉시 누리는 혜택이 가입률 높여 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000647", "queryText": "지각과 인식의 오류 “보이는 것이 전부가 아니다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000648", "queryText": "지금 바로 실천하는 셀프 두피 마사지", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000649", "queryText": "지리산 둘레길 여행 정보 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000650", "queryText": "지리산이 숨겨놓은 원시의 숲 뱀사골과 실상사의 보물들 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000651", "queryText": "지미추 신제품 ‘아이 원추 위드 러브", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000652", "queryText": "지점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000653", "queryText": "지치고 피곤할 때, 신맛", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000654", "queryText": "지코 ‘2026 ZICO LIVE: HONG KONG HIGHWAY’ 개최 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000655", "queryText": "직면의 순간, 나아갈 동력이 되다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000656", "queryText": "직장인 ‘안정감’ > 플랫폼 노동 ‘불안정성 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000657", "queryText": "진골목식당 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000658", "queryText": "진료비 부가세 면제 범위 확대", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000659", "queryText": "진분홍 꽃천지에서 봄", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000660", "queryText": "진짜 도파민’ 채우는 일상 속 실천들", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000661", "queryText": "집단지능에서 해답을 찾다 『초연결 지능』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000662", "queryText": "차인표, 오만석, 연정훈이 선택한 작품은? 아카데미 각본상 수상 명작…연극 ‘죽은 시인의 사회 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000663", "queryText": "찰리 푸스, 정규 4집 [Whatever’s Clever!] 북미·유럽·영국 월드투어, 오는 4월 22일 시작", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000664", "queryText": "책과 예술이 머무는 고요한 서재 파주 모티프원&프레농 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000665", "queryText": "처벌보다 예방에 무게 싣는다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000666", "queryText": "천 리 물길의 첫 방울 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000667", "queryText": "천리포수목원의 화려한 봄 축제 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000668", "queryText": "천연 살균제 피톤치드가 면역력 높여", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000669", "queryText": "천재 피아니스트의 무대공포증 이면 『글렌 굴드: 피아니즘의 황홀경』 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000670", "queryText": "천천히 깊게 호흡하면 산소량 늘어 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000671", "queryText": "천천히 쓰며 생각을 깊게 만드는 시간 『사유의 문장, 영어 필사 100일』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000672", "queryText": "철도, 관광지, 학교, 행사, 음악회 등 폭염에 멈춰선 EU 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000673", "queryText": "철원: 겨울 한탄강의 비경, 철원 한탄강 물윗길", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000674", "queryText": "첫 번째 목적지, 화산에 둘러싸인 안티과", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000675", "queryText": "청담점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000676", "queryText": "청정 원시림의 숨결을 걷다, 인제 아침가리계곡 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000677", "queryText": "체크아웃 후 종일 수영 가능…”우리 애가 좋아해요” 제주도 숙박권 주는 ‘효(孝)캉스’까지 풀(pool)캉스부터 무료 인원 추가까지 풀(full)캉스! 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000678", "queryText": "초대하고, 받는 이 모두 부담인 ‘청모 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000679", "queryText": "초록의 터널을 지나 철학자가 되는 시간 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000680", "queryText": "초여름의 싱그러움 속으로 띄우는 첫 발걸음 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000681", "queryText": "초점", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000682", "queryText": "최고의 해변 갖춘 면세 파라다이스...말레이시아 랑카위", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000683", "queryText": "최신효과의 힘 ‘이 정도면 꽤 괜찮은 새해의 시작이야", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000684", "queryText": "추상적인 듯 추상적이지 않은 시간 추적자, 포털을 그리다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000685", "queryText": "추어탕 한 그릇이 남긴 온기 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000686", "queryText": "축의금 대세는? 평균 11만 7,000원 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000687", "queryText": "출발점", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000688", "queryText": "춤추고 노래하는 우리 집 멍냥 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000689", "queryText": "충남도, 숙박세일 페스타…할인쿠폰 선착순 제공", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000690", "queryText": "충남 아산 신정관온천탕 세종", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000691", "queryText": "충북 제천 충주호 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000692", "queryText": "치매를 의심해 볼 만한 이상 행동들 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000693", "queryText": "칼국수식당 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000694", "queryText": "캐릭터 IP와 결합한 체험형 호캉스 ‘나만의 정원’ 만드는 온라인 체험까지 확장 오픈키친·풀사이드 다이닝 등 가족 각자 취향 맞춘 미식 경험 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000695", "queryText": "커피 믹스 속 논란의 주역들", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000696", "queryText": "커피 한 잔의 계보...박이추 커피·테라로사 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000697", "queryText": "컨딩국가공원과 솽류 국가 삼림 유원지 인기 북부 산악 지역 걸으며 즐기는 인문학 여행 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000698", "queryText": "컨실러의 강력한 커버력으로 잡티와 쉐이딩", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000699", "queryText": "컬러·케어·보호를 한 번에 3-in-1", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000700", "queryText": "콜라겐 리뉴 앰플 핵심 성분을 단 한 장에 담은 마스크", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000701", "queryText": "타인 대하듯 나에게도 조금 더 너그러워지자 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000702", "queryText": "탄력 보습을 채우는 저속노화 케어 제품", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000703", "queryText": "태백 여행 정보 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000704", "queryText": "태안 일주일 살기 참가자 모집 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000705", "queryText": "테마카페 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000706", "queryText": "테크놀로지의 발전이 리커머스 트렌드를 확산시키다 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000707", "queryText": "토우베 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000708", "queryText": "통영 여행 정보 충청", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000709", "queryText": "투명하게 빛나는 스틱 하이라이터", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000710", "queryText": "특이점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000711", "queryText": "팀 발매곡 기준 18번째 1억 스트리밍 곡 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000712", "queryText": "파스티피쵸 북촌", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000713", "queryText": "파주 여행 정보 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000714", "queryText": "판교장어타운 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000715", "queryText": "판매점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000716", "queryText": "팔향 경리단길", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000717", "queryText": "팝마트 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000718", "queryText": "팬케이크 오리지널 스토리 한남동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000719", "queryText": "팬톤은 예측 아닌 실제 일어나는 현상 반영” “클라우드 댄서, 단순 흰색 아닌 연결성 지녀 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000720", "queryText": "퍼스트맨스튜디오 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000721", "queryText": "페르멘토 한남 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000722", "queryText": "페이즐리 패턴의 벨벳 아우터", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000723", "queryText": "펜디가 표현하는 로마의 해질녘 순간 ‘소니 도로", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000724", "queryText": "펜디의 아이코닉한 실루엣과 데님의 자유로움", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000725", "queryText": "펫 로봇이 영상 일기 만들어 준다 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000726", "queryText": "편안하지만 갖춰 입은 분위기, 롱 스커트", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000727", "queryText": "편의점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000728", "queryText": "편집자들이 멱살 잡고 끌어올린 환갑 출판사 매출 해외문학팀 편집자들은 왜 유튜버가 되었나 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000729", "queryText": "평범한 어느 오후의 감각 『오후의 마지막 잔디』 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000730", "queryText": "평생 사랑을 실천한 테레사 수녀의 고향 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000731", "queryText": "포천 여행 정보 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000732", "queryText": "폭염중대경보’로 무더위 단계 경신 한반", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000733", "queryText": "푸른 초원 위 뛰어노는 말, 이국적인 풍경 전주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000734", "queryText": "푸푸사(pupusa)의 원조국, 엘살바도르의 환영식 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000735", "queryText": "프랑스의 ‘흡연 휴식 비용’ 연 8,700억 원 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000736", "queryText": "플랫폼 경제, 노동시장 구조를 변화시키는 요인 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000737", "queryText": "피로 높이는 저녁 코르티솔 억제법", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000738", "queryText": "피부 미용 이상의 내공의 빛 … 마음의 밭을 가꾸다", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000739", "queryText": "피아노 대신 기타 들어...1977년 곡 ‘어디쯤 가고 있을까’ 리메이크 2016년 앨범 「50」 이후 첫 신보…전국투어도 성료 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000740", "queryText": "피카Fika’…사람들과 소통하는 시간 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000741", "queryText": "핀치브런치바 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000742", "queryText": "필코노미 시대 질문은, ‘어떤 것이 더 나다운가? 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000743", "queryText": "필코노미의 출발은 경험에서 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000744", "queryText": "필터 버블’ & ‘에코 체임버’ 효과 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000745", "queryText": "핑둥 자전거 여행 1번지 다펑완 두 바퀴로 만나는 아름다운 만의 풍경", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000746", "queryText": "하나의 노선, 여러 번 찾게 되는 느린 여행", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000747", "queryText": "하루의 시작과 끝, 세안 후에도 촉촉하게 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000748", "queryText": "하이킹 문화 등산, 이제 ‘소원 맛집’ 웨이팅 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000749", "queryText": "한계점 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000750", "queryText": "한국 20~40대, 대장암 발생률 증가하는 이유는? 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000751", "queryText": "한국과 영국을 직항으로 연결하는 유일한 영국 국적기 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000752", "queryText": "한국 무용이 순수 작품으로 세상에 인정받는 계기 된 것 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000753", "queryText": "한국에서 만나보는 도전적이고 신선한 오페라 무대 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000754", "queryText": "한국총판대리점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000755", "queryText": "한국 최초 피아노가 건너온 나루터 대구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000756", "queryText": "한국·프랑스 6인의 아티스트가 만나는 소리 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000757", "queryText": "한 권으로 끝내는 와인 공부 『와인족보』", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000758", "queryText": "한남점 역삼동", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000759", "queryText": "한식당 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000760", "queryText": "한적한, 그러나 특별한 울친(Ulcinj)이 선사하는 완벽한 휴식", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000761", "queryText": "한탄 8경을 따라가다 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000762", "queryText": "한화리조트 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000763", "queryText": "해발 700m에서 만끽하는 시원한 여름 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000764", "queryText": "해방공간 기념비’ 관통과 순환, 포용의 메시지 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000765", "queryText": "해비치호텔앤드리조트 제주", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000766", "queryText": "향기가 필요한 순간 촉촉함도 함께 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000767", "queryText": "허니콤의 구조적 완벽함을 자랑하는 비 드 쇼메 이어링", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000768", "queryText": "허름한 탁자 위에서 완성되는 미각의 위로 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000769", "queryText": "허브와 예술로 더 향기로운 봄 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000770", "queryText": "헌화로, 파도가 길 위로 밀려드는 곳 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000771", "queryText": "헝춘 반도에서 시작되는 해안선 여행", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000772", "queryText": "혀, 입, 목 운동으로 기도 근육 강화해야 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000773", "queryText": "현대백화점 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000774", "queryText": "현대아울렛 파리", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000775", "queryText": "혈당 잡는 골든타임, 식후 15분 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000776", "queryText": "혈당 잡는 저강도 하체 운동법 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000777", "queryText": "호남선 열차 타고 템플스테 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000778", "queryText": "호시노리조트 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000779", "queryText": "호젓한 고원도시에서의 낭 서울", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000780", "queryText": "호텔스닷컴 “가정의 달, Z세대 주도하는 체험형 여행 뜬다” 5월, 도쿄·뉴욕·상하이로 SNS 기반 체험형 가족 여행 떠나 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000781", "queryText": "호텔앤리조트 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000782", "queryText": "호텔 전역서 아미(BTS 팬명)들에게 몰입형 ‘팬캉스’를 제공하다 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000783", "queryText": "혼네 10주년 기념 내한공연 7월 16~18일 개최 10주년 앨범 [HONNE–10] 5월 발매", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000784", "queryText": "혼돈 용산구", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000785", "queryText": "홀로코스트와 요새, 작은 숨결이 만드는 큰 울림 대전", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000786", "queryText": "홈카페 경기도 고양", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000787", "queryText": "홍대점 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000788", "queryText": "화석연료 사용’이 불러온 기후적 재앙 강릉", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000789", "queryText": "화캉스’ … 업무와 일상의 혼재에 대한 전략적 대응 니스", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000790", "queryText": "확장되는 ‘팬덤 관광’…요트투어 등 체류형 관광 트렌드 확산 경기", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000791", "queryText": "활력 높이는 아침 코르티솔 촉진법", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000792", "queryText": "활화산 직관 명당, 참억새 들판 속 노천탕 파노라마 전망과 즐기는 반주, 카이 기리시마 일본", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000793", "queryText": "회전율과 체류 시간 동시에 높이는 알고리즘 강화", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000794", "queryText": "휴대폰 화면 밝기 조절부터 시작 … 20분 넘지 않아야", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}
+{"queryId": "provider_dry_000795", "queryText": "흑두루미와 함께하는 설 연휴, 순천만습지 전남", "entityType": "VENUE", "requestedFields": ["id", "displayName", "formattedAddress"], "executed": false}

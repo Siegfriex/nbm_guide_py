@@ -1,0 +1,12 @@
+{
+  "benchmarkArticleCount": 30,
+  "lifeCount": 20,
+  "cultureCount": 10,
+  "articleIdUnique": true,
+  "manifestSha256": "cdbe6c921a202c54eccc40500bc69433cfd17289593062d9c5efc38535513614",
+  "goldArticleSubsetOfBenchmark": true,
+  "fullCorpusRows": 2901,
+  "architectureReportSha256": "966a4d949af87ca7d45b6e0ca8bb671dd8ea75e0c984543baf416b2598c7059b",
+  "circularLeakageEvidence": false,
+  "verdict": "VERIFIED"
+}

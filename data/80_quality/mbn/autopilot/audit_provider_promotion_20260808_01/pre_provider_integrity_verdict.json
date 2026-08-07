@@ -1,0 +1,12 @@
+{
+  "auditRunId": "audit_provider_promotion_20260808_01",
+  "verdict": "PROVIDER_PROMOTION_SAFETY_FAIL",
+  "preProviderDecision": "NOT_READY",
+  "preEmbeddingDecision": "PRESERVED",
+  "findings": [
+    "provider_request_drafts_verified.jsonl is MISSING; queue/request-draft parity is not identifiable.",
+    "Priority P0/P1/P2 semantics are implemented in code but have no separate configuration contract."
+  ],
+  "unsafeQueryReadyCount": 196,
+  "providerExecutionCount": 0
+}

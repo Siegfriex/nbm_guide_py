@@ -1,0 +1,19 @@
+{
+  "labelAuthority": "AI_MULTI_AGENT_SILVER",
+  "humanGoldAvailable": false,
+  "aiSilverAvailable": true,
+  "silverRuleDecision": "SILVER_RULE_STOP_CONFIRMED",
+  "humanGoldBasedDecisionAvailability": "INSUFFICIENT_EVIDENCE_NO_VERDICT",
+  "checks": {
+    "silverMappablePrecisionAtLeast085": false,
+    "negativeControlPassRateEquals100": true,
+    "highConfidenceFalsePositiveCountEquals0": false,
+    "evidenceCoverageEquals100": true,
+    "spanBoundarySafe": true
+  },
+  "ruleVersion": "v4_context_gate_score_rebalance",
+  "reason": "At least one declared acceptance check fails under AI Silver agreement; no Human Gold is available.",
+  "providerCalls": 0,
+  "coordinatesGenerated": 0,
+  "queryReadyCount": 0
+}

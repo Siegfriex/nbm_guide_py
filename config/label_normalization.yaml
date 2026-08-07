@@ -5,12 +5,20 @@
 # explicit allowlist of aliases. No blanket whitespace stripping, casing
 # changes, or fuzzy matching is applied — every merge must be named here.
 
-version: label_normalization@1
+version: label_normalization@2
 
 # Explicit alias pairs, observed directly in the 2026-01-01..2026-08-07 life
 # section survey: a spacing-only duplicate of the AI weather-caster corner.
+#
+# The culture-section survey (added under the MBN LOCAL DATA AUTOPILOT task)
+# shows the same human-hand-typed-tag drift: spacing/casing duplicates of the
+# same corner. Same rule as life — named explicitly, no blanket normalization.
 aliases:
   "AI 기상캐스터": "AI기상캐스터"
+  "굿모닝 문화": "굿모닝문화"
+  "Travel NEws": "Travel News"
+  "OVERSEAS TRIP": "Overseas Trip"
+  "BOOK": "Book"
 
 # Raw labels that are NOT an editorial content taxonomy entry and must be
 # excluded from any future content-series classification, while still being

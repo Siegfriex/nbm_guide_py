@@ -1,0 +1,13 @@
+﻿ruleVersion,metric,precision,metricLabel
+v2_baseline_replay,mappableCandidatePrecision,0.2692307692307692,Mappable
+v3_area_lexicon_span_boundary,mappableCandidatePrecision,0.28,Mappable
+v4_context_gate_score_rebalance,mappableCandidatePrecision,0.28,Mappable
+v2_baseline_replay,areaPrecision,0.030716723549488054,AREA
+v3_area_lexicon_span_boundary,areaPrecision,0.7258064516129032,AREA
+v4_context_gate_score_rebalance,areaPrecision,0.7258064516129032,AREA
+v2_baseline_replay,venuePrecision,0.2692307692307692,VENUE
+v3_area_lexicon_span_boundary,venuePrecision,0.28,VENUE
+v4_context_gate_score_rebalance,venuePrecision,0.28,VENUE
+v2_baseline_replay,eventPrecision,0.0,EVENT
+v3_area_lexicon_span_boundary,eventPrecision,0.0,EVENT
+v4_context_gate_score_rebalance,eventPrecision,0.0,EVENT

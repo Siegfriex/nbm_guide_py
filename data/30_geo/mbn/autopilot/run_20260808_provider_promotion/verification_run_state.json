@@ -1,0 +1,9 @@
+{
+  "runId": "run_20260808_provider_promotion",
+  "stage": "COMPLETE",
+  "generatedAt": "2026-08-07T16:57:42.840314+00:00",
+  "queryReady": 270,
+  "verdict": "PRE_PROVIDER_READY",
+  "providerCalls": 0,
+  "embeddingCalls": 0
+}

@@ -1,0 +1,14 @@
+ruleVersion: culture_key_rules_v3_area_lexicon_span_boundary
+description: AREA suffix regex removed; AREA now emitted only via exact/alias lookup
+  against config/geo/admin_regions_kr_v1.yaml. VENUE/PLACE_POI candidates gain spanBoundaryValid
+  (must end at whitespace/punctuation/postposition) and a denylist for inflected false
+  forms (점점/먹어/했던/이다/으로/에서).
+extractionVersion: culture_key_rules_v3_area_lexicon_span_boundary@1
+adminLexiconVersion: admin_regions_kr_v1
+adminLexiconSha256: bbbf583e081c5020ed0e28fa37f53ede845e002aa14529072b233fb3e1841951
+scoreWeights:
+  heading: 0.35
+  context: 0.25
+  pattern: 0.2
+  hashtag: 0.1
+  label: 0.1

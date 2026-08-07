@@ -1,0 +1,106 @@
+{
+  "runId": "pilot_20260807T121211917544+0000",
+  "artifacts": [
+    {
+      "artifact": "pilot_article_body",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/pilot/pilot_article_body.parquet",
+      "rows": 20,
+      "sha256": "20edcfd604fad8d169d20465ebab76d06481d5dec7dcf62651b3cda6060afb8c",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_article_body_blocks",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/pilot/pilot_article_body_blocks.parquet",
+      "rows": 372,
+      "sha256": "344ed0f17c65422e03dcb34cfb7305a16b4503089914c1d07ea385eb04544b58",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_author_metadata",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/pilot/pilot_author_metadata.parquet",
+      "rows": 20,
+      "sha256": "5b5a5337a82bfebb22246fc27eb8a4197bb7f618d056fb15edf206a3fe3e4914",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_parse_failures",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/pilot/pilot_parse_failures.parquet",
+      "rows": 0,
+      "sha256": "6e85c77a468db51d698d3274bd2f252ad97dce8c927c64c903ecffa6249eb89e",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_map_object_drafts",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/20_processed/mbn/pilot/pilot_map_object_drafts.parquet",
+      "rows": 1,
+      "sha256": "7e891855cfa85d7c82769a1c933ee0b12e10ce43088e6cb71ea2df8b1ead6144",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_culture_key_candidates",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/30_geo/mbn/pilot/pilot_culture_key_candidates.parquet",
+      "rows": 462,
+      "sha256": "23dbc0207d6d541c5bff939b0e80e643c616380c3319c2517bd0282d9d69829f",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_article_culture_entity_relation",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/30_geo/mbn/pilot/pilot_article_culture_entity_relation.parquet",
+      "rows": 95,
+      "sha256": "dd97a84d1f02eb95325a66d6225aa7eaa419c0e384c93d1526d634730f496301",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_related_article_candidates",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/50_recommendation/mbn/pilot/pilot_related_article_candidates.parquet",
+      "rows": 11,
+      "sha256": "114141ba8629c712552506440c5d877b8712689e9f2565d9336edcad167a7136",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_provider_query_queue",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/10_interim/mbn/pilot/pilot_provider_query_queue.parquet",
+      "rows": 1,
+      "sha256": "999eb451051999dc15b36663b62b3c452b1f53651e338929f11e91dd49571d9c",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_culture_key_gold",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/30_geo/mbn/pilot/pilot_culture_key_gold.csv",
+      "rows": null,
+      "bytes": 2956,
+      "sha256": "544c7d95b51a561c360491d0f1c5ad5bcfb9a3057f4fda13602621a7321005f2",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    },
+    {
+      "artifact": "pilot_entity_resolution_gold",
+      "path": "/home/sieg/projects-wsl/mbN_GUIDE_PY/mbN_GUIDE/data/30_geo/mbn/pilot/pilot_entity_resolution_gold.csv",
+      "rows": null,
+      "bytes": 141,
+      "sha256": "99409ca559b6224c11f7c25c8e065ace52fff322145362dfdf2f69d9c1b10a42",
+      "schemaVersion": "pilot@1",
+      "createdAt": "2026-08-07T12:12:11.917544+00:00",
+      "runId": "pilot_20260807T121211917544+0000"
+    }
+  ]
+}

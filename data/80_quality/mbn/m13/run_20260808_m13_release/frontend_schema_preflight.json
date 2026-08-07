@@ -1,0 +1,23 @@
+{
+  "buildStatus": "M13_RELEASE_BLOCKED",
+  "sourceCommit": "afe4d570cea3aa17ac05fe98e85cf5cc0a6a8439",
+  "sourceArticles": 461,
+  "canonicalPlaces": 25,
+  "cultureEvents": 7,
+  "m12Recommendations": 7522,
+  "projectedArticles": 0,
+  "projectedPlaces": 0,
+  "projectedEvents": 0,
+  "projectedRecommendations": 0,
+  "contractBlockers": [
+    "PLACE_CATEGORY_CONTRACT_GAP"
+  ],
+  "contractWarnings": [
+    "EVENT_FRONTEND_SCHEMA_GAP",
+    "NO_CANONICAL_STORY_BUNDLE",
+    "ARTICLE_RECOMMENDATION_CONTRACT_GAP"
+  ],
+  "secretLeakCount": 0,
+  "m14ValidationStatus": "PENDING",
+  "frontendReady": "NOT_DECLARED"
+}

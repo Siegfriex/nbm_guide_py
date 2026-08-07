@@ -1,0 +1,167 @@
+{
+  "runId": "run_20260808_pre_api",
+  "role": "CONFLICT_ADJUDICATOR",
+  "promptVersion": "conflict_adjudicator@1",
+  "items": [
+    {
+      "candidateKey": "5167948|39|칸하이 미술관",
+      "decision": "CORRECT",
+      "correctedMentionText": "칸하이 미술관",
+      "correctedNormalizedMention": "칸하이 미술관",
+      "correctedKeyType": "PLACE_POI",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": true,
+      "reasonCode": "LITERAL_NAMED_MUSEUM_POI"
+    },
+    {
+      "candidateKey": "5176810|7|우주 농업",
+      "decision": "CORRECT",
+      "correctedMentionText": "우주 농업",
+      "correctedNormalizedMention": "우주 농업",
+      "correctedKeyType": "CULTURE_TOPIC",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": false,
+      "reasonCode": "LITERAL_QUOTED_BOOK_TITLE"
+    },
+    {
+      "candidateKey": "5183296|5|광화문",
+      "decision": "CORRECT",
+      "correctedMentionText": "광화문",
+      "correctedNormalizedMention": "광화문",
+      "correctedKeyType": "PLACE_POI",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": true,
+      "reasonCode": "LITERAL_NAMED_LANDMARK_CONTEXT"
+    },
+    {
+      "candidateKey": "5184387|1|작별하지 않는다",
+      "decision": "CORRECT",
+      "correctedMentionText": "작별하지 않는다",
+      "correctedNormalizedMention": "작별하지 않는다",
+      "correctedKeyType": "CULTURE_TOPIC",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": false,
+      "reasonCode": "LITERAL_QUOTED_BOOK_TITLE"
+    },
+    {
+      "candidateKey": "5184387|1|전미도서비평가협회상",
+      "decision": "CORRECT",
+      "correctedMentionText": "전미도서비평가협회상",
+      "correctedNormalizedMention": "전미도서비평가협회상",
+      "correctedKeyType": "EVENT",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": false,
+      "reasonCode": "LITERAL_AWARD_EVENT"
+    },
+    {
+      "candidateKey": "5187391|4|ICU, 희망의 기록",
+      "decision": "CORRECT",
+      "correctedMentionText": "ICU, 희망의 기록",
+      "correctedNormalizedMention": "ICU, 희망의 기록",
+      "correctedKeyType": "CULTURE_TOPIC",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": false,
+      "reasonCode": "LITERAL_QUOTED_BOOK_TITLE"
+    },
+    {
+      "candidateKey": "5187832|8|더케이부산병원",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_NAMED_INSTITUTION_MAJORITY_VENUE"
+    },
+    {
+      "candidateKey": "5191853|2|룸 포 원더: 상상의 문을 열다",
+      "decision": "CORRECT",
+      "correctedMentionText": "룸 포 원더: 상상의 문을 열다",
+      "correctedNormalizedMention": "룸 포 원더: 상상의 문을 열다",
+      "correctedKeyType": "EVENT",
+      "correctedShouldResolve": true,
+      "correctedShouldMap": false,
+      "reasonCode": "LITERAL_EXHIBITION_EVENT"
+    },
+    {
+      "candidateKey": "5191853|11|그라운드시소 이스트",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_EXPLICIT_VENUE_MAJORITY"
+    },
+    {
+      "candidateKey": "5194024|12|충무아트센터",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_EXPLICIT_VENUE_MAJORITY"
+    },
+    {
+      "candidateKey": "5200560|11|알리페이",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_NAMED_BRAND_MAJORITY"
+    },
+    {
+      "candidateKey": "5200560|11|위챗페이",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_NAMED_BRAND_MAJORITY"
+    },
+    {
+      "candidateKey": "5206928|4|렛츠런팜",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_TRAVEL_DESTINATION_POI_MAJORITY"
+    },
+    {
+      "candidateKey": "5206928|7|고원힐링캠핑장",
+      "decision": "CONFIRM",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "LITERAL_RECREATION_PLACE_POI_MAJORITY"
+    },
+    {
+      "candidateKey": "5208065|1|롯데백화점 본점",
+      "decision": "ABSTAIN",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "UNRESOLVED_VENUE_PLACE_POI_CORRECTION_CONFLICT"
+    },
+    {
+      "candidateKey": "5208065|4|신세계백화점 본점",
+      "decision": "ABSTAIN",
+      "correctedMentionText": null,
+      "correctedNormalizedMention": null,
+      "correctedKeyType": null,
+      "correctedShouldResolve": null,
+      "correctedShouldMap": null,
+      "reasonCode": "UNRESOLVED_VENUE_PLACE_POI_CORRECTION_CONFLICT"
+    }
+  ]
+}

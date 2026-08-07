@@ -1,0 +1,66 @@
+entityCandidateId,entityType,verifiedCanonicalQueryName,surfaceForms,articleIds,mentionIds,regionHints,categoryHints,verificationStatus,verificationConfidence,shouldResolve,shouldMap,queryPriority,queryText,provenance,splitFromEntityCandidateId,providerStatus,decision,verificationSource,reasonCodes,verifiedEntityType,confidence,splitChildIds
+entity_000001,EVENT,강진청자축제,['강진청자축제'],['5175565'],"['rule_v4_0002556', 'rule_v4_0002560']","['대구', '전남']",['남도찰칵'],LLM_VERIFIED,0.9,True,True,P3,강진청자축제 대구,"{'sourceEntityCandidateId': 'entity_000001', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000002,EVENT,양구 곰취축제,['곰취축제'],['5193264'],['rule_v4_0001712'],['세종'],['Tour List'],LLM_CORRECTED,0.84,True,True,P3,양구 곰취축제 세종,"{'sourceEntityCandidateId': 'entity_000002', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000003,EVENT,공룡세계엑스포,['공룡세계엑스포'],['5202289'],['rule_v4_0001265'],['전남'],['Tour List'],LLM_VERIFIED,0.9,True,True,P3,공룡세계엑스포 전남,"{'sourceEntityCandidateId': 'entity_000003', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000004,EVENT,홍천강 꽁꽁축제,['꽁꽁축제'],['5167634'],"['rule_v4_0002860', 'rule_v4_0002861']",['서울'],['Tour List'],LLM_CORRECTED,0.84,True,True,P3,홍천강 꽁꽁축제 서울,"{'sourceEntityCandidateId': 'entity_000004', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000005,EVENT,담양대나무축제,['담양대나무축제'],['5190631'],['rule_v4_0001948'],['전남'],['남도마실'],LLM_VERIFIED,0.9,True,True,P3,담양대나무축제 전남,"{'sourceEntityCandidateId': 'entity_000005', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000006,EVENT,대구국제뮤지컬페스티벌,['대구국제뮤지컬페스티벌'],"['5174186', '5176813']","['rule_v4_0002458', 'rule_v4_0002593']","['니스', '대구', '정선']",['Musical'],LLM_VERIFIED,0.9,True,True,P3,대구국제뮤지컬페스티벌 니스,"{'sourceEntityCandidateId': 'entity_000006', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000007,EVENT,담양 대나무축제,['대나무축제'],['5190631'],['rule_v4_0001947'],['전남'],['남도마실'],LLM_CORRECTED,0.88,True,True,P3,담양 대나무축제 전남,"{'sourceEntityCandidateId': 'entity_000007', 'verificationSource': 'ADJUDICATOR'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000008,EVENT,대전빵축제,['대전빵축제'],['5207975'],['rule_v4_0000141'],"['경기도 고양', '고양', '대전', '대전광역시', '서울', '성수동', '수원', '정선', '한남동']",['Travel Trend'],LLM_VERIFIED,0.9,True,True,P3,대전빵축제 경기도 고양,"{'sourceEntityCandidateId': 'entity_000008', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000009,EVENT,대한민국와인축제,['대한민국와인축제'],['5197221'],['rule_v4_0001511'],"['강릉', '강화', '경기', '남양주', '서울']",['Tour List'],LLM_VERIFIED,0.9,True,True,P3,대한민국와인축제 강릉,"{'sourceEntityCandidateId': 'entity_000009', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000010,EVENT,일본 독립출판엑스포,['독립출판엑스포'],['5202713'],['rule_v4_0001241'],"['고양', '서울', '일본']",['현장M'],LLM_CORRECTED,0.84,True,True,P3,일본 독립출판엑스포 고양,"{'sourceEntityCandidateId': 'entity_000010', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000011,EVENT,럭키페스티벌,['럭키페스티벌'],['5209643'],['rule_v4_0000862'],"['서울', '일본']",['Music'],LLM_VERIFIED,0.9,True,True,P3,럭키페스티벌 서울,"{'sourceEntityCandidateId': 'entity_000011', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000012,EVENT,계족산 맨발축제,['맨발축제'],['5190167'],['rule_v4_0001971'],"['경기', '고양']",['Tour List'],LLM_CORRECTED,0.84,True,True,P3,계족산 맨발축제 경기,"{'sourceEntityCandidateId': 'entity_000012', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000013,EVENT,DMZ 피스트레인 뮤직페스티벌,['뮤직페스티벌'],['5197683'],['rule_v4_0001480'],"['경기', '니스', '서울', '일본', '파리']",['Cover Story'],LLM_CORRECTED,0.84,True,True,P3,DMZ 피스트레인 뮤직페스티벌 경기,"{'sourceEntityCandidateId': 'entity_000013', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000014-S01,EVENT,2026 카페&베이커리페어,['베이커리페어'],['5207975'],['rule_v4_0000120'],"['경기도 고양', '고양', '대전', '대전광역시', '서울', '성수동', '수원', '정선', '한남동']",['Travel Trend'],LLM_SPLIT_VERIFIED,0.93,True,True,P3,2026 카페&베이커리페어 경기도 고양,"{'sourceEntityCandidateId': 'entity_000014', 'verificationSource': 'ADJUDICATOR'}",entity_000014,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000014-S02,EVENT,2026 서울 카페& 베이커리페어 시즌1,['베이커리페어'],['5207975'],"['rule_v4_0000132', 'rule_v4_0000155', 'rule_v4_0000157']","['경기도 고양', '고양', '대전', '대전광역시', '서울', '성수동', '수원', '정선', '한남동']",['Travel Trend'],LLM_SPLIT_VERIFIED,0.93,True,True,P3,2026 서울 카페& 베이커리페어 시즌1 경기도 고양,"{'sourceEntityCandidateId': 'entity_000014', 'verificationSource': 'ADJUDICATOR'}",entity_000014,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000014-S03,EVENT,고양 카페&베이커리페어,['베이커리페어'],['5207975'],['rule_v4_0000153'],"['경기도 고양', '고양', '대전', '대전광역시', '서울', '성수동', '수원', '정선', '한남동']",['Travel Trend'],LLM_SPLIT_VERIFIED,0.93,True,True,P3,고양 카페&베이커리페어 경기도 고양,"{'sourceEntityCandidateId': 'entity_000014', 'verificationSource': 'ADJUDICATOR'}",entity_000014,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000015,EVENT,삼양검은모래축제,['삼양검은모래축제'],['5199429'],['rule_v4_0001404'],['제주'],['Tour List'],LLM_VERIFIED,0.9,True,True,P3,삼양검은모래축제 제주,"{'sourceEntityCandidateId': 'entity_000015', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000016,EVENT,강정마을 생태축제,['생태축제'],['5199429'],['rule_v4_0001403'],['제주'],['Tour List'],LLM_CORRECTED,0.84,True,True,P3,강정마을 생태축제 제주,"{'sourceEntityCandidateId': 'entity_000016', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000017-S01,EVENT,서울재즈페스티벌,['서울재즈페스티벌'],"['5197497', '5206655']","['rule_v4_0001112', 'rule_v4_0001500', 'rule_v4_0001502']","['서울', '세종', '일본', '전주', '중국']","['Cover', 'Music', '박기자 어디가']",LLM_SPLIT_VERIFIED,0.93,True,True,P3,서울재즈페스티벌 서울,"{'sourceEntityCandidateId': 'entity_000017', 'verificationSource': 'ADJUDICATOR'}",entity_000017,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000017-S02,EVENT,서울재즈페스티벌×GS아트센터 협력 공연 2026,['서울재즈페스티벌'],['5198058'],['rule_v4_0001453'],"['서울', '세종', '일본', '전주', '중국']","['Cover', 'Music', '박기자 어디가']",LLM_SPLIT_VERIFIED,0.93,True,True,P3,서울재즈페스티벌×GS아트센터 협력 공연 2026 서울,"{'sourceEntityCandidateId': 'entity_000017', 'verificationSource': 'ADJUDICATOR'}",entity_000017,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000017-S03,EVENT,서재페 앳 더 씨어터,['서울재즈페스티벌'],['5177435'],"['rule_v4_0002427', 'rule_v4_0002429']","['서울', '세종', '일본', '전주', '중국']","['Cover', 'Music', '박기자 어디가']",LLM_SPLIT_VERIFIED,0.93,True,True,P3,서재페 앳 더 씨어터 서울,"{'sourceEntityCandidateId': 'entity_000017', 'verificationSource': 'ADJUDICATOR'}",entity_000017,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000018,EVENT,선양계족산맨발축제,['선양계족산맨발축제'],['5190167'],['rule_v4_0001972'],"['경기', '고양']",['Tour List'],LLM_VERIFIED,0.9,True,True,P3,선양계족산맨발축제 경기,"{'sourceEntityCandidateId': 'entity_000018', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000019,EVENT,선양마사이마라톤,['선양마사이마라톤'],['5190167'],['rule_v4_0001973'],"['경기', '고양']",['Tour List'],LLM_VERIFIED,0.9,True,True,P3,선양마사이마라톤 경기,"{'sourceEntityCandidateId': 'entity_000019', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000020,VENUE,아시아월드엑스포,['아시아월드엑스포'],['5208146'],['rule_v4_0000982'],['일본'],['Music'],LLM_CORRECTED,0.84,True,True,P2,아시아월드엑스포 일본,"{'sourceEntityCandidateId': 'entity_000020', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000021,EVENT,싱가포르 아트북페어,['아트북페어'],['5202713'],['rule_v4_0001242'],"['고양', '서울', '일본']",['현장M'],LLM_CORRECTED,0.84,True,True,P3,싱가포르 아트북페어 고양,"{'sourceEntityCandidateId': 'entity_000021', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000022,EVENT,영덕대게축제,['영덕대게축제'],['5181536'],['rule_v4_0002322'],[],['Tour List'],LLM_VERIFIED,0.9,True,True,P3,영덕대게축제,"{'sourceEntityCandidateId': 'entity_000022', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000023,EVENT,울산옹기축제,['울산옹기축제'],['5191855'],['rule_v4_0001829'],[],['Tour List'],LLM_VERIFIED,0.9,True,True,P3,울산옹기축제,"{'sourceEntityCandidateId': 'entity_000023', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000024,EVENT,월드디제이페스티벌,['월드디제이페스티벌'],['5197683'],"['rule_v4_0001477', 'rule_v4_0001483', 'rule_v4_0001484', 'rule_v4_0001486']","['경기', '니스', '서울', '일본', '파리']",['Cover Story'],LLM_VERIFIED,0.9,True,True,P3,월드디제이페스티벌 경기,"{'sourceEntityCandidateId': 'entity_000024', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000025,EVENT,임실N장미축제,['임실N장미축제'],['5195386'],['rule_v4_0001580'],['세종'],['Tour List'],LLM_VERIFIED,0.9,True,True,P3,임실N장미축제 세종,"{'sourceEntityCandidateId': 'entity_000025', 'verificationSource': 'CONSENSUS'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000026,EVENT,삼척 장미축제,['장미축제'],['5193264'],['rule_v4_0001711'],['세종'],['Tour List'],LLM_CORRECTED,0.88,True,True,P3,삼척 장미축제 세종,"{'sourceEntityCandidateId': 'entity_000026', 'verificationSource': 'ADJUDICATOR'}",,QUERY_READY_LLM_VERIFIED,,,,,,
+entity_000038,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['GENERIC_MULTIPLE_PARKS'],,0.92,[]
+entity_000043,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['GENERIC_MULTI_INSTITUTION'],,0.92,[]
+entity_000050,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['GENERIC_SUBFACILITY'],,0.92,[]
+entity_000052,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['GENERIC_VENUE_ROOM'],,0.92,[]
+entity_000060,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['SPAN_INVALID_INCOMPLETE_NAME'],,0.92,[]
+entity_000069,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['GENERIC_SUBFACILITY'],,0.92,[]
+entity_000077,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,ADJUDICATOR,['GENERIC_UNQUALIFIED_THEATER'],,0.91,[]
+entity_000080,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['GENERIC_SUBFACILITY'],,0.92,[]
+entity_000097,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,ADJUDICATOR,['GENERIC_SUBFACILITY_NOT_INDEPENDENT_ENTITY'],,0.91,[]
+entity_000115,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['SPAN_CORRUPTION'],,0.95,[]
+entity_000118,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000119,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['PRODUCT_NOT_PLACE'],,0.99,[]
+entity_000120,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000121,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000123,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['WORK_OR_HEADLINE_NOT_ENTITY'],,0.96,[]
+entity_000124,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000125,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000126,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000127,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['HEADING_NOT_ENTITY'],,0.99,[]
+entity_000128,,,,,,,,LLM_REJECTED,,,,,,,,DO_NOT_QUERY_REJECTED,REJECT,CONSENSUS,['BOOK_NOT_PLACE'],,0.99,[]
+entity_000064,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['INSUFFICIENT_CONTEXT_PROGRAM_OR_VENUE'],,0.78,[]
+entity_000185,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['SPLIT_UNREPRESENTABLE_MEMBER_PROVENANCE'],,0.78,[]
+entity_000189,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['SPLIT_UNREPRESENTABLE_MEMBER_PROVENANCE'],,0.78,[]
+entity_000324,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['WORK_TITLE_VS_EVENT_OCCURRENCE_UNRESOLVED'],,0.74,[]
+entity_000325,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['VIRTUAL_OR_UNLOCATED_EVENT_CONTEXT'],,0.76,[]
+entity_000326,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['PERFORMANCE_LABEL_NOT_STABLE_CANONICAL_EVENT_NAME'],,0.8,[]
+entity_000328,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['OVERMERGED_BRANCHES_MEMBER_ALLOCATION_UNRESOLVED'],,0.95,[]
+entity_000437,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['COMPOSITE_HEADLINE_SPAN_CANNOT_ASSIGN_MEMBERS'],,0.96,[]
+entity_000498,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['INSUFFICIENT_CONTEXT'],,0.95,[]
+entity_000759,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['INSUFFICIENT_CONTEXT'],,0.91,[]
+entity_000762,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['INSUFFICIENT_CONTEXT'],,0.91,[]
+entity_000773,,,,,,,,LLM_ABSTAIN,,,,,,,,HOLD_ABSTAIN,ABSTAIN,ADJUDICATOR,['INSUFFICIENT_CONTEXT'],,0.91,[]
+entity_000014,,,,,,,,LLM_SPLIT_VERIFIED,,,,,,,,QUERY_READY_LLM_VERIFIED,SPLIT,ADJUDICATOR,['OVERMERGED_EVENTS'],EVENT,0.93,"['entity_000014-S01', 'entity_000014-S02', 'entity_000014-S03']"
+entity_000017,,,,,,,,LLM_SPLIT_VERIFIED,,,,,,,,QUERY_READY_LLM_VERIFIED,SPLIT,ADJUDICATOR,['BRAND_EXTENSION_DISTINCT_EVENT'],EVENT,0.93,"['entity_000017-S01', 'entity_000017-S02', 'entity_000017-S03']"
+entity_000039,,,,,,,,LLM_SPLIT_VERIFIED,,,,,,,,QUERY_READY_LLM_VERIFIED,SPLIT,ADJUDICATOR,['OVERMERGED_COUNTRY_CONTEXTS'],VENUE,0.93,"['entity_000039-S01', 'entity_000039-S02', 'entity_000039-S03']"

@@ -1,0 +1,1475 @@
+{
+  "period": {
+    "start": "2025-08-08T00:00:00+09:00",
+    "end": "2025-12-31T23:59:59+09:00"
+  },
+  "section": "life",
+  "collectionVersion": "mbn_index_collector_incremental@1",
+  "total_articles": 154,
+  "labeled_count": 64,
+  "unlabeled_count": 90,
+  "articles": [
+    {
+      "category": "life",
+      "id": "5165773",
+      "date": "2025-12-31 16:58",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] “현미는 억울하다”…몸에 좋은 현미 안심하고 먹어요",
+      "url": "https://www.mbn.co.kr/news/life/5165773"
+    },
+    {
+      "category": "life",
+      "id": "5165772",
+      "date": "2025-12-31 16:56",
+      "label": "Style",
+      "title": "[Style] 매끈 촉촉 두 마리 토끼 잡기! Winter Skincare",
+      "url": "https://www.mbn.co.kr/news/life/5165772"
+    },
+    {
+      "category": "life",
+      "id": "5165701",
+      "date": "2025-12-31 12:56",
+      "label": null,
+      "title": "'고 장제원 아들' 노엘 \"남들보다 좋은 환경이었지만…부모님께 미안\"",
+      "url": "https://www.mbn.co.kr/news/life/5165701"
+    },
+    {
+      "category": "life",
+      "id": "5165312",
+      "date": "2025-12-29 19:40",
+      "label": "Mind Note",
+      "title": "[Mind Note] 비법은 완급조절에! 내 삶의 고수되기",
+      "url": "https://www.mbn.co.kr/news/life/5165312"
+    },
+    {
+      "category": "life",
+      "id": "5164353",
+      "date": "2025-12-24 17:40",
+      "label": "Style",
+      "title": "[Style] 조금은 ‘다르게!’ 홀리데이 룩의 정석",
+      "url": "https://www.mbn.co.kr/news/life/5164353"
+    },
+    {
+      "category": "life",
+      "id": "5164352",
+      "date": "2025-12-24 17:34",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 꾸준히 읽으면 2년 더 산다…독서의 이유, 뇌의 전신 운동",
+      "url": "https://www.mbn.co.kr/news/life/5164352"
+    },
+    {
+      "category": "life",
+      "id": "5163977",
+      "date": "2025-12-23 14:31",
+      "label": null,
+      "title": "화이트 크리스마스 아니라던데…'이곳'엔 눈 온다",
+      "url": "https://www.mbn.co.kr/news/life/5163977"
+    },
+    {
+      "category": "life",
+      "id": "5163741",
+      "date": "2025-12-22 17:32",
+      "label": "Mind Note",
+      "title": "[Mind Note] 도파민이 폭발한 10km 달리기…다른 문도 한번 열어봐요",
+      "url": "https://www.mbn.co.kr/news/life/5163741"
+    },
+    {
+      "category": "life",
+      "id": "5163678",
+      "date": "2025-12-22 14:10",
+      "label": null,
+      "title": "WP \"비디오게임, 뇌 저속노화와 인지능력 향상에 효과적\"",
+      "url": "https://www.mbn.co.kr/news/life/5163678"
+    },
+    {
+      "category": "life",
+      "id": "5163499",
+      "date": "2025-12-21 17:39",
+      "label": null,
+      "title": "\"내일 출근길 두꺼운 옷 입으세요\"…아침 최저 -10도로 '뚝'",
+      "url": "https://www.mbn.co.kr/news/life/5163499"
+    },
+    {
+      "category": "life",
+      "id": "5163206",
+      "date": "2025-12-19 15:10",
+      "label": "Style",
+      "title": "[Style] 섬세하고 우아한 시그니처 디자인…Dream Jewelry",
+      "url": "https://www.mbn.co.kr/news/life/5163206"
+    },
+    {
+      "category": "life",
+      "id": "5163205",
+      "date": "2025-12-19 15:06",
+      "label": "Find Dining",
+      "title": "[Find Dining] 강화도 맛집 찾기…미식의 섬으로 떠나는 연말 여행",
+      "url": "https://www.mbn.co.kr/news/life/5163205"
+    },
+    {
+      "category": "life",
+      "id": "5163204",
+      "date": "2025-12-19 15:06",
+      "label": "Consumer News",
+      "title": "[Consumer News] “역시 명품은 오늘이 가장 싸네” 올해만 기본 서너 번 ‘가격 인상’",
+      "url": "https://www.mbn.co.kr/news/life/5163204"
+    },
+    {
+      "category": "life",
+      "id": "5163179",
+      "date": "2025-12-19 14:06",
+      "label": null,
+      "title": "내일 비 온 뒤 일요일 '강추위'…비오는 크리스마스 이브",
+      "url": "https://www.mbn.co.kr/news/life/5163179"
+    },
+    {
+      "category": "life",
+      "id": "5162757",
+      "date": "2025-12-18 08:32",
+      "label": null,
+      "title": "'소금 커피' 유행에…전문가들 심혈관계 질환 위험 경고",
+      "url": "https://www.mbn.co.kr/news/life/5162757"
+    },
+    {
+      "category": "life",
+      "id": "5162627",
+      "date": "2025-12-17 16:18",
+      "label": "Style",
+      "title": "[Style] 반짝반짝 빛나는 홀리데이 향수…Holiday Gift Selection",
+      "url": "https://www.mbn.co.kr/news/life/5162627"
+    },
+    {
+      "category": "life",
+      "id": "5162626",
+      "date": "2025-12-17 16:14",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 걱정 한 꼬집 덜어낸 라면 요리…참지 말고 건강하게 먹자",
+      "url": "https://www.mbn.co.kr/news/life/5162626"
+    },
+    {
+      "category": "life",
+      "id": "5162157",
+      "date": "2025-12-16 00:10",
+      "label": "Issue Pick",
+      "title": "[Issue Pick] 근육통·소화불량? 심근경색 전조증상!...일주일에 한 번 나를 관찰해야 하는 이유",
+      "url": "https://www.mbn.co.kr/news/life/5162157"
+    },
+    {
+      "category": "life",
+      "id": "5162060",
+      "date": "2025-12-15 16:24",
+      "label": "Mind Note",
+      "title": "[Mind Note] “지금 당장 손가락을 드세요” 외로움을 탈출하는 방법",
+      "url": "https://www.mbn.co.kr/news/life/5162060"
+    },
+    {
+      "category": "life",
+      "id": "5161676",
+      "date": "2025-12-13 11:22",
+      "label": null,
+      "title": "\"오늘 눈 많이 내려요\"…서울 등 중부내륙 대설예비특보",
+      "url": "https://www.mbn.co.kr/news/life/5161676"
+    },
+    {
+      "category": "life",
+      "id": "5161531",
+      "date": "2025-12-12 15:28",
+      "label": "Find Dining",
+      "title": "[Find Dining] 당신의 마음을 초대합니다…고마움을 담은 12월의 식탁",
+      "url": "https://www.mbn.co.kr/news/life/5161531"
+    },
+    {
+      "category": "life",
+      "id": "5161449",
+      "date": "2025-12-12 10:50",
+      "label": "Style",
+      "title": "[Style] 아주 특별한 홀리데이 컬러…Holiday Colletion",
+      "url": "https://www.mbn.co.kr/news/life/5161449"
+    },
+    {
+      "category": "life",
+      "id": "5161218",
+      "date": "2025-12-11 14:09",
+      "label": null,
+      "title": "주말에 눈 '펑펑' 온다…수도권 등 중부내륙 '대설' 예보",
+      "url": "https://www.mbn.co.kr/news/life/5161218"
+    },
+    {
+      "category": "life",
+      "id": "5160677",
+      "date": "2025-12-09 16:56",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 앉은 자세와 햄스트링…현대인의 햄스트링 주의보",
+      "url": "https://www.mbn.co.kr/news/life/5160677"
+    },
+    {
+      "category": "life",
+      "id": "5160425",
+      "date": "2025-12-08 19:30",
+      "label": null,
+      "title": "원로배우 윤일봉 별세…윤혜진 부친상·엄태웅 장인상",
+      "url": "https://www.mbn.co.kr/news/life/5160425"
+    },
+    {
+      "category": "life",
+      "id": "5160381",
+      "date": "2025-12-08 18:22",
+      "label": null,
+      "title": "“찬바람 불면 뜨거운 국물” 영혼의 치유제, 국물 맛집! [Find Dining]",
+      "url": "https://www.mbn.co.kr/news/life/5160381"
+    },
+    {
+      "category": "life",
+      "id": "5160372",
+      "date": "2025-12-08 17:59",
+      "label": "Mind Note",
+      "title": "[Mind Note] 각자의 사정이 있다 “그래, 뭔가 사정이 있었겠지!”",
+      "url": "https://www.mbn.co.kr/news/life/5160372"
+    },
+    {
+      "category": "life",
+      "id": "5159472",
+      "date": "2025-12-04 14:12",
+      "label": null,
+      "title": "“How to: Winter Styling” 따뜻하고 세련되게 겨울 아우터 입기",
+      "url": "https://www.mbn.co.kr/news/life/5159472"
+    },
+    {
+      "category": "life",
+      "id": "5159468",
+      "date": "2025-12-04 14:08",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 따뜻한 물 한 잔 뇌경색 막는다...건강 깨우는 아침 습관",
+      "url": "https://www.mbn.co.kr/news/life/5159468"
+    },
+    {
+      "category": "life",
+      "id": "5159320",
+      "date": "2025-12-03 19:53",
+      "label": null,
+      "title": "한화 하주석, 치어리더 김연정과 6일 결혼…\"나를 잡아준 사람\"",
+      "url": "https://www.mbn.co.kr/news/life/5159320"
+    },
+    {
+      "category": "life",
+      "id": "5158751",
+      "date": "2025-12-02 07:41",
+      "label": null,
+      "title": "화요일 1도 안팎 쌀쌀한 출근길…밤부터 눈 오는 곳도",
+      "url": "https://www.mbn.co.kr/news/life/5158751"
+    },
+    {
+      "category": "life",
+      "id": "5158617",
+      "date": "2025-12-01 16:30",
+      "label": null,
+      "title": "“크리스마스 일찌감치 준비하자”…‘케이크 대전’ 시작한 호텔가 [Consumer News]",
+      "url": "https://www.mbn.co.kr/news/life/5158617"
+    },
+    {
+      "category": "life",
+      "id": "5158440",
+      "date": "2025-12-01 07:53",
+      "label": null,
+      "title": "12월 첫날 출근길 기온 '뚝'…낮엔 맑음",
+      "url": "https://www.mbn.co.kr/news/life/5158440"
+    },
+    {
+      "category": "life",
+      "id": "5157501",
+      "date": "2025-11-26 18:40",
+      "label": "Style",
+      "title": "[Style] 춥고 건조한 요즘 ‘촉촉 탱글’ 케어템",
+      "url": "https://www.mbn.co.kr/news/life/5157501"
+    },
+    {
+      "category": "life",
+      "id": "5157313",
+      "date": "2025-11-26 10:08",
+      "label": null,
+      "title": "혜민원, 침향 40% 고함량에 상황버섯 발효 기술 더한 '침향단' 출시",
+      "url": "https://www.mbn.co.kr/news/life/5157313"
+    },
+    {
+      "category": "life",
+      "id": "5156835",
+      "date": "2025-11-24 16:38",
+      "label": "Find Dining",
+      "title": "[Find Dining] 가장 ‘힙한’ 아시안 푸드, 서울에서 맛보는 아시아의 맛",
+      "url": "https://www.mbn.co.kr/news/life/5156835"
+    },
+    {
+      "category": "life",
+      "id": "5156828",
+      "date": "2025-11-24 16:34",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 독감, 철통 수비하는 먹거리",
+      "url": "https://www.mbn.co.kr/news/life/5156828"
+    },
+    {
+      "category": "life",
+      "id": "5156193",
+      "date": "2025-11-21 10:53",
+      "label": null,
+      "title": "메종 르플리스, '2025 희망 나눔 바자회' 참여",
+      "url": "https://www.mbn.co.kr/news/life/5156193"
+    },
+    {
+      "category": "life",
+      "id": "5156026",
+      "date": "2025-11-20 17:00",
+      "label": "Style",
+      "title": "[Style] ‘가볍고, 세련된’ 아우터 고르기",
+      "url": "https://www.mbn.co.kr/news/life/5156026"
+    },
+    {
+      "category": "life",
+      "id": "5156005",
+      "date": "2025-11-20 16:32",
+      "label": null,
+      "title": "‘따뜻하게 건강하게 행복하게’ 우리가 포옹하는 이유 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5156005"
+    },
+    {
+      "category": "life",
+      "id": "5154743",
+      "date": "2025-11-15 13:21",
+      "label": null,
+      "title": "'2025 MBN 서울마라톤' 개최…주요 교통 통제 구간 안내",
+      "url": "https://www.mbn.co.kr/news/life/5154743"
+    },
+    {
+      "category": "life",
+      "id": "5153753",
+      "date": "2025-11-11 18:14",
+      "label": "Find Dining",
+      "title": "[Find Dining] 정갈한 일본식 1인 1상…나만을 위한 따스한 반상",
+      "url": "https://www.mbn.co.kr/news/life/5153753"
+    },
+    {
+      "category": "life",
+      "id": "5153749",
+      "date": "2025-11-11 17:58",
+      "label": null,
+      "title": "과일로 현명하게 당 충전하기 ‘약 되는 과일 섭취법’ [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5153749"
+    },
+    {
+      "category": "life",
+      "id": "5153435",
+      "date": "2025-11-10 17:26",
+      "label": "IT CITY",
+      "title": "[IT CITY] 2025 韓 게임 시장 매출 약 7.6조 원…한국 모바일 게임 시장 재도약 하나",
+      "url": "https://www.mbn.co.kr/news/life/5153435"
+    },
+    {
+      "category": "life",
+      "id": "5153400",
+      "date": "2025-11-10 15:30",
+      "label": "Mind Note",
+      "title": "[Mind Note] “당신의 심리적 안전지대는?” 심리적 안전지대에서 느끼는 이완의 힘",
+      "url": "https://www.mbn.co.kr/news/life/5153400"
+    },
+    {
+      "category": "life",
+      "id": "5153396",
+      "date": "2025-11-10 15:24",
+      "label": "Style",
+      "title": "[Style] 은은하게 반짝이는 입술…Color Glow-up",
+      "url": "https://www.mbn.co.kr/news/life/5153396"
+    },
+    {
+      "category": "life",
+      "id": "5153104",
+      "date": "2025-11-09 09:12",
+      "label": null,
+      "title": "'핑크아트페어에서 마이애미까지'...K-컬러의 철학, 세계로",
+      "url": "https://www.mbn.co.kr/news/life/5153104"
+    },
+    {
+      "category": "life",
+      "id": "5152929",
+      "date": "2025-11-07 18:08",
+      "label": null,
+      "title": "홀로그램 도시 꿈꾸는 익산 ‘2025 홀로그램 엑스포 HOLO WAVE’ 11월 20일 개막",
+      "url": "https://www.mbn.co.kr/news/life/5152929"
+    },
+    {
+      "category": "life",
+      "id": "5152783",
+      "date": "2025-11-07 10:30",
+      "label": null,
+      "title": "“수험생분들 응원합니다!” 식품업계, 수능 마케팅 본격 돌입 [Consumer News]",
+      "url": "https://www.mbn.co.kr/news/life/5152783"
+    },
+    {
+      "category": "life",
+      "id": "5152042",
+      "date": "2025-11-04 16:52",
+      "label": "Style",
+      "title": "[Style] 가을과 함께 깊어지는 향기…Season Fragrance",
+      "url": "https://www.mbn.co.kr/news/life/5152042"
+    },
+    {
+      "category": "life",
+      "id": "5152041",
+      "date": "2025-11-04 16:48",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 날씬한 외모에 그렇지 못한 체지방…마른 비만인 주목!",
+      "url": "https://www.mbn.co.kr/news/life/5152041"
+    },
+    {
+      "category": "life",
+      "id": "5151728",
+      "date": "2025-11-03 15:56",
+      "label": "Mind Note",
+      "title": "[Mind Note] “편애합시다. 우리”…내집단의 편애와 외집단",
+      "url": "https://www.mbn.co.kr/news/life/5151728"
+    },
+    {
+      "category": "life",
+      "id": "5151727",
+      "date": "2025-11-03 15:52",
+      "label": null,
+      "title": "“스트레칭 효과 제대로 보려면?” 몸 풀기의 중요성 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5151727"
+    },
+    {
+      "category": "life",
+      "id": "5151330",
+      "date": "2025-10-31 21:53",
+      "label": null,
+      "title": "LG 트윈스, 2025 한국시리즈 우승…2년 만에 패권 탈환",
+      "url": "https://www.mbn.co.kr/news/life/5151330"
+    },
+    {
+      "category": "life",
+      "id": "5151214",
+      "date": "2025-10-31 14:49",
+      "label": "남도마실",
+      "title": "[남도마실] 마법같은 국화꽃밭…함평서 '대한민국 국향대전' 열려",
+      "url": "https://www.mbn.co.kr/news/life/5151214"
+    },
+    {
+      "category": "life",
+      "id": "5151110",
+      "date": "2025-10-31 10:04",
+      "label": null,
+      "title": "쌀쌀해지자 ‘경량패딩’ 뜬다…패션업계 신제품 봇물 [Consumer News]",
+      "url": "https://www.mbn.co.kr/news/life/5151110"
+    },
+    {
+      "category": "life",
+      "id": "5150022",
+      "date": "2025-10-27 14:28",
+      "label": null,
+      "title": "‘자책왕’과 ‘자뻑왕’ 차이는 한 끗…자존감은 ‘자뻑’으로 [Mind Note]",
+      "url": "https://www.mbn.co.kr/news/life/5150022"
+    },
+    {
+      "category": "life",
+      "id": "5149772",
+      "date": "2025-10-26 13:09",
+      "label": "부고",
+      "title": "[부고] 나원재(신아일보 편집국장)씨 외조모상",
+      "url": "https://www.mbn.co.kr/news/life/5149772"
+    },
+    {
+      "category": "life",
+      "id": "5149049",
+      "date": "2025-10-22 17:36",
+      "label": "Style",
+      "title": "[Style] 생기 있고 화사한 마지막 터치 Blusher & Highlighter",
+      "url": "https://www.mbn.co.kr/news/life/5149049"
+    },
+    {
+      "category": "life",
+      "id": "5148789",
+      "date": "2025-10-21 18:13",
+      "label": null,
+      "title": "아이유·NCT 등 K-POP 무대 빛낸 ‘K-응원봉’ 문화예술상 수상",
+      "url": "https://www.mbn.co.kr/news/life/5148789"
+    },
+    {
+      "category": "life",
+      "id": "5148711",
+      "date": "2025-10-21 14:24",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 뜨거운 말차 열풍, 하지만 건강엔? “하루 한 잔 이상은 삼가야”",
+      "url": "https://www.mbn.co.kr/news/life/5148711"
+    },
+    {
+      "category": "life",
+      "id": "5148424",
+      "date": "2025-10-20 15:18",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 더 늦기 전에 “풍미 절정 가을 전어”",
+      "url": "https://www.mbn.co.kr/news/life/5148424"
+    },
+    {
+      "category": "life",
+      "id": "5145869",
+      "date": "2025-10-18 11:00",
+      "label": "인디북 리포트",
+      "title": "[인디북 리포트] 20대 신예 작가, 시인 유선혜가 경험한 독립출판",
+      "url": "https://www.mbn.co.kr/news/life/5145869"
+    },
+    {
+      "category": "life",
+      "id": "5147971",
+      "date": "2025-10-17 17:21",
+      "label": null,
+      "title": "\"반려견과 힐링하세요\"…'고독(GO DOG)한 영월' 펫 페스티벌",
+      "url": "https://www.mbn.co.kr/news/life/5147971"
+    },
+    {
+      "category": "life",
+      "id": "5147630",
+      "date": "2025-10-16 15:58",
+      "label": "Event",
+      "title": "[Event] 「시티라이프」 창간 20주년 독자선물 이벤트",
+      "url": "https://www.mbn.co.kr/news/life/5147630"
+    },
+    {
+      "category": "life",
+      "id": "5147319",
+      "date": "2025-10-15 13:21",
+      "label": null,
+      "title": "성인 남성 21.4% \"용변 후 손 안 씻어\"",
+      "url": "https://www.mbn.co.kr/news/life/5147319"
+    },
+    {
+      "category": "life",
+      "id": "5146874",
+      "date": "2025-10-13 18:15",
+      "label": null,
+      "title": "인천운항관리센터, 추석 연휴 여객선 이용객 역대 최대",
+      "url": "https://www.mbn.co.kr/news/life/5146874"
+    },
+    {
+      "category": "life",
+      "id": "5145868",
+      "date": "2025-10-11 10:00",
+      "label": "인디북 리포트",
+      "title": "[인디북 리포트]기획으로 찾는 독립출판의 길...“기획력이 생명”",
+      "url": "https://www.mbn.co.kr/news/life/5145868"
+    },
+    {
+      "category": "life",
+      "id": "5146292",
+      "date": "2025-10-10 13:50",
+      "label": "Find Dining",
+      "title": "[Find Dining] ‘헬시플레저’의 탁월한 선택…오늘도 저속 노화 테이블",
+      "url": "https://www.mbn.co.kr/news/life/5146292"
+    },
+    {
+      "category": "life",
+      "id": "5143146",
+      "date": "2025-10-04 11:00",
+      "label": "인디북 리포트",
+      "title": "[인디북 리포트] 책을 읽지 않는 시대, 독립출판이 제안하는 새로운 길",
+      "url": "https://www.mbn.co.kr/news/life/5143146"
+    },
+    {
+      "category": "life",
+      "id": "5145053",
+      "date": "2025-10-01 14:52",
+      "label": "Style",
+      "title": "[Style] 가을을 입는 가장 쉬운 방법…Mocha, Brown, Camel",
+      "url": "https://www.mbn.co.kr/news/life/5145053"
+    },
+    {
+      "category": "life",
+      "id": "5145033",
+      "date": "2025-10-01 14:16",
+      "label": "Style",
+      "title": "[Style] 매끈하고 탄탄하게 빛나는 피부…How to Foundation",
+      "url": "https://www.mbn.co.kr/news/life/5145033"
+    },
+    {
+      "category": "life",
+      "id": "5145028",
+      "date": "2025-10-01 14:08",
+      "label": null,
+      "title": "빈혈, 적극적 치료 필요한 이유…빈혈 방치하면 협심증 심부전 가능성 높아진다?! [Health]",
+      "url": "https://www.mbn.co.kr/news/life/5145028"
+    },
+    {
+      "category": "life",
+      "id": "5144886",
+      "date": "2025-09-30 22:52",
+      "label": null,
+      "title": "잠실지역세무사회, 가정공동체 찾아 후원품 전달",
+      "url": "https://www.mbn.co.kr/news/life/5144886"
+    },
+    {
+      "category": "life",
+      "id": "5144445",
+      "date": "2025-09-29 15:30",
+      "label": "Mind Note",
+      "title": "[Mind Note] 예측과 변칙 사이 “일상 속에서 변주와 루틴을 오갈 것”",
+      "url": "https://www.mbn.co.kr/news/life/5144445"
+    },
+    {
+      "category": "life",
+      "id": "5144444",
+      "date": "2025-09-29 15:24",
+      "label": "Consumer News",
+      "title": "[Consumer News] 1억 위스키 vs 2만 원 김세트…프리미엄부터 실속형까지 추석선물 ‘양극화’",
+      "url": "https://www.mbn.co.kr/news/life/5144444"
+    },
+    {
+      "category": "life",
+      "id": "5143709",
+      "date": "2025-09-25 16:42",
+      "label": null,
+      "title": "'석유탱크에서 EDM 사운드'…울트라 코리아 2025",
+      "url": "https://www.mbn.co.kr/news/life/5143709"
+    },
+    {
+      "category": "life",
+      "id": "5143702",
+      "date": "2025-09-25 16:31",
+      "label": "진료는 의사에게",
+      "title": "[진료는 의사에게]어느날 갑자기 '내 머릿속 지우개'…뇌가 보내는 '빨간불'",
+      "url": "https://www.mbn.co.kr/news/life/5143702"
+    },
+    {
+      "category": "life",
+      "id": "5143621",
+      "date": "2025-09-25 11:11",
+      "label": null,
+      "title": "소중한습관, 세계 최초 임상 입증 ‘피니셔 비데티슈’ 출시",
+      "url": "https://www.mbn.co.kr/news/life/5143621"
+    },
+    {
+      "category": "life",
+      "id": "5143248",
+      "date": "2025-09-23 23:02",
+      "label": null,
+      "title": "UN 해양 주제 '청소년 영어 스피치대회' 개최",
+      "url": "https://www.mbn.co.kr/news/life/5143248"
+    },
+    {
+      "category": "life",
+      "id": "5143180",
+      "date": "2025-09-23 18:14",
+      "label": "Style",
+      "title": "[Style] ‘실패하지 않는 추석 선물 고르기’ Seasonal Beauty Item",
+      "url": "https://www.mbn.co.kr/news/life/5143180"
+    },
+    {
+      "category": "life",
+      "id": "5142960",
+      "date": "2025-09-22 19:40",
+      "label": null,
+      "title": "'안전한 추석' 연휴 귀성길 위한 여객선 특별점검 실시",
+      "url": "https://www.mbn.co.kr/news/life/5142960"
+    },
+    {
+      "category": "life",
+      "id": "5142808",
+      "date": "2025-09-22 13:54",
+      "label": null,
+      "title": "여행이 주는 건강한 위로…여행 테라피의 효과 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5142808"
+    },
+    {
+      "category": "life",
+      "id": "5142413",
+      "date": "2025-09-19 18:56",
+      "label": null,
+      "title": "한국골프장경영협회, 제166차 이사회 개최",
+      "url": "https://www.mbn.co.kr/news/life/5142413"
+    },
+    {
+      "category": "life",
+      "id": "5142316",
+      "date": "2025-09-19 14:16",
+      "label": "Consumer News",
+      "title": "[Consumer News] “제니도 마신다” 대한민국은 지금 ‘말차 열풍’",
+      "url": "https://www.mbn.co.kr/news/life/5142316"
+    },
+    {
+      "category": "life",
+      "id": "5142312",
+      "date": "2025-09-19 14:12",
+      "label": null,
+      "title": "한국수자원공사 개발 '디지털트윈 물관리 기술' 미국 진출",
+      "url": "https://www.mbn.co.kr/news/life/5142312"
+    },
+    {
+      "category": "life",
+      "id": "5142148",
+      "date": "2025-09-18 18:00",
+      "label": null,
+      "title": "한국여성단체협의회, '해외의 성별임금격차 해소 방안과 한국의 과제' 포럼 개최",
+      "url": "https://www.mbn.co.kr/news/life/5142148"
+    },
+    {
+      "category": "life",
+      "id": "5141624",
+      "date": "2025-09-16 23:40",
+      "label": null,
+      "title": "한의협 \"문신사법은 한의사를 철저히 배제…즉각 시정하라\"",
+      "url": "https://www.mbn.co.kr/news/life/5141624"
+    },
+    {
+      "category": "life",
+      "id": "5141577",
+      "date": "2025-09-16 18:41",
+      "label": null,
+      "title": "엑스페릭스, APEC서 'AI 비만 디지털 융합의약품' 비전 공개",
+      "url": "https://www.mbn.co.kr/news/life/5141577"
+    },
+    {
+      "category": "life",
+      "id": "5141560",
+      "date": "2025-09-16 17:40",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] “약보다 무화과 드세요”…제철 맞은 영양 덩어리",
+      "url": "https://www.mbn.co.kr/news/life/5141560"
+    },
+    {
+      "category": "life",
+      "id": "5141555",
+      "date": "2025-09-16 17:24",
+      "label": null,
+      "title": "어느 멋진 가을날 찾은 ‘여심 저격 맛집’ [Find Dining]",
+      "url": "https://www.mbn.co.kr/news/life/5141555"
+    },
+    {
+      "category": "life",
+      "id": "5141347",
+      "date": "2025-09-16 00:16",
+      "label": null,
+      "title": "리딩앤, 한국컴패션과 AI 에듀테크 영어 교육 콘텐츠 업무 협약",
+      "url": "https://www.mbn.co.kr/news/life/5141347"
+    },
+    {
+      "category": "life",
+      "id": "5141345",
+      "date": "2025-09-15 23:50",
+      "label": null,
+      "title": "KBI \"미 텍사스주 대용량 배터리 에너지 저장장치 사업 추진\"",
+      "url": "https://www.mbn.co.kr/news/life/5141345"
+    },
+    {
+      "category": "life",
+      "id": "5141284",
+      "date": "2025-09-15 17:36",
+      "label": "Issue Pick",
+      "title": "[Issue Pick]저속 노화(Slow Aging) 솔루션은 있을까",
+      "url": "https://www.mbn.co.kr/news/life/5141284"
+    },
+    {
+      "category": "life",
+      "id": "5140656",
+      "date": "2025-09-12 13:14",
+      "label": "Mind Note",
+      "title": "[Mind Note] 마음 관리 전 스트레칭의 중요성",
+      "url": "https://www.mbn.co.kr/news/life/5140656"
+    },
+    {
+      "category": "life",
+      "id": "5140589",
+      "date": "2025-09-12 09:44",
+      "label": null,
+      "title": "이 대통령 '한의사 주치의'에 윤성찬 대한한의사협회장",
+      "url": "https://www.mbn.co.kr/news/life/5140589"
+    },
+    {
+      "category": "life",
+      "id": "5140206",
+      "date": "2025-09-10 23:00",
+      "label": null,
+      "title": "조지메이슨대 한국캠퍼스, '해양경찰 영어 교육 프로그램' 운영",
+      "url": "https://www.mbn.co.kr/news/life/5140206"
+    },
+    {
+      "category": "life",
+      "id": "5139889",
+      "date": "2025-09-09 18:49",
+      "label": null,
+      "title": "프랑스 스윔웨어 '루프루프' 캐릭터와 콜라보",
+      "url": "https://www.mbn.co.kr/news/life/5139889"
+    },
+    {
+      "category": "life",
+      "id": "5139796",
+      "date": "2025-09-09 14:34",
+      "label": "Style",
+      "title": "[Style] 촉촉한 머릿결의 완성…모발 속부터 수분·영양 채우기",
+      "url": "https://www.mbn.co.kr/news/life/5139796"
+    },
+    {
+      "category": "life",
+      "id": "5139792",
+      "date": "2025-09-09 14:30",
+      "label": null,
+      "title": "“50대에 20대처럼 운동한다고?” 생애 주기별 운동법이 필요한 이유 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5139792"
+    },
+    {
+      "category": "life",
+      "id": "5139582",
+      "date": "2025-09-08 18:55",
+      "label": null,
+      "title": "아이티엠반도체 \"급속 충전 배터리 보호회로 특허 등록\"",
+      "url": "https://www.mbn.co.kr/news/life/5139582"
+    },
+    {
+      "category": "life",
+      "id": "5139539",
+      "date": "2025-09-08 16:04",
+      "label": "Mind Note",
+      "title": "[Mind Note] 3인칭으로 관점 바꿔보기…‘지금’은 누구나 처음이니까",
+      "url": "https://www.mbn.co.kr/news/life/5139539"
+    },
+    {
+      "category": "life",
+      "id": "5139338",
+      "date": "2025-09-07 20:31",
+      "label": null,
+      "title": "대한접촉피부염·알레르기학회장에 고주연 한양대병원 교수",
+      "url": "https://www.mbn.co.kr/news/life/5139338"
+    },
+    {
+      "category": "life",
+      "id": "5139295",
+      "date": "2025-09-07 16:14",
+      "label": "진료는 의사에게",
+      "title": "[진료는 의사에게]푸틴·시진핑 '불로장생' 대화…150세까지 살 수 있을까?",
+      "url": "https://www.mbn.co.kr/news/life/5139295"
+    },
+    {
+      "category": "life",
+      "id": "5139098",
+      "date": "2025-09-05 22:28",
+      "label": null,
+      "title": "잠실지역세무사회 '가을 건강맨발걷기' 행사 성료",
+      "url": "https://www.mbn.co.kr/news/life/5139098"
+    },
+    {
+      "category": "life",
+      "id": "5138721",
+      "date": "2025-09-04 16:24",
+      "label": null,
+      "title": "'제3회 한국청소년코칭컨퍼런스' 열려",
+      "url": "https://www.mbn.co.kr/news/life/5138721"
+    },
+    {
+      "category": "life",
+      "id": "5138669",
+      "date": "2025-09-04 14:34",
+      "label": "Style",
+      "title": "[Style] “여름이었다” 흔적을 지우자…Ready to Recover",
+      "url": "https://www.mbn.co.kr/news/life/5138669"
+    },
+    {
+      "category": "life",
+      "id": "5138667",
+      "date": "2025-09-04 14:24",
+      "label": "Health Recipe",
+      "title": "[Health Recipe] 1인 가구 요주의할 수면무호흡증…수면무호흡 발견과 예방",
+      "url": "https://www.mbn.co.kr/news/life/5138667"
+    },
+    {
+      "category": "life",
+      "id": "5138615",
+      "date": "2025-09-04 10:20",
+      "label": null,
+      "title": "강릉, 강수량 5㎜ 안팎…다음 주까지 비 소식 없어",
+      "url": "https://www.mbn.co.kr/news/life/5138615"
+    },
+    {
+      "category": "life",
+      "id": "5138448",
+      "date": "2025-09-03 15:40",
+      "label": null,
+      "title": "승산 라카이샌드파인리조트, 강릉 가뭄 극복 위해 생수 기부",
+      "url": "https://www.mbn.co.kr/news/life/5138448"
+    },
+    {
+      "category": "life",
+      "id": "5138082",
+      "date": "2025-09-02 14:56",
+      "label": null,
+      "title": "제2대 AI경영학회장에 표정호",
+      "url": "https://www.mbn.co.kr/news/life/5138082"
+    },
+    {
+      "category": "life",
+      "id": "5137930",
+      "date": "2025-09-01 22:56",
+      "label": null,
+      "title": "대한적십자사 \"업비트, 극심한 가뭄 겪는 강릉시에 생수 100만 병 기부\"",
+      "url": "https://www.mbn.co.kr/news/life/5137930"
+    },
+    {
+      "category": "life",
+      "id": "5137925",
+      "date": "2025-09-01 20:06",
+      "label": "Issue Pick",
+      "title": "[Issue Pick]국내 1,000만 탈모인, 4조 원 탈모 시장",
+      "url": "https://www.mbn.co.kr/news/life/5137925"
+    },
+    {
+      "category": "life",
+      "id": "5137872",
+      "date": "2025-09-01 17:40",
+      "label": "Mind Note",
+      "title": "[Mind Note] 한 방 ‘역주행 송’은 없어도, 인생에 역전은 계속된다",
+      "url": "https://www.mbn.co.kr/news/life/5137872"
+    },
+    {
+      "category": "life",
+      "id": "5137328",
+      "date": "2025-08-29 15:10",
+      "label": "Consumer News",
+      "title": "[Consumer News] “우리 앱에서 주문하세요” ‘자사 앱’ 키우는 외식업계",
+      "url": "https://www.mbn.co.kr/news/life/5137328"
+    },
+    {
+      "category": "life",
+      "id": "5137251",
+      "date": "2025-08-29 10:56",
+      "label": null,
+      "title": "온가족 즐기는 문화 피크닉 '아트포레스트 페스티벌'",
+      "url": "https://www.mbn.co.kr/news/life/5137251"
+    },
+    {
+      "category": "life",
+      "id": "5137197",
+      "date": "2025-08-29 09:30",
+      "label": null,
+      "title": "윤성찬 대한한의사협회장, 제21회 국제동양의학학술대회 참석",
+      "url": "https://www.mbn.co.kr/news/life/5137197"
+    },
+    {
+      "category": "life",
+      "id": "5137141",
+      "date": "2025-08-28 23:44",
+      "label": null,
+      "title": "KBI, 구미시 인재 양성 위한 장학금 1천만원 쾌척",
+      "url": "https://www.mbn.co.kr/news/life/5137141"
+    },
+    {
+      "category": "life",
+      "id": "5136995",
+      "date": "2025-08-28 13:57",
+      "label": null,
+      "title": "차의과학대 제14대 총장에 서영거 교수",
+      "url": "https://www.mbn.co.kr/news/life/5136995"
+    },
+    {
+      "category": "life",
+      "id": "5136573",
+      "date": "2025-08-26 23:36",
+      "label": null,
+      "title": "대한노인회, 권노갑·이종찬·정대철 등 고문 위촉",
+      "url": "https://www.mbn.co.kr/news/life/5136573"
+    },
+    {
+      "category": "life",
+      "id": "5136572",
+      "date": "2025-08-26 22:45",
+      "label": null,
+      "title": "조지메이슨대 한국캠퍼스, 가을 입학식 개최",
+      "url": "https://www.mbn.co.kr/news/life/5136572"
+    },
+    {
+      "category": "life",
+      "id": "5136571",
+      "date": "2025-08-26 22:35",
+      "label": null,
+      "title": "김해원 땡스카본 대표, 유튜브 '대담해' 연사로 참석",
+      "url": "https://www.mbn.co.kr/news/life/5136571"
+    },
+    {
+      "category": "life",
+      "id": "5136517",
+      "date": "2025-08-26 17:42",
+      "label": "Style",
+      "title": "[Style] 요즘 공항패션 대세는 Jeans!...Hot Summer Denim",
+      "url": "https://www.mbn.co.kr/news/life/5136517"
+    },
+    {
+      "category": "life",
+      "id": "5136499",
+      "date": "2025-08-26 16:44",
+      "label": null,
+      "title": "땀 많아 불편하면 식습관 점검하자…땀 잡는 일상 관리법 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5136499"
+    },
+    {
+      "category": "life",
+      "id": "5136424",
+      "date": "2025-08-26 12:33",
+      "label": null,
+      "title": "부산 온병원 '카카오 케어챗' 도입…카카오톡 기반 AI 환자 지원 서비스",
+      "url": "https://www.mbn.co.kr/news/life/5136424"
+    },
+    {
+      "category": "life",
+      "id": "5136277",
+      "date": "2025-08-26 00:02",
+      "label": null,
+      "title": "분당서울대병원 산부인과, 로봇수술 3,000례 달성 기념식 열어",
+      "url": "https://www.mbn.co.kr/news/life/5136277"
+    },
+    {
+      "category": "life",
+      "id": "5136231",
+      "date": "2025-08-25 17:57",
+      "label": null,
+      "title": "김태엽 건국대병원 교수, 대한마취환자안전협회 초대 회장 취임",
+      "url": "https://www.mbn.co.kr/news/life/5136231"
+    },
+    {
+      "category": "life",
+      "id": "5136165",
+      "date": "2025-08-25 14:30",
+      "label": "Mind Note",
+      "title": "[Mind Note] 금붕어의 시야로 바라보자…‘그럴만하다’는 셀프 타당화",
+      "url": "https://www.mbn.co.kr/news/life/5136165"
+    },
+    {
+      "category": "life",
+      "id": "5136122",
+      "date": "2025-08-25 11:24",
+      "label": null,
+      "title": "'국악계 거장' 박범훈, 내달 '소리연 60 도반' 공연",
+      "url": "https://www.mbn.co.kr/news/life/5136122"
+    },
+    {
+      "category": "life",
+      "id": "5135657",
+      "date": "2025-08-22 15:42",
+      "label": "Consumer News",
+      "title": "[Consumer News] 다이소 이어 편의점에도 ‘건강기능식품’ 판매 나섰다",
+      "url": "https://www.mbn.co.kr/news/life/5135657"
+    },
+    {
+      "category": "life",
+      "id": "5135415",
+      "date": "2025-08-21 17:41",
+      "label": null,
+      "title": "'제7회 대한민국 방위산업전 발대식' 개최",
+      "url": "https://www.mbn.co.kr/news/life/5135415"
+    },
+    {
+      "category": "life",
+      "id": "5135408",
+      "date": "2025-08-21 16:59",
+      "label": null,
+      "title": "학토재 \"60회 재일본한국인교육연구대회 학토재 교구 전시회 성료\"",
+      "url": "https://www.mbn.co.kr/news/life/5135408"
+    },
+    {
+      "category": "life",
+      "id": "5135370",
+      "date": "2025-08-21 15:32",
+      "label": null,
+      "title": "MBN 알토란에 한의사 박정호 합류...\"찐 먹는 법 알려드려요\"",
+      "url": "https://www.mbn.co.kr/news/life/5135370"
+    },
+    {
+      "category": "life",
+      "id": "5135125",
+      "date": "2025-08-20 17:46",
+      "label": null,
+      "title": "김형순 자원순환에너지공제조합 이사장 \"직매립 금지 폐기물, 민간 소각이 대안\"",
+      "url": "https://www.mbn.co.kr/news/life/5135125"
+    },
+    {
+      "category": "life",
+      "id": "5135027",
+      "date": "2025-08-20 11:21",
+      "label": null,
+      "title": "한의학 교육 협의체, 한의학 교육 개혁 원칙·방향성 담은 선언문 발표",
+      "url": "https://www.mbn.co.kr/news/life/5135027"
+    },
+    {
+      "category": "life",
+      "id": "5134843",
+      "date": "2025-08-19 17:40",
+      "label": "Style",
+      "title": "[Style] “여름엔 가볍게!” 샌들 & 슬리퍼",
+      "url": "https://www.mbn.co.kr/news/life/5134843"
+    },
+    {
+      "category": "life",
+      "id": "5134834",
+      "date": "2025-08-19 17:24",
+      "label": null,
+      "title": "열대야에도 ‘안녕한 잠’을 원한다면?…취침 온도 26도, 오이·토마토 숙면 돕는다 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5134834"
+    },
+    {
+      "category": "life",
+      "id": "5134784",
+      "date": "2025-08-19 15:07",
+      "label": null,
+      "title": "대한적십자사, '제7회 국제 인도주의 학술회의' 개최",
+      "url": "https://www.mbn.co.kr/news/life/5134784"
+    },
+    {
+      "category": "life",
+      "id": "5134649",
+      "date": "2025-08-19 08:06",
+      "label": null,
+      "title": "\"배추값 살벌하네\"…폭염에 한달새 1.5배 뛰어",
+      "url": "https://www.mbn.co.kr/news/life/5134649"
+    },
+    {
+      "category": "life",
+      "id": "5134612",
+      "date": "2025-08-18 23:12",
+      "label": null,
+      "title": "리딩앤스쿨 '2025 에듀테크 여름캠프' 성료",
+      "url": "https://www.mbn.co.kr/news/life/5134612"
+    },
+    {
+      "category": "life",
+      "id": "5134611",
+      "date": "2025-08-18 22:08",
+      "label": null,
+      "title": "콘텐츠진흥원 캐나다서 '2025 K-엑스포' 개최",
+      "url": "https://www.mbn.co.kr/news/life/5134611"
+    },
+    {
+      "category": "life",
+      "id": "5134474",
+      "date": "2025-08-18 14:58",
+      "label": null,
+      "title": "여의도순복음교회 \"평양에 심장병원 건축…정동영 장관과 논의\"",
+      "url": "https://www.mbn.co.kr/news/life/5134474"
+    },
+    {
+      "category": "life",
+      "id": "5134415",
+      "date": "2025-08-18 11:26",
+      "label": "Mind Note",
+      "title": "[Mind Note] “해 vs 하지 마, 말해 vs 말아”…할까 말까 고민일 땐",
+      "url": "https://www.mbn.co.kr/news/life/5134415"
+    },
+    {
+      "category": "life",
+      "id": "5133900",
+      "date": "2025-08-14 16:44",
+      "label": null,
+      "title": "대한적십자사, 광복 80주년 맞아 원폭피해자 위로 방문",
+      "url": "https://www.mbn.co.kr/news/life/5133900"
+    },
+    {
+      "category": "life",
+      "id": "5133888",
+      "date": "2025-08-14 16:32",
+      "label": null,
+      "title": "대한적십자사 \"첫 개인 비트코인 기부자 나와\"",
+      "url": "https://www.mbn.co.kr/news/life/5133888"
+    },
+    {
+      "category": "life",
+      "id": "5133622",
+      "date": "2025-08-13 17:24",
+      "label": "Style",
+      "title": "[Style] “아무리 더워도 멋은 못 잃어” Summer Dress Up",
+      "url": "https://www.mbn.co.kr/news/life/5133622"
+    },
+    {
+      "category": "life",
+      "id": "5133609",
+      "date": "2025-08-13 16:46",
+      "label": null,
+      "title": "무시무시한 여름 초파리...초파리 퇴치법 [Health Recipe]",
+      "url": "https://www.mbn.co.kr/news/life/5133609"
+    },
+    {
+      "category": "life",
+      "id": "5133556",
+      "date": "2025-08-13 15:31",
+      "label": null,
+      "title": "한국방위산업MICE협회 공식 창립 행사·비전 선포식 개최",
+      "url": "https://www.mbn.co.kr/news/life/5133556"
+    },
+    {
+      "category": "life",
+      "id": "5133302",
+      "date": "2025-08-12 17:53",
+      "label": null,
+      "title": "김지호 한의협 부회장, '의사인력 수급추계위에 한의사 참여 촉구' 1인 시위",
+      "url": "https://www.mbn.co.kr/news/life/5133302"
+    },
+    {
+      "category": "life",
+      "id": "5132954",
+      "date": "2025-08-11 14:43",
+      "label": null,
+      "title": "하계 휴가철 인천 지역 섬 방문 여객 11만명...전년 대비 106%",
+      "url": "https://www.mbn.co.kr/news/life/5132954"
+    },
+    {
+      "category": "life",
+      "id": "5132951",
+      "date": "2025-08-11 14:36",
+      "label": "Mind Note",
+      "title": "[Mind Note] “가족 간에도 거리가 필요해” 나와 타인의 ‘명확한 경계’",
+      "url": "https://www.mbn.co.kr/news/life/5132951"
+    },
+    {
+      "category": "life",
+      "id": "5132886",
+      "date": "2025-08-11 10:23",
+      "label": null,
+      "title": "이너타이드, 일본 No.1 라이브커머스 통해 일본 뷰티 시장 공략",
+      "url": "https://www.mbn.co.kr/news/life/5132886"
+    },
+    {
+      "category": "life",
+      "id": "5132785",
+      "date": "2025-08-10 23:09",
+      "label": null,
+      "title": "아트위캔, 'I got everything' 대한민국역사박물관점 개장",
+      "url": "https://www.mbn.co.kr/news/life/5132785"
+    },
+    {
+      "category": "life",
+      "id": "5132653",
+      "date": "2025-08-09 16:58",
+      "label": null,
+      "title": "부산 오늘 밤부터 시간당 최대 50mm 강한 비 예보",
+      "url": "https://www.mbn.co.kr/news/life/5132653"
+    }
+  ],
+  "pages": [
+    {
+      "section": "life",
+      "pageNo": 1,
+      "url": "https://www.mbn.co.kr/news/life/?page=1&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 21,
+      "oldestPublishedAt": "2026-07-23 18:06",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_001.html",
+      "rawSha256": "e86bdf0a35536e6e93858a3425fab83cd6072e239a5fe5614281725b07710f7b"
+    },
+    {
+      "section": "life",
+      "pageNo": 2,
+      "url": "https://www.mbn.co.kr/news/life/?page=2&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-07-02 17:24",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_002.html",
+      "rawSha256": "dab93553b80df5a7131e25014c0de377ca3eea44ec53b54950a11e6672b73d22"
+    },
+    {
+      "section": "life",
+      "pageNo": 3,
+      "url": "https://www.mbn.co.kr/news/life/?page=3&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-06-16 14:30",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_003.html",
+      "rawSha256": "12ecfbed248632580e058786d0f0773f53a1519ce46b2ed5a94bf5bac29ca95d"
+    },
+    {
+      "section": "life",
+      "pageNo": 4,
+      "url": "https://www.mbn.co.kr/news/life/?page=4&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-05-22 13:32",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_004.html",
+      "rawSha256": "bbce0b9efcb785be47f0b31f2f7f975eb82c287e0e964e066081dce91314a5c6"
+    },
+    {
+      "section": "life",
+      "pageNo": 5,
+      "url": "https://www.mbn.co.kr/news/life/?page=5&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-04-27 17:28",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_005.html",
+      "rawSha256": "d9a9b13ca60ba6944c763773b2a2f8869b606a99c00f7e8bb61e69b56315ae6f"
+    },
+    {
+      "section": "life",
+      "pageNo": 6,
+      "url": "https://www.mbn.co.kr/news/life/?page=6&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-04-10 15:15",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_006.html",
+      "rawSha256": "f79be15b4944e65141ce6c1231ec6d8e0ca6f44ef309c23085094d20c6b17dbb"
+    },
+    {
+      "section": "life",
+      "pageNo": 7,
+      "url": "https://www.mbn.co.kr/news/life/?page=7&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-03-16 15:08",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_007.html",
+      "rawSha256": "82f63fc2aaa5783db73d7719d0421be128dd18a0a651b8d9d554eca8756d3b1f"
+    },
+    {
+      "section": "life",
+      "pageNo": 8,
+      "url": "https://www.mbn.co.kr/news/life/?page=8&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-02-28 11:53",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_008.html",
+      "rawSha256": "a17c58069fe3a859957160ccd1587c57768e760ba4508b1d215cc0fa8c75e16b"
+    },
+    {
+      "section": "life",
+      "pageNo": 9,
+      "url": "https://www.mbn.co.kr/news/life/?page=9&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-02-13 05:49",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_009.html",
+      "rawSha256": "82d900218bc2170dd9774a3c614db97ffe6be83e9a67718d912aedf8d6eb4713"
+    },
+    {
+      "section": "life",
+      "pageNo": 10,
+      "url": "https://www.mbn.co.kr/news/life/?page=10&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-01-26 16:44",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_010.html",
+      "rawSha256": "c40c755982b97f5312e9b91e7a013002c53778f794a42dcbbb917f233b8b51dd"
+    },
+    {
+      "section": "life",
+      "pageNo": 11,
+      "url": "https://www.mbn.co.kr/news/life/?page=11&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2026-01-07 18:30",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_011.html",
+      "rawSha256": "d6bb1a7916be3a8a96ac17b9c12c44c64a5c058f68b94179550d73e97887bed9"
+    },
+    {
+      "section": "life",
+      "pageNo": 12,
+      "url": "https://www.mbn.co.kr/news/life/?page=12&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-12-18 08:32",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_012.html",
+      "rawSha256": "0c03c08bdc23237a431ba9fa39f57515cc26dd4af0de88877bf4a6fcf090bb4c"
+    },
+    {
+      "section": "life",
+      "pageNo": 13,
+      "url": "https://www.mbn.co.kr/news/life/?page=13&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-11-26 10:08",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_013.html",
+      "rawSha256": "b5d535316ebd1285d64d65673e42686ec4add23cc032c78bf9870b6813d35454"
+    },
+    {
+      "section": "life",
+      "pageNo": 14,
+      "url": "https://www.mbn.co.kr/news/life/?page=14&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-10-31 14:49",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_014.html",
+      "rawSha256": "6efe457b05f350766ef952351879077cfb83f55229e42aee236aaf2367de9beb"
+    },
+    {
+      "section": "life",
+      "pageNo": 15,
+      "url": "https://www.mbn.co.kr/news/life/?page=15&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-09-29 15:24",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_015.html",
+      "rawSha256": "a225185d49addde8699ac41c5acfcf539b278dc5a51a9e0e91d731f68ed15013"
+    },
+    {
+      "section": "life",
+      "pageNo": 16,
+      "url": "https://www.mbn.co.kr/news/life/?page=16&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-09-12 13:14",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_016.html",
+      "rawSha256": "e5011bd8e0c1348e7dd36e1cfb7c508fd0602b9210f62ea6b906e15999e9d938"
+    },
+    {
+      "section": "life",
+      "pageNo": 17,
+      "url": "https://www.mbn.co.kr/news/life/?page=17&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-08-29 15:10",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_017.html",
+      "rawSha256": "e91c8b9e190bba137bd0b6f2d41da470ab2f5bf0613cc133438e85892f6ab4dd"
+    },
+    {
+      "section": "life",
+      "pageNo": 18,
+      "url": "https://www.mbn.co.kr/news/life/?page=18&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-08-20 11:21",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_018.html",
+      "rawSha256": "66c3264236d6a92ed77416370d12751d3a7c3be811fd66d34e29f69c5f1d535c"
+    },
+    {
+      "section": "life",
+      "pageNo": 19,
+      "url": "https://www.mbn.co.kr/news/life/?page=19&category=life",
+      "ok": true,
+      "httpStatus": 200,
+      "itemCount": 20,
+      "oldestPublishedAt": "2025-08-07 16:59",
+      "failureReason": null,
+      "rawHtmlPath": "data/10_raw/mbn/backfill_20250808_20251231/index/life/page_019.html",
+      "rawSha256": "f8c67bcf4567b995c128b4eafbfe5967c280558895b0e6c1ec98f12ebc916898"
+    }
+  ]
+}

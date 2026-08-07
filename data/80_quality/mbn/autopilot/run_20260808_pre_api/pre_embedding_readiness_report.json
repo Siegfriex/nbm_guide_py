@@ -1,0 +1,15 @@
+{
+  "runId": "run_20260808_pre_api",
+  "verdict": "PRE_EMBEDDING_READY",
+  "checks": {
+    "titleInputComplete": true,
+    "bodyChunkInputComplete": true,
+    "articleIdStable": true,
+    "chunkIdUnique": true,
+    "chunkHashComplete": "True",
+    "recipeFixed": true,
+    "boilerplateExcluded": true,
+    "embeddingExecutionZero": true
+  },
+  "embeddingCalls": 0
+}

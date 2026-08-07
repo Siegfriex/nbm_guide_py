@@ -1,0 +1,357 @@
+entityCandidateId,role,decision,name,literalSupported,acceptedMemberSubset
+entity_000002,VERIFIER_A,CORRECT,양구 곰취축제,True,True
+entity_000004,VERIFIER_A,CORRECT,홍천강 꽁꽁축제,True,True
+entity_000007,VERIFIER_A,CORRECT,담양 대나무축제,True,True
+entity_000010,VERIFIER_A,CORRECT,일본 독립출판엑스포,True,True
+entity_000012,VERIFIER_A,CORRECT,계족산 맨발축제,True,True
+entity_000013,VERIFIER_A,CORRECT,DMZ 피스트레인 뮤직페스티벌,True,True
+entity_000016,VERIFIER_A,CORRECT,강정마을 생태축제,True,True
+entity_000020,VERIFIER_A,CORRECT,아시아월드엑스포,True,True
+entity_000021,VERIFIER_A,CORRECT,싱가포르 아트북페어,True,True
+entity_000026,VERIFIER_A,CORRECT,삼척 장미축제,True,True
+entity_000027,VERIFIER_A,CORRECT,B주류초대석 비밀파티,True,True
+entity_000032,VERIFIER_A,CORRECT,CJ토월극장,True,True
+entity_000034,VERIFIER_A,CORRECT,고려청자박물관,True,True
+entity_000035,VERIFIER_A,CORRECT,충주 관아공원,True,True
+entity_000036,VERIFIER_A,CORRECT,서울대학교 관악수목원,True,True
+entity_000040,VERIFIER_A,CORRECT,엘살바도르 국립도서관,True,True
+entity_000041,VERIFIER_A,CORRECT,국립등대박물관,True,True
+entity_000042,VERIFIER_A,CORRECT,국립민속박물관,True,True
+entity_000046,VERIFIER_A,CORRECT,국립중앙박물관,True,True
+entity_000048,VERIFIER_A,CORRECT,장안산 군립공원,True,True
+entity_000049,VERIFIER_A,CORRECT,비엔나 궁정극장,True,True
+entity_000056,VERIFIER_A,CORRECT,스웨덴 동아시아박물관,True,True
+entity_000057,VERIFIER_A,CORRECT,프랑스 국립 기메 동양박물관,True,True
+entity_000059,VERIFIER_A,CORRECT,리치오디현대미술관,True,True
+entity_000063,VERIFIER_A,CORRECT,박수근미술관,True,True
+entity_000066,VERIFIER_A,CORRECT,빙하미술관,True,True
+entity_000067,VERIFIER_A,CORRECT,뿌리깊은나무박물관,True,True
+entity_000070,VERIFIER_A,CORRECT,뜬봉샘 생태공원,True,True
+entity_000072,VERIFIER_A,CORRECT,서울미술관,True,True
+entity_000075,VERIFIER_A,CORRECT,수원미술관,True,True
+entity_000079,VERIFIER_A,CORRECT,아리리박물관,True,True
+entity_000081,VERIFIER_A,CORRECT,양구군립박수근미술관,True,True
+entity_000082,VERIFIER_A,CORRECT,행주산성 역사공원,True,True
+entity_000084,VERIFIER_A,CORRECT,예술의전당 오페라극장,True,True
+entity_000088,VERIFIER_A,CORRECT,롯데시네마 월드타워,True,True
+entity_000090,VERIFIER_A,CORRECT,의병박물관,True,True
+entity_000091,VERIFIER_A,CORRECT,도하 이슬람예술박물관,True,True
+entity_000092,VERIFIER_A,CORRECT,일민미술관,True,True
+entity_000095,VERIFIER_A,CORRECT,오십천 장미공원,True,True
+entity_000096,VERIFIER_A,CORRECT,전혁림미술관,True,True
+entity_000103,VERIFIER_A,CORRECT,CJ 토월극장,True,True
+entity_000108,VERIFIER_A,CORRECT,국립극장 하늘극장,True,True
+entity_000109,VERIFIER_A,CORRECT,한가람미술관,True,True
+entity_000110,VERIFIER_A,CORRECT,반포 한강공원,True,True
+entity_000113,VERIFIER_A,CORRECT,아차산 해맞이전망대,True,True
+entity_000117,VERIFIER_A,CORRECT,6·25 월남전 흔적전시관,True,True
+entity_000122,VERIFIER_A,CORRECT,인흥마을,True,True
+entity_000135,VERIFIER_A,CORRECT,2026 서울국제도서전,True,True
+entity_000138,VERIFIER_A,CORRECT,티켓링크 라이브 아레나,True,True
+entity_000144,VERIFIER_A,CORRECT,선교장,True,True
+entity_000146,VERIFIER_A,CORRECT,GS아트센터,True,True
+entity_000154,VERIFIER_A,CORRECT,파주 덕성원,True,True
+entity_000155,VERIFIER_A,CORRECT,현대카드 언더스테이지,True,True
+entity_000161,VERIFIER_A,CORRECT,나 혼자만 레벨업 on ICE,True,True
+entity_000178,VERIFIER_A,CORRECT,《렘브란트에서 고야까지: 톨레도 미술관 명작》展,True,True
+entity_000179,VERIFIER_A,CORRECT,"《스페인의 거장 고야:이성이 잠들 때, 괴물이 깨어난다》展",True,True
+entity_000184,VERIFIER_A,CORRECT,현대아울렛 가산점,True,True
+entity_000197,VERIFIER_A,CORRECT,강원도 정선 만항재,True,True
+entity_000198,VERIFIER_A,CORRECT,강원 속초 척산온천,True,True
+entity_000210,VERIFIER_A,CORRECT,허브아일랜드,True,True
+entity_000216,VERIFIER_A,CORRECT,김포 쉐프부랑제,True,True
+entity_000217,VERIFIER_A,CORRECT,고양 DMZ 평화의 길,True,True
+entity_000220,VERIFIER_A,CORRECT,양평 사각하늘,True,True
+entity_000224,VERIFIER_A,CORRECT,PRESS START♥,True,True
+entity_000226,VERIFIER_A,CORRECT,선바위 메밀장터 과천점,True,True
+entity_000234,VERIFIER_A,CORRECT,하인선생 분당 구미점,True,True
+entity_000254,VERIFIER_A,CORRECT,김상유 100주년 전시 《쉽게 닳지 않는 사람》展,True,True
+entity_000288,VERIFIER_A,CORRECT,순천드라마촬영장,True,True
+entity_000293,VERIFIER_A,CORRECT,대진항,True,True
+entity_000294,VERIFIER_A,CORRECT,거제 저도,True,True
+entity_000304,VERIFIER_A,CORRECT,동래점 본점,True,True
+entity_000310,VERIFIER_A,CORRECT,크라잉넛 30주년 기획 전시 ‘말달리자’,True,True
+entity_000316,VERIFIER_A,CORRECT,아차산,True,True
+entity_000324,VERIFIER_A,CORRECT,바냐 삼촌,True,True
+entity_000325,VERIFIER_A,CORRECT,로블록스 메타 콘서트,True,True
+entity_000336,VERIFIER_A,CORRECT,마케도니아 광장,True,True
+entity_000350,VERIFIER_A,CORRECT,메이필드호텔 서울,True,True
+entity_000360,VERIFIER_A,CORRECT,인천 펜타포트 락 페스티벌,True,True
+entity_000365,VERIFIER_A,CORRECT,뮤지컬 드라큘라,True,True
+entity_000368,VERIFIER_A,CORRECT,미륵산,True,True
+entity_000379,VERIFIER_A,CORRECT,워터밤,True,True
+entity_000397,VERIFIER_A,CORRECT,잠수교집 보광본점,True,True
+entity_000418,VERIFIER_A,CORRECT,블룸비스타호텔,True,True
+entity_000423,VERIFIER_A,CORRECT,싸이 흠뻑쇼,True,True
+entity_000434,VERIFIER_A,CORRECT,신세계백화점 사우스시티점,True,True
+entity_000441,VERIFIER_A,CORRECT,목포명가 삼성점,True,True
+entity_000442,VERIFIER_A,CORRECT,도트블랭킷 삼청한옥점,True,True
+entity_000450,VERIFIER_A,CORRECT,서울식물원,True,True
+entity_000452,VERIFIER_A,CORRECT,긴자 서현점,True,True
+entity_000453,VERIFIER_A,CORRECT,명정루 선릉본점,True,True
+entity_000455,VERIFIER_A,CORRECT,오천그린광장,True,True
+entity_000459,VERIFIER_A,CORRECT,미아회관 성수직영점,True,True
+entity_000460,VERIFIER_A,CORRECT,베니스비엔날레,True,True
+entity_000476,VERIFIER_A,CORRECT,양와당 본점,True,True
+entity_000477,VERIFIER_A,CORRECT,태양 수지동천점,True,True
+entity_000479,VERIFIER_A,CORRECT,그린캠프,True,True
+entity_000495,VERIFIER_A,CORRECT,시장식당 죠난점,True,True
+entity_000513,VERIFIER_A,CORRECT,아티틀란 호수,True,True
+entity_000517,VERIFIER_A,CORRECT,단소 제주 애월본점,True,True
+entity_000520,VERIFIER_A,CORRECT,산타아나 화산,True,True
+entity_000530,VERIFIER_A,CORRECT,신촌삼호복집 역삼점,True,True
+entity_000540,VERIFIER_A,CORRECT,관악산,True,True
+entity_000541,VERIFIER_A,CORRECT,카이 유후인,True,True
+entity_000548,VERIFIER_A,CORRECT,올드바자르,True,True
+entity_000556,VERIFIER_A,CORRECT,포차포포 옥수점,True,True
+entity_000579,VERIFIER_A,CORRECT,주문진항,True,True
+entity_000586,VERIFIER_A,CORRECT,카이 벳푸,True,True
+entity_000588,VERIFIER_A,CORRECT,다이센스시 한국 본점,True,True
+entity_000589,VERIFIER_A,CORRECT,두부마을과 돌솥밥 일죽점,True,True
+entity_000606,VERIFIER_A,CORRECT,예스24 라이브홀,True,True
+entity_000607,VERIFIER_A,CORRECT,대한민국 밤밤 페스타,True,True
+entity_000617,VERIFIER_A,CORRECT,순천만국가정원,True,True
+entity_000625,VERIFIER_A,CORRECT,길 위의 리더십,True,True
+entity_000631,VERIFIER_A,CORRECT,순천 낙안읍성,True,True
+entity_000632,VERIFIER_A,CORRECT,조양회관,True,True
+entity_000639,VERIFIER_A,CORRECT,시장식당 죠난점,True,True
+entity_000642,VERIFIER_A,CORRECT,코토르(Kotor),True,True
+entity_000649,VERIFIER_A,CORRECT,지리산 둘레길,True,True
+entity_000654,VERIFIER_A,CORRECT,2026 ZICO LIVE: HONG KONG HIGHWAY,True,True
+entity_000662,VERIFIER_A,CORRECT,죽은 시인의 사회,True,True
+entity_000664,VERIFIER_A,CORRECT,파주 모티프원&프레농,True,True
+entity_000667,VERIFIER_A,CORRECT,천리포수목원,True,True
+entity_000673,VERIFIER_A,CORRECT,철원 한탄강 물윗길,True,True
+entity_000674,VERIFIER_A,CORRECT,안티과,True,True
+entity_000676,VERIFIER_A,CORRECT,인제 아침가리계곡,True,True
+entity_000682,VERIFIER_A,CORRECT,말레이시아 랑카위,True,True
+entity_000689,VERIFIER_A,CORRECT,숙박세일 페스타,True,True
+entity_000690,VERIFIER_A,CORRECT,신정관온천탕,True,True
+entity_000691,VERIFIER_A,CORRECT,충주호,True,True
+entity_000705,VERIFIER_A,CORRECT,조양방직,True,True
+entity_000707,VERIFIER_A,CORRECT,토우베,True,True
+entity_000712,VERIFIER_A,CORRECT,파스티피쵸,True,True
+entity_000714,VERIFIER_A,CORRECT,판교장어타운,True,True
+entity_000716,VERIFIER_A,CORRECT,팔향,True,True
+entity_000718,VERIFIER_A,CORRECT,팬케이크 오리지널 스토리,True,True
+entity_000721,VERIFIER_A,CORRECT,페르멘토 한남,True,True
+entity_000741,VERIFIER_A,CORRECT,핀치브런치바,True,True
+entity_000745,VERIFIER_A,CORRECT,다펑완,True,True
+entity_000758,VERIFIER_A,CORRECT,갓잇 한남점,True,True
+entity_000765,VERIFIER_A,CORRECT,해비치호텔앤드리조트,True,True
+entity_000770,VERIFIER_A,CORRECT,헌화로,True,True
+entity_000774,VERIFIER_A,CORRECT,현대아울렛 가산점,True,True
+entity_000781,VERIFIER_A,CORRECT,워커힐 호텔앤리조트,True,True
+entity_000783,VERIFIER_A,CORRECT,혼네 10주년 기념 내한공연,True,True
+entity_000784,VERIFIER_A,CORRECT,혼돈,True,True
+entity_000792,VERIFIER_A,CORRECT,카이 기리시마,True,True
+entity_000795,VERIFIER_A,CORRECT,순천만습지,True,True
+entity_000002,VERIFIER_B,CORRECT,양구 곰취축제,True,True
+entity_000004,VERIFIER_B,CORRECT,홍천강 꽁꽁축제,True,True
+entity_000010,VERIFIER_B,CORRECT,일본 독립출판엑스포,True,True
+entity_000012,VERIFIER_B,CORRECT,계족산 맨발축제,True,True
+entity_000013,VERIFIER_B,CORRECT,DMZ 피스트레인 뮤직페스티벌,True,True
+entity_000016,VERIFIER_B,CORRECT,강정마을 생태축제,True,True
+entity_000020,VERIFIER_B,CORRECT,아시아월드엑스포,True,True
+entity_000021,VERIFIER_B,CORRECT,싱가포르 아트북페어,True,True
+entity_000027,VERIFIER_B,CORRECT,B주류초대석 비밀파티,True,True
+entity_000032,VERIFIER_B,CORRECT,CJ토월극장,True,True
+entity_000040,VERIFIER_B,CORRECT,엘살바도르 국립도서관,True,True
+entity_000041,VERIFIER_B,CORRECT,국립등대박물관,True,True
+entity_000042,VERIFIER_B,CORRECT,국립민속박물관,True,True
+entity_000046,VERIFIER_B,CORRECT,국립중앙박물관,True,True
+entity_000047,VERIFIER_B,CORRECT,국립현대미술관,True,True
+entity_000048,VERIFIER_B,CORRECT,장안산 군립공원,True,True
+entity_000049,VERIFIER_B,CORRECT,궁정극장,True,True
+entity_000056,VERIFIER_B,CORRECT,동아시아박물관,True,True
+entity_000057,VERIFIER_B,CORRECT,프랑스 국립 기메 동양박물관,True,True
+entity_000059,VERIFIER_B,CORRECT,리치오디현대미술관,True,True
+entity_000064,VERIFIER_B,CORRECT,밤밤여행도서관,True,True
+entity_000066,VERIFIER_B,CORRECT,빙하미술관,True,True
+entity_000067,VERIFIER_B,CORRECT,뿌리깊은나무박물관,True,True
+entity_000070,VERIFIER_B,CORRECT,뜬봉샘 생태공원,True,True
+entity_000072,VERIFIER_B,CORRECT,서울미술관,True,True
+entity_000075,VERIFIER_B,CORRECT,수원미술관,True,True
+entity_000079,VERIFIER_B,CORRECT,아리리박물관,True,True
+entity_000081,VERIFIER_B,CORRECT,양구군립박수근미술관,True,True
+entity_000082,VERIFIER_B,CORRECT,행주산성 역사공원,True,True
+entity_000084,VERIFIER_B,CORRECT,예술의전당 오페라극장,True,True
+entity_000088,VERIFIER_B,CORRECT,롯데시네마 월드타워,True,True
+entity_000091,VERIFIER_B,CORRECT,도하 이슬람예술박물관,True,True
+entity_000092,VERIFIER_B,CORRECT,일민미술관,True,True
+entity_000095,VERIFIER_B,CORRECT,오십천 장미공원,True,True
+entity_000096,VERIFIER_B,CORRECT,전혁림미술관,True,True
+entity_000097,VERIFIER_B,CORRECT,하슬라아트월드,True,True
+entity_000103,VERIFIER_B,CORRECT,토월극장,True,True
+entity_000108,VERIFIER_B,CORRECT,하늘극장,True,True
+entity_000109,VERIFIER_B,CORRECT,한가람미술관,True,True
+entity_000117,VERIFIER_B,CORRECT,6·25 월남전 흔적전시관,True,True
+entity_000135,VERIFIER_B,CORRECT,2026 서울국제도서전,True,True
+entity_000138,VERIFIER_B,CORRECT,티켓링크 라이브 아레나,True,True
+entity_000146,VERIFIER_B,CORRECT,GS아트센터,True,True
+entity_000154,VERIFIER_B,CORRECT,파주 덕성원,True,True
+entity_000155,VERIFIER_B,CORRECT,현대카드 언더스테이지,True,True
+entity_000178,VERIFIER_B,CORRECT,《렘브란트에서 고야까지: 톨레도 미술관 명작》展,True,True
+entity_000179,VERIFIER_B,CORRECT,"《스페인의 거장 고야:이성이 잠들 때, 괴물이 깨어난다》展",True,True
+entity_000197,VERIFIER_B,CORRECT,강원도 정선 만항재,True,True
+entity_000198,VERIFIER_B,CORRECT,강원 속초 척산온천,True,True
+entity_000203,VERIFIER_B,CORRECT,개성손만두,True,True
+entity_000206,VERIFIER_B,CORRECT,거시기꼬막식당,True,True
+entity_000210,VERIFIER_B,CORRECT,허브아일랜드,True,True
+entity_000216,VERIFIER_B,CORRECT,김포 쉐프부랑제,True,True
+entity_000217,VERIFIER_B,CORRECT,고양 DMZ 평화의 길,True,True
+entity_000220,VERIFIER_B,CORRECT,양평 사각하늘,True,True
+entity_000224,VERIFIER_B,CORRECT,PRESS START♥,True,True
+entity_000226,VERIFIER_B,CORRECT,선바위 메밀장터 과천점,True,True
+entity_000231,VERIFIER_B,CORRECT,광덕식당,True,True
+entity_000234,VERIFIER_B,CORRECT,하인선생 분당 구미점,True,True
+entity_000235,VERIFIER_B,CORRECT,구쟁기가 김밥속에,True,True
+entity_000236,VERIFIER_B,CORRECT,구찌 오스테리아 서울,True,True
+entity_000254,VERIFIER_B,CORRECT,김상유 100주년 전시 《쉽게 닳지 않는 사람》展,True,True
+entity_000260,VERIFIER_B,CORRECT,남녘들회국수보쌈,True,True
+entity_000262,VERIFIER_B,CORRECT,낭가,True,True
+entity_000275,VERIFIER_B,CORRECT,녹트,True,True
+entity_000282,VERIFIER_B,CORRECT,닥터로빈 한남,True,True
+entity_000284,VERIFIER_B,CORRECT,단상,True,True
+entity_000288,VERIFIER_B,CORRECT,순천드라마촬영장,True,True
+entity_000292,VERIFIER_B,CORRECT,대박물갈비,True,True
+entity_000293,VERIFIER_B,CORRECT,대진항,True,True
+entity_000294,VERIFIER_B,CORRECT,거제 저도,True,True
+entity_000304,VERIFIER_B,CORRECT,동래점 본점,True,True
+entity_000310,VERIFIER_B,CORRECT,크라잉넛 30주년 기획 전시 ‘말달리자’,True,True
+entity_000316,VERIFIER_B,CORRECT,아차산,True,True
+entity_000326,VERIFIER_B,CORRECT,‘딥 퍼플’ 역사적 내한,True,True
+entity_000328,VERIFIER_B,CORRECT,롯데백화점 본점,True,True
+entity_000336,VERIFIER_B,CORRECT,마케도니아 광장,True,True
+entity_000360,VERIFIER_B,CORRECT,인천 펜타포트 락 페스티벌,True,True
+entity_000365,VERIFIER_B,CORRECT,뮤지컬 드라큘라 (Dracula：The Musical),True,True
+entity_000368,VERIFIER_B,CORRECT,미륵산,True,True
+entity_000379,VERIFIER_B,CORRECT,워터밤,True,True
+entity_000395,VERIFIER_B,CORRECT,카이 나가토,True,True
+entity_000397,VERIFIER_B,CORRECT,잠수교집 보광본점,True,True
+entity_000400,VERIFIER_B,CORRECT,다이센스시 한국 본점,True,True
+entity_000423,VERIFIER_B,CORRECT,싸이 흠뻑쇼,True,True
+entity_000434,VERIFIER_B,CORRECT,신세계백화점 사우스시티점,True,True
+entity_000441,VERIFIER_B,CORRECT,목포명가 삼성점,True,True
+entity_000442,VERIFIER_B,CORRECT,도트블랭킷 삼청한옥점,True,True
+entity_000450,VERIFIER_B,CORRECT,서울식물원,True,True
+entity_000452,VERIFIER_B,CORRECT,긴자 서현점,True,True
+entity_000453,VERIFIER_B,CORRECT,명정루 선릉본점,True,True
+entity_000455,VERIFIER_B,CORRECT,오천그린광장,True,True
+entity_000459,VERIFIER_B,CORRECT,미아회관 성수직영점,True,True
+entity_000460,VERIFIER_B,CORRECT,베니스비엔날레,True,True
+entity_000476,VERIFIER_B,CORRECT,양와당 본점,True,True
+entity_000477,VERIFIER_B,CORRECT,태양 수지동천점,True,True
+entity_000479,VERIFIER_B,CORRECT,그린캠프,True,True
+entity_000495,VERIFIER_B,CORRECT,시장식당 죠난점,True,True
+entity_000502,VERIFIER_B,CORRECT,반야 아재,True,True
+entity_000505,VERIFIER_B,CORRECT,아그라,True,True
+entity_000513,VERIFIER_B,CORRECT,아티틀란 호수,True,True
+entity_000517,VERIFIER_B,CORRECT,단소 제주 애월본점,True,True
+entity_000520,VERIFIER_B,CORRECT,산타아나 화산,True,True
+entity_000522,VERIFIER_B,CORRECT,이천 에덴파라다이스호텔,True,True
+entity_000524,VERIFIER_B,CORRECT,에피세리 콜라쥬,True,True
+entity_000530,VERIFIER_B,CORRECT,신촌삼호복집 역삼점,True,True
+entity_000540,VERIFIER_B,CORRECT,관악산,True,True
+entity_000541,VERIFIER_B,CORRECT,카이 유후인,True,True
+entity_000547,VERIFIER_B,CORRECT,오뎅식당,True,True
+entity_000548,VERIFIER_B,CORRECT,올드바자르,True,True
+entity_000550,VERIFIER_B,CORRECT,오야짬뽕,True,True
+entity_000551,VERIFIER_B,CORRECT,오이너구리,True,True
+entity_000554,VERIFIER_B,CORRECT,옥돔식당,True,True
+entity_000555,VERIFIER_B,CORRECT,옥동식,True,True
+entity_000556,VERIFIER_B,CORRECT,포차포포 옥수점,True,True
+entity_000557,VERIFIER_B,CORRECT,온6.5,True,True
+entity_000559,VERIFIER_B,CORRECT,와이낫,True,True
+entity_000573,VERIFIER_B,CORRECT,육개옥,True,True
+entity_000578,VERIFIER_B,CORRECT,이그니,True,True
+entity_000579,VERIFIER_B,CORRECT,주문진항,True,True
+entity_000586,VERIFIER_B,CORRECT,카이 벳푸,True,True
+entity_000589,VERIFIER_B,CORRECT,두부마을과 돌솥밥 일죽점,True,True
+entity_000606,VERIFIER_B,CORRECT,예스24 라이브홀,True,True
+entity_000607,VERIFIER_B,CORRECT,대한민국 밤밤 페스타,True,True
+entity_000617,VERIFIER_B,CORRECT,순천만국가정원,True,True
+entity_000618,VERIFIER_B,CORRECT,동래정 본점,True,True
+entity_000625,VERIFIER_B,CORRECT,길 위의 리더십,True,True
+entity_000628,VERIFIER_B,CORRECT,조계산 보리밥 원조집,True,True
+entity_000631,VERIFIER_B,CORRECT,순천 낙안읍성,True,True
+entity_000632,VERIFIER_B,CORRECT,조양회관,True,True
+entity_000639,VERIFIER_B,CORRECT,시장식당 죠난점,True,True
+entity_000654,VERIFIER_B,CORRECT,2026 ZICO LIVE: HONG KONG HIGHWAY,True,True
+entity_000664,VERIFIER_B,CORRECT,파주 모티프원&프레농,True,True
+entity_000667,VERIFIER_B,CORRECT,천리포수목원,True,True
+entity_000673,VERIFIER_B,CORRECT,철원 한탄강 물윗길,True,True
+entity_000675,VERIFIER_B,CORRECT,벨라비타 청담점,True,True
+entity_000676,VERIFIER_B,CORRECT,인제 아침가리계곡,True,True
+entity_000687,VERIFIER_B,CORRECT,과테말라 라 아우로라 국제공항,True,True
+entity_000707,VERIFIER_B,CORRECT,토우베,True,True
+entity_000712,VERIFIER_B,CORRECT,파스티피쵸,True,True
+entity_000714,VERIFIER_B,CORRECT,판교장어타운,True,True
+entity_000716,VERIFIER_B,CORRECT,팔향,True,True
+entity_000718,VERIFIER_B,CORRECT,팬케이크 오리지널 스토리,True,True
+entity_000721,VERIFIER_B,CORRECT,페르멘토 한남,True,True
+entity_000741,VERIFIER_B,CORRECT,핀치브런치바,True,True
+entity_000745,VERIFIER_B,CORRECT,다펑완,True,True
+entity_000758,VERIFIER_B,CORRECT,갓잇 한남점,True,True
+entity_000770,VERIFIER_B,CORRECT,헌화로,True,True
+entity_000774,VERIFIER_B,CORRECT,현대아울렛 가산점,True,True
+entity_000783,VERIFIER_B,CORRECT,혼네 10주년 기념 내한공연,True,True
+entity_000784,VERIFIER_B,CORRECT,혼돈,True,True
+entity_000792,VERIFIER_B,CORRECT,카이 기리시마,True,True
+entity_000795,VERIFIER_B,CORRECT,순천만습지,True,True
+entity_000007,ADJUDICATOR,CORRECT,담양 대나무축제,True,True
+entity_000026,ADJUDICATOR,CORRECT,삼척 장미축제,True,True
+entity_000034,ADJUDICATOR,CORRECT,고려청자박물관,True,True
+entity_000035,ADJUDICATOR,CORRECT,충주 관아공원,True,True
+entity_000036,ADJUDICATOR,CORRECT,서울대학교 관악수목원,True,True
+entity_000047,ADJUDICATOR,CORRECT,국립현대미술관,True,True
+entity_000049,ADJUDICATOR,CORRECT,비엔나 궁정극장,True,True
+entity_000056,ADJUDICATOR,CORRECT,스웨덴 동아시아박물관,True,True
+entity_000063,ADJUDICATOR,CORRECT,박수근미술관,True,True
+entity_000090,ADJUDICATOR,CORRECT,의병박물관,True,True
+entity_000103,ADJUDICATOR,CORRECT,CJ 토월극장,True,True
+entity_000108,ADJUDICATOR,CORRECT,국립극장 하늘극장,True,True
+entity_000110,ADJUDICATOR,CORRECT,반포 한강공원,True,True
+entity_000113,ADJUDICATOR,CORRECT,아차산 해맞이전망대,True,True
+entity_000122,ADJUDICATOR,CORRECT,인흥마을,True,True
+entity_000144,ADJUDICATOR,CORRECT,선교장,True,True
+entity_000161,ADJUDICATOR,CORRECT,나 혼자만 레벨업 on ICE,True,True
+entity_000184,ADJUDICATOR,CORRECT,현대아울렛 가산점,True,True
+entity_000198,ADJUDICATOR,CORRECT,강원 속초 척산온천,True,True
+entity_000203,ADJUDICATOR,CORRECT,개성손만두,True,True
+entity_000206,ADJUDICATOR,CORRECT,거시기꼬막식당,True,True
+entity_000216,ADJUDICATOR,CORRECT,김포 쉐프부랑제,True,True
+entity_000220,ADJUDICATOR,CORRECT,양평 사각하늘,True,True
+entity_000226,ADJUDICATOR,CORRECT,선바위 메밀장터 과천점,True,True
+entity_000234,ADJUDICATOR,CORRECT,하인선생 분당 구미점,True,True
+entity_000350,ADJUDICATOR,CORRECT,메이필드호텔 서울,True,True
+entity_000365,ADJUDICATOR,CORRECT,뮤지컬 드라큘라 (Dracula：The Musical),True,True
+entity_000395,ADJUDICATOR,CORRECT,카이 나가토,True,True
+entity_000418,ADJUDICATOR,CORRECT,양평 블룸비스타호텔,True,True
+entity_000434,ADJUDICATOR,CORRECT,신세계백화점 사우스시티점,True,True
+entity_000502,ADJUDICATOR,CORRECT,반야 아재,True,True
+entity_000517,ADJUDICATOR,CORRECT,단소 제주 애월본점,True,True
+entity_000522,ADJUDICATOR,CORRECT,이천 에덴파라다이스호텔,True,True
+entity_000530,ADJUDICATOR,CORRECT,신촌삼호복집 역삼점,True,True
+entity_000541,ADJUDICATOR,CORRECT,카이 유후인,True,True
+entity_000551,ADJUDICATOR,CORRECT,오이너구리,True,True
+entity_000554,ADJUDICATOR,CORRECT,옥돔식당,True,True
+entity_000555,ADJUDICATOR,CORRECT,옥동식,True,True
+entity_000556,ADJUDICATOR,CORRECT,포차포포 옥수점,True,True
+entity_000557,ADJUDICATOR,CORRECT,온6.5,True,True
+entity_000559,ADJUDICATOR,CORRECT,와이낫,True,True
+entity_000573,ADJUDICATOR,CORRECT,육개옥,True,True
+entity_000578,ADJUDICATOR,CORRECT,이그니,True,True
+entity_000586,ADJUDICATOR,CORRECT,카이 벳푸,True,True
+entity_000588,ADJUDICATOR,CORRECT,다이센스시 한국 본점,True,True
+entity_000589,ADJUDICATOR,CORRECT,두부마을과 돌솥밥 일죽점,True,True
+entity_000618,ADJUDICATOR,CORRECT,동래정 본점,True,True
+entity_000649,ADJUDICATOR,CORRECT,지리산 둘레길,True,True
+entity_000662,ADJUDICATOR,CORRECT,죽은 시인의 사회,True,True
+entity_000675,ADJUDICATOR,CORRECT,벨라비타 청담점,True,True
+entity_000687,ADJUDICATOR,CORRECT,과테말라 라 아우로라 국제공항,True,True
+entity_000689,ADJUDICATOR,CORRECT,숙박세일 페스타,True,True
+entity_000690,ADJUDICATOR,CORRECT,신정관온천탕,True,True
+entity_000691,ADJUDICATOR,CORRECT,충주호,True,True
+entity_000705,ADJUDICATOR,CORRECT,조양방직,True,True
+entity_000781,ADJUDICATOR,CORRECT,워커힐 호텔앤리조트,True,True

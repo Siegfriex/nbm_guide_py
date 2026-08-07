@@ -1,0 +1,2227 @@
+{
+  "runId": "llm_run_20260808_resume",
+  "role": "Verifier-A",
+  "modelId": "codex-verifier-a",
+  "promptVersion": "verifier@2",
+  "generatedAt": "2026-08-07T15:39:07.833526+00:00",
+  "inputGeneratorSha256es": {
+    "generator_a.json": "9945ebcaf093eaf0af34b2baf57f469993cfd3dd5660e578e69f90941834e382",
+    "generator_b.json": "33d5f8f233a9bb02e95b1f7d16ccb8ee1879b1cdd19337d815ff89b9e5049af2",
+    "generator_c.json": "fc6f161c2167805c9876a9f599463d22f2d97c3356683a12a8553d119b62ea40"
+  },
+  "articles": [
+    {
+      "articleId": "5168194",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "온6.5",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "낭가",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "파스티피쵸",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5180085",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "명정루 선릉본점",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "북경반점",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "팔향",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5187792",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "벨라비타 청담점",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "에피세리 콜라쥬",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "닥터로빈 한남",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5194018",
+      "verdicts": [
+        {
+          "blockIndex": 0,
+          "normalizedMention": "강화도",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 1,
+          "normalizedMention": "별천지",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "먼치스치즈스테이크",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "조양방직",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5202639",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "오뎅식당 의정부 본점",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "목향원",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "태양 수지동천점",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5209482",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "바당 블루스",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "단소 제주 애월본점",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "모아시",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5207975",
+      "verdicts": [
+        {
+          "blockIndex": 8,
+          "normalizedMention": "2026 카페&베이커리페어",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        },
+        {
+          "blockIndex": 11,
+          "normalizedMention": "고양",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 15,
+          "normalizedMention": "대전 빵택시: 빵티칸 순례",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 15,
+          "normalizedMention": "성심당",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 20,
+          "normalizedMention": "2026 대전빵축제",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        },
+        {
+          "blockIndex": 20,
+          "normalizedMention": "대전 빵빵런 2026",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        },
+        {
+          "blockIndex": 23,
+          "normalizedMention": "빵트레일런 2026",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        },
+        {
+          "blockIndex": 26,
+          "normalizedMention": "코리아 커피&디저트 페스티벌",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        },
+        {
+          "blockIndex": 29,
+          "normalizedMention": "2026 서울 카페&베이커리페어 시즌1",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 37,
+          "normalizedMention": "성심당 본점",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5200560",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "니하오 차이나",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 3,
+          "normalizedMention": "유니온페이",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 3,
+          "normalizedMention": "유니온페이 인터내셔날",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "니하오 차이나",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "네이버페이",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 11,
+          "normalizedMention": "알리페이",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 11,
+          "normalizedMention": "위챗페이",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5166117",
+      "verdicts": [
+        {
+          "blockIndex": 0,
+          "normalizedMention": "흑백요리사: 요리 계급 전쟁2",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 1,
+          "normalizedMention": "GS25",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 2,
+          "normalizedMention": "CU",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "세븐일레븐",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "이마트24",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "맘스터치",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "푸라닭 치킨",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5208065",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "롯데백화점 본점",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "VENUE",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_NAMED_RETAIL_VENUE"
+        },
+        {
+          "blockIndex": 2,
+          "normalizedMention": "롯데백화점",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "신세계백화점 본점",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "VENUE",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_NAMED_RETAIL_VENUE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "신세계백화점",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "더 현대",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "더현대 서울",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "무역센터점",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5179259",
+      "verdicts": []
+    },
+    {
+      "articleId": "5190776",
+      "verdicts": [
+        {
+          "blockIndex": 18,
+          "normalizedMention": "서울대학교병원",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5187832",
+      "verdicts": [
+        {
+          "blockIndex": 8,
+          "normalizedMention": "더케이부산병원",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5187391",
+      "verdicts": [
+        {
+          "blockIndex": 4,
+          "normalizedMention": "ICU, 희망의 기록",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "대한중환자의학회",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5210752",
+      "verdicts": [
+        {
+          "blockIndex": 4,
+          "normalizedMention": "금룡",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "명월관",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "워커힐 호텔앤리조트",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "더 그레이트 홍연",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "조선 팰리스 서울 강남",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "온:테이블",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "조각보 키친",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 13,
+          "normalizedMention": "더 라운지",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 15,
+          "normalizedMention": "호라이즌 라운지",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 17,
+          "normalizedMention": "더 로그",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 21,
+          "normalizedMention": "오이라세 계류 호텔 by 호시노 리조트",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 24,
+          "normalizedMention": "회수다옥",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5193172",
+      "verdicts": [
+        {
+          "blockIndex": 3,
+          "normalizedMention": "JW 메리어트 동대문 스퀘어 서울",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "JW 메리어트 동대문 스퀘어 서울",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "아망떼 델 망고",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "TWG",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "더 라운지",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5184969",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "골든듀",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 3,
+          "normalizedMention": "골든듀",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "반클리프 아펠",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 6,
+          "normalizedMention": "반클리프 아펠",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "불가리",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 9,
+          "normalizedMention": "불가리",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "쇼메",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 12,
+          "normalizedMention": "쇼메",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5170666",
+      "verdicts": []
+    },
+    {
+      "articleId": "5210310",
+      "verdicts": [
+        {
+          "blockIndex": 10,
+          "normalizedMention": "기상청 날씨누리",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5203626",
+      "verdicts": [
+        {
+          "blockIndex": 5,
+          "normalizedMention": "제주",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "대전",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "세종",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 9,
+          "normalizedMention": "대구",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 9,
+          "normalizedMention": "전주",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "강릉",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "속초",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5167628",
+      "verdicts": [
+        {
+          "blockIndex": 0,
+          "normalizedMention": "로카르노 국제영화제",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 0,
+          "normalizedMention": "여행과 나날",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 2,
+          "normalizedMention": "삿포로",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 8,
+          "normalizedMention": "굿 포 낫씽",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5184287",
+      "verdicts": [
+        {
+          "blockIndex": 2,
+          "normalizedMention": "Like I Do",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 2,
+          "normalizedMention": "아카이브아침",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5206928",
+      "verdicts": [
+        {
+          "blockIndex": 3,
+          "normalizedMention": "와룡자연휴양림",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 3,
+          "normalizedMention": "장수",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "렛츠런팜",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 4,
+          "normalizedMention": "의암사",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "고원힐링캠핑장",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "비와야폭포",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "용연동굴",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "태백",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 9,
+          "normalizedMention": "제11회 한강·낙동강 발원지 축제",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        },
+        {
+          "blockIndex": 9,
+          "normalizedMention": "쿨시네마 페스티벌",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": false,
+          "reasonCode": "MAP_FLAG_EVENT_NOT_GEOCODED"
+        }
+      ]
+    },
+    {
+      "articleId": "5194024",
+      "verdicts": [
+        {
+          "blockIndex": 5,
+          "normalizedMention": "냅코 프로젝트",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 5,
+          "normalizedMention": "스윙 데이즈_암호명 A",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 12,
+          "normalizedMention": "충무아트센터",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5193266",
+      "verdicts": []
+    },
+    {
+      "articleId": "5167948",
+      "verdicts": [
+        {
+          "blockIndex": 12,
+          "normalizedMention": "어롼비",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 12,
+          "normalizedMention": "어롼비 등대",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 12,
+          "normalizedMention": "컨딩국립공원",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 14,
+          "normalizedMention": "롱판공원",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 14,
+          "normalizedMention": "풍취사",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 15,
+          "normalizedMention": "대만원주민문화공원",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 25,
+          "normalizedMention": "승리성촌",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 25,
+          "normalizedMention": "승리성촌 창의생활원구",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 29,
+          "normalizedMention": "화전 조찬",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 37,
+          "normalizedMention": "아다지오 다펑베이",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 37,
+          "normalizedMention": "아다지오 다펑베이 호텔",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 39,
+          "normalizedMention": "칸하이 미술관",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 41,
+          "normalizedMention": "푸리마 비스트로",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 43,
+          "normalizedMention": "두아 켄팅 호텔",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5191853",
+      "verdicts": [
+        {
+          "blockIndex": 2,
+          "normalizedMention": "룸 포 원더: 상상의 문을 열다",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "EVENT",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_EXHIBITION_EVENT"
+        },
+        {
+          "blockIndex": 11,
+          "normalizedMention": "그라운드시소 이스트",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    },
+    {
+      "articleId": "5176810",
+      "verdicts": [
+        {
+          "blockIndex": 0,
+          "normalizedMention": "얼굴 만들기",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "blockIndex": 1,
+          "normalizedMention": "얼굴 만들기",
+          "generatorRoles": [
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "우주 농업",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        }
+      ]
+    },
+    {
+      "articleId": "5184387",
+      "verdicts": [
+        {
+          "blockIndex": 1,
+          "normalizedMention": "작별하지 않는다",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_BOOK_TITLE"
+        },
+        {
+          "blockIndex": 1,
+          "normalizedMention": "전미도서비평가협회상",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "EVENT",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_AWARD_EVENT"
+        }
+      ]
+    },
+    {
+      "articleId": "5183296",
+      "verdicts": [
+        {
+          "blockIndex": 5,
+          "normalizedMention": "광화문",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "PLACE_POI",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_PHYSICAL_LANDMARK"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "BTS",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT_WITH_CORRECTION",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": "CULTURE_TOPIC",
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "TYPE_PERFORMING_ACT"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "경복궁",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 7,
+          "normalizedMention": "왕의 길",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "근정문",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 10,
+          "normalizedMention": "흥례문",
+          "generatorRoles": [
+            "Generator-A",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 15,
+          "normalizedMention": "하이브",
+          "generatorRoles": [
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 22,
+          "normalizedMention": "광화문 광장",
+          "generatorRoles": [
+            "Generator-B",
+            "Generator-C"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 22,
+          "normalizedMention": "광화문광장",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        },
+        {
+          "blockIndex": 22,
+          "normalizedMention": "숭례문",
+          "generatorRoles": [
+            "Generator-A"
+          ],
+          "verdict": "ACCEPT",
+          "correctedMentionText": null,
+          "correctedNormalizedMention": null,
+          "correctedKeyType": null,
+          "correctedShouldResolve": null,
+          "correctedShouldMap": null,
+          "reasonCode": "LITERAL_SOURCE_EVIDENCE"
+        }
+      ]
+    }
+  ]
+}

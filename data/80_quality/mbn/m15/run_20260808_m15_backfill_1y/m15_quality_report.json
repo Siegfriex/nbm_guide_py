@@ -1,0 +1,26 @@
+{
+  "runId": "run_20260808_m15_backfill_1y",
+  "status": "M15_PRE_LLM_BACKFILL_COMPLETE",
+  "periodStart": "2025-08-08T00:00:00+09:00",
+  "periodEnd": "2025-12-31T23:59:59+09:00",
+  "existingIndexCount": 1422,
+  "backfillIndexCount": 875,
+  "combinedIndexCount": 2297,
+  "existingEligibleCount": 461,
+  "backfillEligibleCount": 283,
+  "combinedEligibleCount": 744,
+  "backfillBodyParseStatus": {
+    "ok": 283
+  },
+  "combinedBodyParseStatus": {
+    "ok": 744
+  },
+  "candidateMentionCount": 4523,
+  "mappableCandidateCount": 1615,
+  "parserVersion": "mbn_article_parser@1",
+  "indexParserVersion": "mbn_index_parser@1",
+  "entityPipelineVersion": "culture_key_rules_v4_context_gate_score_rebalance@1",
+  "llmVerificationStatus": "PENDING_INDEPENDENT_CHECKPOINTS",
+  "providerResolutionStatus": "NOT_STARTED",
+  "generatedAt": "2026-08-07T21:49:05.221173+00:00"
+}

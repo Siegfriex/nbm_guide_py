@@ -1,0 +1,56 @@
+{
+  "reviewPacketVersion": "human_gold_v1@1",
+  "generatedAt": "2026-08-07T14:47:36.387150+00:00",
+  "sourceBranch": "nbM_GUIDE_PY",
+  "sourceCommit": "1b34c95b47fd9d4a0e0efa1e8405577678658148",
+  "pilotManifestSha256": "896d76d833367d74247b16d20e9a2562226a6e9354f088fdfca35bf3f862c4c8",
+  "bodyArtifactSha256": "20edcfd604fad8d169d20465ebab76d06481d5dec7dcf62651b3cda6060afb8c",
+  "bodyBlockArtifactSha256": "344ed0f17c65422e03dcb34cfb7305a16b4503089914c1d07ea385eb04544b58",
+  "labelAuthorityTarget": "HUMAN_GOLD_SINGLE_REVIEWER",
+  "humanGoldCompleted": false,
+  "files": [
+    {
+      "path": "human_annotation_guide.md",
+      "bytes": 3253,
+      "sha256": "8fd890ccb0d7bb80182a72ee6b9adc9cf2cd4c9539afa5683d8eb544a1eea4cf",
+      "rows": null
+    },
+    {
+      "path": "human_gold_article_review.csv",
+      "bytes": 5088,
+      "sha256": "2ff35e8a31eda0f7f37d0085904d711ecc7a7403287d4472f061896bc596f748",
+      "rows": 20
+    },
+    {
+      "path": "human_gold_blindness_check.json",
+      "bytes": 639,
+      "sha256": "d1de284f13f16772bbfb0483670a120be5e4e7dda58cae4fe4578fef917bb7d2",
+      "rows": null
+    },
+    {
+      "path": "human_gold_mentions.csv",
+      "bytes": 238,
+      "sha256": "ee1c1acc4b07ea2a27f8ab0e9b2653bde4a6afda3ac01fabf570ca456a1d5f8c",
+      "rows": 0
+    },
+    {
+      "path": "human_gold_packet_validation.json",
+      "bytes": 586,
+      "sha256": "cd641af3f4326333711f1169cea59c0c290cad67d23495d2befc1e624319736e",
+      "rows": null
+    },
+    {
+      "path": "human_review_packet.md",
+      "bytes": 110472,
+      "sha256": "a99f7bed0b79285ba22757d19e68e2463750a8f3cde1890b68a3f9eb45cec67a",
+      "rows": null
+    },
+    {
+      "path": "input_inventory.csv",
+      "bytes": 5042,
+      "sha256": "5d9bf9f415d37a433d3b0fa8ae4782d02495f0b6cb0404baf6352a28d6dcc6eb",
+      "rows": 27
+    }
+  ],
+  "manifestNote": "artifact_manifest.json is excluded from files because a file cannot recursively contain its own final SHA-256."
+}

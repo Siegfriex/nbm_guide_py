@@ -1,0 +1,21 @@
+articleId,authorRaw,authorName,authorEmail,authorParseMethod,authorParseStatus
+5210752,글 이승연 매경 시티라이프부 기자lee.seungyeon@mk.co.kr 사진 각 호텔 및 브랜드,이승연,기자lee.seungyeon@mk.co.kr,b_tag_following_text,found
+5210310,글 송이령(프리랜서) 일러스트 프리픽,송이령,,b_tag_following_text,found
+5209482,글과 사진 류주현,류주현,,b_tag_following_text,found
+5208065,글 변덕호(매경에이엑스) 기자 사진 각 백화점,변덕호,,b_tag_following_text,found
+5207975,park.chaneun@mk.co.kr,,park.chaneun@mk.co.kr,regex_email_only,partial
+5203626,,,,not_found,not_found
+5202639,글과 사진 최유진,최유진,,b_tag_following_text,found
+5200560,글 박찬은 기자 사진 중국주서울관광사무소,박찬은,,b_tag_following_text,found
+5194018,글과 사진 최유진,최유진,,b_tag_following_text,found
+5193172,글 박찬은 기자(park.chaneun@mk.co.kr),박찬은,park.chaneun@mk.co.kr,b_tag_following_text,found
+5190776,"글 권이현(칼럼니스트) 사진 및 일러스트 게티이미지뱅크, 픽사베이",권이현,,b_tag_following_text,found
+5187832,tgar1@mbn.co.kr,,tgar1@mbn.co.kr,regex_email_only,partial
+5187792,글과 사진 류주현,류주현,,b_tag_following_text,found
+5187391,이상주기자,이상주,,regex_tail_reporter_suffix,found
+5184969,글 박윤선(기업커뮤니케이션&컨설팅그룹 네오메디아 대표) 사진 각 브랜드,박윤선,,b_tag_following_text,found
+5180085,글과 사진 최유진,최유진,,b_tag_following_text,found
+5179259,"글 변시영(상담심리전문가(Ph.D), 『참 괜찮은 나』 외 다수 저서) 일러스트 프리픽",변시영,,b_tag_following_text,found
+5170666,글 송이령(프리랜서) 사진 게티이미지뱅크,송이령,,b_tag_following_text,found
+5168194,글과 사진 류주현,류주현,,b_tag_following_text,found
+5166117,"글 이하린(매경에이엑스) 기자] [사진 CU, 넷플릭스",이하린,,b_tag_following_text,found

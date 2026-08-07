@@ -1,0 +1,11 @@
+﻿contractField,value
+audit_scope,03a LOCAL_ONLY pilot artifacts; descriptive audit only
+candidate_rows,462
+area_rows,337
+event_rows,6
+event_high_rows,0
+dom_blocks,372
+true_dom_xpath_rows,0
+proxy_hash_match_rate,1.0
+gold_review_status,NOT_REVIEWED: no precision/recall claim
+sampling_seed,20260807

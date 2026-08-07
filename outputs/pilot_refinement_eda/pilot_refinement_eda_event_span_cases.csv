@@ -1,0 +1,25 @@
+﻿articleId,blockIndex,goldMention,candidateMentions,diagnosticStatus,diagnosticCause,goldShouldMap
+5207975,8,2026 카페&베이커리페어 시즌2,베이커리페어,SPAN_OR_NORMALIZATION_MISMATCH,ampersand/space breaks the regex character class; suffix-side span emitted,False
+5207975,11,2026 카베페 시즌2,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,13,고양 카페&베이커리페어 시즌1,베이커리페어,SPAN_OR_NORMALIZATION_MISMATCH,ampersand/space breaks the regex character class; suffix-side span emitted,False
+5207975,14,2026 카베페 시즌2,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,19,대전 빵빵런,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,20,대전 빵빵런 2026,대전빵축제,SPAN_OR_NORMALIZATION_MISMATCH,same-block candidate differs from Gold canonical mention,False
+5207975,20,2026 대전빵축제,대전빵축제,SPAN_OR_NORMALIZATION_MISMATCH,candidate is a strict substring; year/location/season prefix was lost,False
+5207975,21,정선 빵트레일런,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,22,2026 정선 빵트레일런,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,23,빵트레일런 2026,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,23,정선 빵트레일런,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,25,2025 정선 빵트레일런,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,26,코리아 커피&디저트 페스티벌,—,NO_EVENT_CANDIDATE_SAME_BLOCK,pattern did not emit a same-block candidate,False
+5207975,27,코커디,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5207975,28,코리아 커피&디저트 페스티벌,—,NO_EVENT_CANDIDATE_SAME_BLOCK,pattern did not emit a same-block candidate,False
+5207975,29,2026 서울 카페& 베이커리페어 시즌1,베이커리페어,SPAN_OR_NORMALIZATION_MISMATCH,ampersand/space breaks the regex character class; suffix-side span emitted,False
+5207975,29,2026 서울 카베페 2,베이커리페어,SPAN_OR_NORMALIZATION_MISMATCH,same-block candidate differs from Gold canonical mention,False
+5207975,30,서울 카페& 베이커리페어,베이커리페어,SPAN_OR_NORMALIZATION_MISMATCH,ampersand/space breaks the regex character class; suffix-side span emitted,False
+5207975,32,2026 서울 카페& 베이커리페어 시즌1,베이커리페어,SPAN_OR_NORMALIZATION_MISMATCH,ampersand/space breaks the regex character class; suffix-side span emitted,False
+5207975,35,2025 대전빵축제,—,NO_EVENT_CANDIDATE_SAME_BLOCK,pattern did not emit a same-block candidate,False
+5200560,3,"Easy Pay, Easy Go",—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5193172,7,아망떼 델 망고 애프터눈 티 론칭 파티,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5170666,8,금연PT 추천받기,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False
+5170666,8,금연PT 권유하기,—,NO_EVENT_CANDIDATE_SAME_BLOCK,event name lacks the current suffix lexicon,False

@@ -1,0 +1,2 @@
+queryId,articleId,cultureKeyId,keyType,providerRoute,queryText,regionHint,categoryHint,evidenceBlockIndexes,cultureKeyScore,priority,queryHash,queryStatus,queryBuilderVersion,resolutionStatus,resolutionMode
+pilot_query_001,5180085,5180085_key_084,VENUE,PLACE_PROVIDER,선릉본점 먹어,먹어,restaurant,1,0.765,1,83a1fe65a8d91c4f55daea85b70ac625fdacfdcffce6ea87031ce590633cbf4d,PENDING_PROVIDER,query_builder@1,NOT_QUERIED,DRY_RUN_LOCAL_ONLY

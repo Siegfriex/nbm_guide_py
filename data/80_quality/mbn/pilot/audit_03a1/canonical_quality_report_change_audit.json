@@ -1,0 +1,21 @@
+{
+  "path": "data/80_quality/article_body_validation_report.json",
+  "headSha256": "930b3aaea66c6b53143ca9c37cec3784794a23bd9f55cdd10b8fceab2a73bbe0",
+  "workingTreeSha256": "4009b61ff044d0fe3a1bd0f6e49c894e201fd98c54760f28443b996fc354d9d9",
+  "headExecutionTimestamp": "2026-08-07T11:36:17.714558+00:00",
+  "workingTreeExecutionTimestamp": "2026-08-07T12:12:14.989879+00:00",
+  "changedTopLevelFields": [
+    "executionTimestamp"
+  ],
+  "refinementFinalExecutionTimestamp": "2026-08-07T12:55:32.719518+00:00",
+  "relativeToRefinementFinal": "PRECEDES_REFINEMENT_FINAL",
+  "changedValues": {
+    "executionTimestamp": {
+      "head": "2026-08-07T11:36:17.714558+00:00",
+      "workingTree": "2026-08-07T12:12:14.989879+00:00"
+    }
+  },
+  "classification": "EXPECTED_REFRESH",
+  "provenanceWarning": false,
+  "explanation": "Only executionTimestamp changed; coverage, counts, warnings, and qualityStatus are unchanged. The validation refresh timestamp precedes the 03a.1 final refinement timestamp."
+}

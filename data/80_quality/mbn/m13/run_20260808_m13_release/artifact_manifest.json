@@ -1,0 +1,60 @@
+{
+  "sourceCommit": "afe4d570cea3aa17ac05fe98e85cf5cc0a6a8439",
+  "status": "M13_RELEASE_BLOCKED",
+  "files": [
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/frontend_projection_compatibility.parquet",
+      "bytes": 6846,
+      "sha256": "32bff69fe9d742e4024d4386d3cc2eb6d33ac850f926ee6b13534a5442ce981b",
+      "rows": 8
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/frontend_fk_preflight.parquet",
+      "bytes": 1490,
+      "sha256": "e79cb5f1c5d0562caf48a48d8562511744b6439145c227d33f4bb1f4fe59c09c",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/article_projection_exclusions.parquet",
+      "bytes": 1490,
+      "sha256": "e79cb5f1c5d0562caf48a48d8562511744b6439145c227d33f4bb1f4fe59c09c",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/recommendation_projection_exclusions.parquet",
+      "bytes": 1490,
+      "sha256": "e79cb5f1c5d0562caf48a48d8562511744b6439145c227d33f4bb1f4fe59c09c",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/m13_final_gate.json",
+      "bytes": 149,
+      "sha256": "f070e2f9ba1645fbc8ef7880055feb41ac4e5a3e638ccee39ee18d0150000740",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/m13_completion_report.md",
+      "bytes": 131,
+      "sha256": "cc1581d4090cc7708ab54440eb19529242bda3f32e0534b4adae62a37dba9e3a",
+      "rows": null
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/frontend_image_provenance_report.parquet",
+      "bytes": 1490,
+      "sha256": "e79cb5f1c5d0562caf48a48d8562511744b6439145c227d33f4bb1f4fe59c09c",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/place_projection_exclusions.parquet",
+      "bytes": 1490,
+      "sha256": "e79cb5f1c5d0562caf48a48d8562511744b6439145c227d33f4bb1f4fe59c09c",
+      "rows": 0
+    },
+    {
+      "path": "data/80_quality/mbn/m13/run_20260808_m13_release/frontend_schema_preflight.json",
+      "bytes": 608,
+      "sha256": "14d25e2608ea252034cc60256bdfb9443c29655db320aaba9a1e851c650150e4",
+      "rows": null
+    }
+  ]
+}

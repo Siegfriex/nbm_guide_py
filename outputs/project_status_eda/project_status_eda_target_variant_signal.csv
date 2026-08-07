@@ -1,0 +1,4 @@
+﻿metric,status,reason
+precision_recall,NOT_COMPUTED,Gold is NOT_REVIEWED; no supervised performance target exists.
+detector_comparison,NOT_COMPUTED,refinement iterationsRun=0; gate is blocked.
+map_accuracy,NOT_COMPUTED,providerCallsMade=0; coordinatesGenerated=0.

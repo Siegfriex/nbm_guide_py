@@ -1,0 +1,6 @@
+{
+  "section": "life",
+  "sourceSurvey": "data/10_raw/mbn/backfill_20250808_20251231/index/mbn_life_backfill.source.json",
+  "sourceSha256": "18b61ba91425f2fc2b8341046dcb8fd9eee27ec6936a6845c1290fa65eb17f96",
+  "rows": 154
+}

@@ -1,0 +1,11 @@
+ruleVersion: culture_key_rules_v2_baseline_replay
+description: Unchanged v1 cascade (src/text/culture_key_rules.py) — first real evaluation
+  against reviewed Gold.
+extractionVersion: culture_key_rules@1
+scoreWeights:
+  heading: 0.35
+  context: 0.25
+  pattern: 0.2
+  hashtag: 0.1
+  label: 0.1
+areaRule: suffix_regex (시/도/군/구/읍/면/동/리, road/address pattern)

@@ -1,0 +1,2 @@
+sourceLabeledArticleCount,bodyEligibleArticleCount,bodyParsedArticleCount,entityExtractionEligibleArticleCount,extractedArticleCount,articlesWithoutMention,mentionCount,duplicateMentionId,nullMentionId,invalidArticleFK,invalidBlockFK
+461,461,461,461,426,35,2901,0,0,0,0

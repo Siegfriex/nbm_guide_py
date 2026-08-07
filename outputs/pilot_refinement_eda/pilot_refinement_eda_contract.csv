@@ -1,0 +1,6 @@
+﻿field,value,meaning
+primary_target,mappableCandidatePrecision,mappable candidate exact-match precision; acceptance threshold 0.85
+secondary_target,per-type precision,AREA/VENUE/EVENT exact-match diagnostic
+evaluation_grain,articleId + keyType + canonical mention,"set-based, not block-aligned"
+gold_provenance,ai_panel_independent_read,AI-panel review; not domain-expert human review
+final_verdict,RULE_BASELINE_STOP,"no iteration met the acceptance gate after 3 iterations; v4 still fails: ['mappableCandidatePrecision_ok', 'highConfidenceFalsePositiveCount_ok', 'spanBoundaryFailureCount_ok']"

@@ -1,0 +1,23 @@
+{
+  "runId": "run_20260808_pre_api",
+  "stage": "02_adjudication",
+  "completedAt": "2026-08-07T15:59:26.836675+00:00",
+  "labelAuthority": "AUTONOMOUS_LLM_GOLD",
+  "generatedAt": "2026-08-07T15:59:26.830927+00:00",
+  "totalCandidateGroups": 137,
+  "statusCounts": {
+    "LLM_GOLD_CONFIRMED": 81,
+    "LLM_GOLD_PROVISIONAL": 42,
+    "LLM_REJECT": 12,
+    "LLM_CONFLICT": 2
+  },
+  "confirmedHallucinatedSpanCount": 0,
+  "confirmedMissingEvidenceCount": 0,
+  "needsAdjudicationCount": 2,
+  "rejectedCount": 12,
+  "verifierHardRejectCount": 1,
+  "generatorAgreementMax": 1.0,
+  "verifierAgreementMax": 1.0,
+  "confirmedEvidenceCoverage": 1.0,
+  "confirmedLiteralSpanValidity": 1.0
+}

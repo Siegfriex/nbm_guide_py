@@ -1,0 +1,16 @@
+claimId,claimText,verdict,supportingArtifacts,recomputedEvidence,counterEvidence,severity,confidence,notes
+C1,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C2,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C3,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C4,See audit prompt,PARTIALLY_VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C5,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C6,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C7,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C8,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C9,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C10,See audit prompt,FALSIFIED,audit outputs,False,,HIGH,HIGH,QUERY_READY is not a resolved real-world place.
+C11,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C12,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C13,See audit prompt,VERIFIED,audit outputs,True,,INFO,HIGH,QUERY_READY is not a resolved real-world place.
+C14,See audit prompt,FALSIFIED,audit outputs,False,,HIGH,HIGH,QUERY_READY is not a resolved real-world place.
+C15,See audit prompt,FALSIFIED,audit outputs,False,provider_request_drafts_verified MISSING,HIGH,HIGH,QUERY_READY is not a resolved real-world place.

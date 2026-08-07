@@ -1,0 +1,7 @@
+{
+  "goldProvenance": "ai_panel_independent_read",
+  "goldProvenanceNote": "AI-panel independent read (general-purpose subagent, blind to automatic extractor output) — not a domain-expert human review; treat as a strong reviewed baseline, re-audit before high-stakes use.",
+  "producedAt": "2026-08-07T12:43:25.189551+00:00",
+  "producedBy": "4 parallel general-purpose subagents, one per 5-article chunk, each reading only raw article blocks (no automatic-candidate exposure)",
+  "totalRows": 412
+}
