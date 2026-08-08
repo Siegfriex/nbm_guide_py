@@ -3,11 +3,17 @@
 
 from __future__ import annotations
 
+import json
 import re
+import sys
 from pathlib import Path
 
-
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT / "src"))
+
+from portfolio.validation import inspect_release_value  # noqa: E402
+
+
 EXCLUDED_PARTS = {".git", ".venv", "__pycache__", ".pytest_cache", ".ipynb_checkpoints"}
 TEXT_SUFFIXES = {".md", ".py", ".json", ".yaml", ".yml", ".txt", ".csv", ".toml", ".ipynb"}
 PATTERNS = {
@@ -30,6 +36,11 @@ def main() -> int:
         for label, pattern in PATTERNS.items():
             if pattern.search(text):
                 findings.append((path.relative_to(ROOT).as_posix(), label))
+
+    release_root = ROOT / "data" / "public_release"
+    for path in release_root.rglob("*.json"):
+        payload = json.loads(path.read_text(encoding="utf-8"))
+        inspect_release_value(payload, path.relative_to(ROOT).as_posix(), findings)
     for path, label in findings:
         print(f"{label}: {path}")
     print(f"findings={len(findings)}")

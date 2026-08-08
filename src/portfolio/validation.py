@@ -11,6 +11,35 @@ from typing import Any
 from .io import load_json
 
 
+FORBIDDEN_RELEASE_KEYS = {
+    "rawbody",
+    "cleanbody",
+    "bodyblocks",
+    "rawhtml",
+    "providerrawresponse",
+    "embeddingvector",
+    "apikey",
+    "servicekey",
+    "authorization",
+    "credential",
+    "prompt",
+}
+
+
+def inspect_release_value(value: object, path: str, findings: list[tuple[str, str]]) -> None:
+    """공개 release JSON에 금지 필드나 전체 vector 형태가 없는지 재귀 검사한다."""
+    if isinstance(value, dict):
+        for key, child in value.items():
+            if key.lower() in FORBIDDEN_RELEASE_KEYS:
+                findings.append((path, f"forbidden_release_key:{key}"))
+            inspect_release_value(child, path, findings)
+    elif isinstance(value, list):
+        if len(value) >= 128 and all(isinstance(item, (int, float)) for item in value):
+            findings.append((path, "full_numeric_vector"))
+        for child in value:
+            inspect_release_value(child, path, findings)
+
+
 def sha256_file(path: Path) -> str:
     """파일의 SHA-256을 chunk 단위로 계산한다."""
     digest = hashlib.sha256()
