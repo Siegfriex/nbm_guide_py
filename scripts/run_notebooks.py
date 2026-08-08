@@ -48,6 +48,9 @@ def main() -> int:
             resources={"metadata": {"path": str(ROOT)}},
         )
         client.execute()
+        for cell in notebook.cells:
+            # 실행 시각은 검증 결과가 아니며 byte 재현성을 깨므로 저장 전에 제거한다.
+            cell.metadata.pop("execution", None)
         nbformat.write(notebook, path)
         print(f"PASS {name}")
     return 0
