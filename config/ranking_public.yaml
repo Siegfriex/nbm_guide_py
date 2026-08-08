@@ -1,0 +1,28 @@
+rankingVersion: ranking_v1
+authority: HEURISTIC_EXPLAINABLE_CONTENT_BASED
+missingFeaturePolicy: available_feature_normalization
+articleBodySimilarity:
+  recipeVersion: m9_body_only@1
+  maxWeight: 0.70
+  top3MeanWeight: 0.30
+candidateSets:
+  C1_DISCOVER_RELATED_ARTICLE:
+    semantic: 0.70
+    context: 0.15
+    editorialWeak: 0.05
+    recency: 0.10
+    mmrLambda: 0.75
+  C2_DISCOVER_LINKED_ENTITY:
+    semantic: 0.60
+    direct: 0.30
+    temporal: 0.10
+  C3_GUIDE_RELATED_CONTENT:
+    semantic: 0.55
+    direct: 0.35
+    recency: 0.10
+    mmrLambda: 0.80
+  C4_GUIDE_NEARBY_ENTITY:
+    geo: 0.55
+    entitySemantic: 0.25
+    temporal: 0.15
+    context: 0.05

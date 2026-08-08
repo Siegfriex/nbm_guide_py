@@ -1,0 +1,32 @@
+version: public_taxonomy_layers_v1
+policy: 서로 다른 권위의 label을 하나의 taxonomy truth로 합치지 않는다.
+layers:
+  editorial:
+    authority: OBSERVED_MBN_EDITORIAL_LABEL
+    role: 기사 제목과 bracket에서 관찰된 weak editorial signal
+  provider:
+    authority: TOURAPI_CLASSIFICATION
+    fields: [contentTypeId, lclsSystm1, lclsSystm2, lclsSystm3]
+    role: provider 검색 결과의 관광 분류 근거
+  product:
+    authority: DOCS_PRODUCT_TAXONOMY_V2_1
+    categories:
+      - performance
+      - exhibition
+      - music
+      - food
+      - beauty-fashion
+      - broadcast-media
+      - healing
+      - activity
+mappingPolicy:
+  exactProviderRule: 명시적인 ContentTypeId와 lcls prefix 규칙만 사용한다.
+  literalEvidenceRule: provider 또는 MBN evidence에 literal token이 있을 때만 보조한다.
+  unknown: 근거가 부족하면 UNKNOWN을 유지하고 frontend primary Place에서 제외한다.
+currentPublicRelease:
+  mappedPlaces: 19
+  unmappedPlaces: 6
+  promotionMethod:
+    RULE_EXACT: 19
+    BGE_EVIDENCE: 0
+    BGE_LLM_CONSENSUS: 0

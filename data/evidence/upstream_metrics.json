@@ -1,0 +1,30 @@
+{
+  "candidateSetCounts": {
+    "C1_DISCOVER_RELATED_ARTICLE": 9226,
+    "C2_DISCOVER_LINKED_ENTITY": 2308,
+    "C3_GUIDE_RELATED_CONTENT": 1230,
+    "C4_GUIDE_NEARBY_ENTITY": 320
+  },
+  "m11CandidateCount": 13084,
+  "m12SelectedTopKCount": 7522,
+  "sampleFiles": [
+    {
+      "bytes": 5785,
+      "path": "data/public_samples/geo_resolution_sample.parquet",
+      "rows": 60,
+      "sha256": "360d7e1437fecee95b8d8e966a6ba2a9a59ec80d69d8c02f9f6687ef46123e79"
+    },
+    {
+      "bytes": 31073,
+      "path": "data/public_samples/ranking_feature_sample.parquet",
+      "rows": 120,
+      "sha256": "fe7cf93ae0906f7f30d52f9c65d81b3b51cc1b29a6b175a89c51f8a9310f7791"
+    },
+    {
+      "bytes": 12434,
+      "path": "data/public_samples/semantic_relation_sample.parquet",
+      "rows": 100,
+      "sha256": "ab6e031f2c72897d8c43dfb35d7fd9027465295c72cc8dab668f462f4988d2b3"
+    }
+  ]
+}

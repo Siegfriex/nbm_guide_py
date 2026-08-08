@@ -1,0 +1,40 @@
+{
+  "evidenceVersion": "vercel_capture_v1",
+  "capturedAt": "2026-08-08T00:00:00+09:00",
+  "baseUrl": "https://mbn-guide-front.vercel.app/",
+  "tool": "agent-browser Playwright-compatible browser automation",
+  "deployedBundle": {
+    "path": "/assets/index-DA6F9xmu.js",
+    "bytes": 333612,
+    "sha256": "034c89371783ea2cd7cbc5157254180cd05eea7f3de589d27536c077ff8781a4",
+    "embeddedReleaseId": "mbn-guide-701011c9608e4524",
+    "embeddedReleaseProfile": "MINIMAL_SAFE_RELEASE_V1_1"
+  },
+  "routes": [
+    {
+      "route": "/guide",
+      "screenshot": "docs/images/vercel/guide.png",
+      "sha256": "7a698ad70f7f5fcf7a2d1a0fb6acad2e896ca02041872b28ee8773e52279bc80",
+      "observed": ["19 place buttons", "map region", "category filters"]
+    },
+    {
+      "route": "/place/place_0001",
+      "screenshot": "docs/images/vercel/place-detail.png",
+      "sha256": "c3f1f1df3fc3e85798ea49f882525ba33084c83a51348be8bd520c976f987e11",
+      "observed": ["whyItMatters", "MBN source article links", "no live projection", "no active offer"]
+    },
+    {
+      "route": "/discover",
+      "screenshot": "docs/images/vercel/discover.png",
+      "sha256": "42a586418632ffd41778ab5d3c24ae9956d1f949a9fd1e1a9ca532217ddb449e",
+      "observed": ["ARTICLE-LED DISCOVER", "ranked related articles", "semantic similarity"]
+    },
+    {
+      "route": "/live",
+      "screenshot": "docs/images/vercel/live.png",
+      "sha256": "2906373ead25c0763efba29582fdce935c7352c1b97acdc359cd221b6c9c090b",
+      "observed": ["no session projection", "live provider unavailable"]
+    }
+  ],
+  "claimBoundary": "배포 화면과 embedded releaseId는 검증했지만 상시 가용성, commerce backend, LiveSession/Offer 공급을 주장하지 않는다."
+}

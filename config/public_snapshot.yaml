@@ -1,0 +1,20 @@
+snapshotVersion: public_snapshot_v1
+releaseId: mbn-guide-701011c9608e4524
+releaseProfile: MINIMAL_SAFE_RELEASE_V1_1
+sourceRepository: Siegfriex/mbN_GUIDE
+sourceBranch: nbM_GUIDE_PY
+publicSourceHead: 09a059859cc42121e96cb266951af91108e577eb
+releaseSourceCommit: afe4d570cea3aa17ac05fe98e85cf5cc0a6a8439
+localBuildCommit: 69cb89918134455c6031b62ab6d200c4b9c0daeb
+localBuildCommitPubliclyReachable: false
+vercelUrl: https://mbn-guide-front.vercel.app/
+embedding:
+  modelId: BAAI/bge-m3
+  revision: 5617a9f61b028005a4858fdac845db406aefb181
+  dimension: 1024
+taxonomyVersion: docs_product_taxonomy_v2.1
+contractVersion: docs_product_ssot_v2.1_user_supplied
+tourApiTechnicalReference:
+  name: 한국관광공사 국문관광정보서비스
+  service: KorService2
+  manualPolicy: 기술 명세는 활용매뉴얼 v4.4를 우선하고 신청 절차는 v3.3을 분리한다.
